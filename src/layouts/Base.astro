@@ -8,6 +8,7 @@ import PhotoViewer from '../components/reusable/PhotoViewer.astro';
 import { BASE, NAV, REPO_URL, SITE_NAME, STORAGE_KEY, THEME_COLOR, url } from '../lib/site';
 import PixelLoader from '../components/reusable/PixelLoader.astro';
 import { PIXEL_PETS } from '../lib/pixelPets';
+import NavMenu from '../components/reusable/NavMenu.astro';
 
 interface Props {
   title: string;
@@ -21,6 +22,11 @@ interface Props {
 }
 const { title, description, section, noindex = false, bodyClass } = Astro.props;
 const fullTitle = section ? `${title} · ${section}` : title;
+// The header menu (NavMenu, #5): the page you're on is marked, and on phones its name is the drop-down's button.
+// Play is the home page's main section, so it counts as current there; Privacy (a section) and GitHub never do.
+const here = Astro.url.pathname.replace(/index\.html$/, '');
+const isCurrent = (href: string): boolean => !href.includes('#') ? href === here : href.startsWith(`${url()}#play`) && here === url();
+const navItems = [...NAV.map((n) => ({ href: n.href, label: n.label, current: isCurrent(n.href) })), { href: REPO_URL, label: 'GitHub' }];
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 // Every page at <path>/ has a Markdown copy at <path>/index.md, written by tools/llms.ts (the 404 page doesn't).
 const markdownTwin = Astro.url.pathname.endsWith('/') && !/\/404\/?$/.test(Astro.url.pathname) ? `${Astro.url.pathname}index.md` : null;
@@ -42,13 +48,19 @@ const markdownTwin = Astro.url.pathname.endsWith('/') && !/\/404\/?$/.test(Astro
   <link rel="manifest" href={url('manifest.webmanifest')}>
   <link rel="apple-touch-icon" href={url('icons/apple-touch-icon.png')}>
   <script is:inline>
+    // After load, once the browser is idle (#5, as on deovandski.com): installing the worker downloads the offline copies,
+    // which shouldn't compete with the page the visitor is looking at.
     if ("serviceWorker" in navigator) addEventListener("load", function () {
-      // This page loaded before the worker existed on a first visit, so ask the worker to save it too.
-      var b = document.documentElement.dataset.base || "", first = !navigator.serviceWorker.controller;
-      navigator.serviceWorker.register(b + "/sw.js", { scope: b + "/" })
-        .then(function () { return first && navigator.serviceWorker.ready; })
-        .then(function (r) { if (r && r.active) r.active.postMessage({ type: "save-page", url: location.href }); })
-        .catch(function () { /* no worker (private mode, old browser): the site works as before */ });
+      var go = function () {
+        // This page loaded before the worker existed on a first visit, so ask the worker to save it too.
+        var b = document.documentElement.dataset.base || "", first = !navigator.serviceWorker.controller;
+        navigator.serviceWorker.register(b + "/sw.js", { scope: b + "/" })
+          .then(function () { return first && navigator.serviceWorker.ready; })
+          .then(function (r) { if (r && r.active) r.active.postMessage({ type: "save-page", url: location.href }); })
+          .catch(function () { /* no worker (private mode, old browser): the site works as before */ });
+      };
+      if ("requestIdleCallback" in window) requestIdleCallback(go, { timeout: 5000 });
+      else setTimeout(go, 3000);
     });
   </script>
   <link rel="canonical" href={canonical}>
@@ -78,10 +90,7 @@ const markdownTwin = Astro.url.pathname.endsWith('/') && !/\/404\/?$/.test(Astro
     <header class="top">
       <a class="brand" href={url()} translate="no">{SITE_NAME}</a>
       <div class="top-end">
-        <nav aria-label="Main">
-          {NAV.map((n) => <a href={n.href}>{n.label}</a>)}
-          <a href={REPO_URL} translate="no">GitHub</a>
-        </nav>
+        <NavMenu class="site-nav" items={navItems} />
         <Gear />
       </div>
     </header>

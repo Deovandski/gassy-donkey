@@ -32,10 +32,20 @@ jobs:
           node-version: "22"
           cache: npm
 
+      - run: npm ci
+
+      # Astro keeps every resized picture in node_modules/.astro, and npm ci wipes node_modules, so without this every
+      # run re-encodes all of them. Restored after npm ci; a new cache is saved per commit and the prefix brings back
+      # the latest one, so only new or changed pictures get encoded (from Deovandski/Deovandski#404, for #5).
+      - name: Restore resized pictures from the last build
+        uses: actions/cache@v6
+        with:
+          path: node_modules/.astro
+          key: astro-${{ runner.os }}-${{ github.sha }}
+          restore-keys: astro-${{ runner.os }}-
+
       - name: Build the site in every language
-        run: |
-          npm ci
-          npm run build
+        run: npm run build
 
       - name: Cache Godot and web templates
         id: godot-cache

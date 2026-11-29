@@ -42,7 +42,10 @@ code { font-size: .9em; background: var(--paper-2); padding: 1px 6px; border-rad
 .top { display: flex; align-items: center; justify-content: space-between; padding: 20px 0; gap: 16px; }
 .brand { font-weight: 700; text-decoration: none; line-height: 1.2; white-space: nowrap; font-size: 17px; }
 .top-end { display: flex; align-items: center; gap: 18px; }
-.top nav { display: flex; gap: 22px; font-size: 15px; flex-wrap: wrap; justify-content: flex-end; }
+.site-nav { /* the header menu (NavMenu, #5): a row of pills on wide screens, a drop-down on phones */
+  --nav-accent: var(--accent); --nav-on-accent: #140c02; --nav-text: var(--ink); --nav-muted: var(--ink-soft);
+  --nav-hover: var(--paper-2); --nav-surface: var(--paper); --nav-line: var(--rule); font-size: 15px;
+}
 
 /* ---------- Hero (a dark panel; the black layer on top keeps text legible over any background image) ---------- */
 .hero {
@@ -107,6 +110,12 @@ html[lang^="zh"] body, html[lang="ja"] body, html[lang="ko"] body, html[lang="th
 /* html[dir="rtl"] .example { margin-left: 0; margin-right: 1rem; } */
 
 /* ---------- Small screens ---------- */
+/* Phones: logo, the menu's drop-down button, then the gear, on one row (NavMenu switches at 640px). */
+@media (max-width: 640px) {
+  .top { gap: 10px; }
+  .top-end { flex: 1 1 auto; min-width: 0; justify-content: space-between; }
+  .site-nav { flex: 1 1 auto; min-width: 0; }
+}
 @media (max-width: 900px) { .hero { padding: 34px 22px 30px; } }
 @media (max-width: 520px) {
   .wrap { padding: 0 14px; }

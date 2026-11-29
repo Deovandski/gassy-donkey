@@ -10,6 +10,7 @@ Copy one into another repo as is.
 | [InstallApp.astro](InstallApp.astro) | An "Install app" button for an installable site (PWA): shown only when the browser can install it right now, otherwise a short line on how (open in Chrome on Android, Share → Add to Home Screen on iPhone), and "You're using the installed app" inside the app. From Deovandski/Deovandski (#292, #293), unchanged. | Settings menu (#1) |
 | [TerminalScreen.astro](TerminalScreen.astro) | An old-school computer terminal (green on black, amber headings, scan lines, blinking cursor) that types its text out one character at a time, fast. Click or any key shows it all; reduced motion shows it all at once. From Deovandski-repo-template (#19, merged in #20), unchanged. | Stats for nerds (`/debug/`, #2) |
 | [PixelLoader.astro](PixelLoader.astro) | A full-screen "one moment" cover while a page loads: a pixel-art sprite (PixelPet's shapes, drawn at build time) under a speech bubble. Lifts once the page's scripts and fonts are ready. From Deovandski/Deovandski (Deovandski#337), unchanged. | Every page: Peeta, "Please wait a sec" (#3) |
+| [NavMenu.astro](NavMenu.astro) | A site's main menu: a row of pill links on wide screens; on phones one button with the current page's name and a ▾ that drops down every link. Built on `<details>` (works without JavaScript); Esc, a press outside or following a link closes it. From Deovandski/Deovandski (Deovandski#402), unchanged; the header standard of Deovandski-repo-template#23. | The header on every page (`src/layouts/Base.astro`, #5) |
 
 ## PhotoViewer
 
@@ -110,3 +111,24 @@ have run and its fonts are in (at most 1.5 s for fonts, 8 s in all), and never s
 turned into pixels at build time (no image file). Put it once, first in `<body>` (Base.astro does). Theming:
 `--loader-bg`, `--loader-bubble`, `--loader-ink`, `--loader-px`. The sprite bobs and the dots blink only without
 prefers-reduced-motion.
+
+## NavMenu
+
+```astro
+---
+import NavMenu from './reusable/NavMenu.astro';
+---
+<NavMenu items={[{ href: '/', label: 'Home', current: true }, { href: '/contact/', label: 'Contact' }]} />
+```
+
+| Prop | Default | |
+|---|---|---|
+| `items` | (required) | `[{ href, label, current? }]`. `current` gets `aria-current="page"`, and on a phone its label is the button's text. |
+| `label` | `"Main"` | The menu's name for screen readers. |
+| `menu` | `"Menu"` | The button's text when no item is current (a hidden page like /debug/). |
+| `class` | none | Extra class (style it from the parent with `:global(.that-class)`). |
+
+The switch happens at 640px. Theme with `--nav-accent`, `--nav-on-accent`, `--nav-text`, `--nav-muted`, `--nav-hover`,
+`--nav-surface` (the drop-down, keep it solid), `--nav-line` and `--nav-font`. Links in the drop-down are 44px tall for
+thumbs; the drop-down slides in unless reduced motion is on, and lines up with the start of the button (the right edge in
+Arabic). Built new in Deovandski/Deovandski (#402); copied here unchanged.
