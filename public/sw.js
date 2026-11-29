@@ -21,7 +21,8 @@
 // Change VERSION to throw away everything saved and start over (do it whenever this file's rules change).
 // v2: pages and unhashed files are fetched with no-cache; only hashed _astro/ files are saved first.
 // v3: hands off play/, the game, which has its own worker.
-const VERSION = 'v3';
+// v4: each shared file is fetched once when saving pages, not once per page (#5).
+const VERSION = 'v4';
 const SCOPE = new URL(self.registration.scope);
 const PREFIX = `site${SCOPE.pathname}`;         // "site/gassy-donkey/": one name per site on a shared origin
 const CACHE = `${PREFIX}${VERSION}`;
@@ -58,7 +59,11 @@ async function savePage(pageUrl) {
   if (!res.ok || !(res.headers.get('content-type') || '').includes('text/html')) return;
   const html = await res.clone().text();
   await cache.put(pageKey(url), res);
-  await Promise.allSettled(assetsOf(html, url.href).map((f) => cache.add(fresh(f))));
+  // The pages share most of their CSS and scripts: fetch each file once, not once per page (Deovandski/Deovandski#404).
+  // A saved public/ file can't go stale this way: the fetch handler below refreshes those network first.
+  const files = [];
+  for (const f of assetsOf(html, url.href)) if (!(await cache.match(f))) files.push(f);
+  await Promise.allSettled(files.map((f) => cache.add(fresh(f))));
 }
 
 self.addEventListener('install', (event) => {

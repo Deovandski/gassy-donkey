@@ -1,0 +1,229 @@
+---
+/**
+ * NavMenu: a site's main menu. A row of pill links on wide screens; on phones (640px and narrower) one button showing the
+ * current page with a ▾, which drops down the full list (#401's follow-up: five header words stopped fitting one row).
+ * Built on <details>, so the drop-down opens and closes without JavaScript; the script only closes it on Esc, on a
+ * press outside, and when a link is followed.
+ *
+ *   <NavMenu
+ *     label="Main"
+ *     items={[
+ *       { href: '/', label: 'Home', current: true },
+ *       { href: '/contact/', label: 'Contact' },
+ *       { href: '/tech-specs/', label: 'Tech Specs' },
+ *     ]}
+ *   />
+ *
+ * Props:
+ *   items    (required) [{ href, label, current? }]. `current` marks the page you're on (aria-current="page"); on a
+ *            phone its label is the button's text.
+ *   label    The menu's name for screen readers (default "Main").
+ *   menu     The button's text when no item is current, such as on a hidden page (default "Menu").
+ *   class    Extra class.
+ *
+ * Copied unchanged from Deovandski/Deovandski (src/components/reusable/NavMenu.astro, Deovandski#402) for gassy-donkey#5,
+ * the header standard of Deovandski-repo-template#23; the issue numbers above are Deovandski/Deovandski's.
+ *
+ * Theme with --nav-accent (the current page's pill and the open button), --nav-on-accent, --nav-text, --nav-muted,
+ * --nav-hover, --nav-surface (the drop-down's background), --nav-line and --nav-font. Several on one page work: each
+ * one's script only touches its own drop-down. The drop-down slides in unless prefers-reduced-motion is set.
+ */
+interface Item {
+  href: string;
+  label: string;
+  current?: boolean;
+}
+interface Props {
+  items: Item[];
+  label?: string;
+  menu?: string;
+  class?: string;
+}
+const { items, label = 'Main', menu = 'Menu', class: cls } = Astro.props;
+const here = items.find((i) => i.current);
+---
+
+<nav class:list={['navmenu', cls]} aria-label={label} data-navmenu>
+  <ul class="navmenu__row">
+    {
+      items.map((i) => (
+        <li>
+          <a href={i.href} aria-current={i.current ? 'page' : undefined}>
+            {i.label}
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+  <details class="navmenu__drop">
+    <summary>
+      <span class="navmenu__here">{here ? here.label : menu}</span>
+      <span class="navmenu__caret" aria-hidden="true">▾</span>
+    </summary>
+    <ul class="navmenu__list">
+      {
+        items.map((i) => (
+          <li>
+            <a href={i.href} aria-current={i.current ? 'page' : undefined}>
+              {i.label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </details>
+</nav>
+
+<style>
+  .navmenu {
+    --_accent: var(--nav-accent, #39c5bb);
+    --_on-accent: var(--nav-on-accent, #070b1f);
+    --_text: var(--nav-text, #e6edf3);
+    --_muted: var(--nav-muted, #bec8d1);
+    --_hover: var(--nav-hover, rgba(57, 197, 187, 0.12));
+    --_surface: var(--nav-surface, #0e1636);
+    --_line: var(--nav-line, rgba(57, 197, 187, 0.35));
+    --_font: var(--nav-font, inherit);
+    position: relative;
+    font-family: var(--_font);
+  }
+  .navmenu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .navmenu a {
+    display: block;
+    border-radius: 999px;
+    font-weight: 500;
+    color: var(--_muted);
+    text-decoration: none;
+  }
+  .navmenu a:hover {
+    color: var(--_text);
+    background: var(--_hover);
+  }
+  .navmenu a[aria-current='page'] {
+    color: var(--_on-accent);
+    background: var(--_accent);
+  }
+  .navmenu a:focus-visible,
+  .navmenu summary:focus-visible {
+    outline: 2px solid var(--_text);
+    outline-offset: 2px;
+  }
+
+  /* Wide screens: the row. */
+  .navmenu__row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+  }
+  .navmenu__row a {
+    padding: 0.4rem 0.8rem;
+  }
+  .navmenu__drop {
+    display: none;
+  }
+
+  /* Phones: one button and a drop-down. */
+  @media (max-width: 640px) {
+    .navmenu__row {
+      display: none;
+    }
+    .navmenu__drop {
+      display: block;
+    }
+    .navmenu summary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      max-width: 100%;
+      min-height: 2.4rem;
+      padding: 0.3rem 0.9rem;
+      border: 1px solid var(--_line);
+      border-radius: 999px;
+      color: var(--_text);
+      font-weight: 500;
+      cursor: pointer;
+      list-style: none;
+      user-select: none;
+    }
+    .navmenu summary::-webkit-details-marker {
+      display: none;
+    }
+    .navmenu__here {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+    .navmenu__caret {
+      transition: rotate 0.15s;
+    }
+    .navmenu__drop[open] summary {
+      color: var(--_on-accent);
+      background: var(--_accent);
+      border-color: var(--_accent);
+    }
+    .navmenu__drop[open] .navmenu__caret {
+      rotate: 180deg;
+    }
+    .navmenu__list {
+      position: absolute;
+      top: calc(100% + 0.5rem);
+      inset-inline-start: 0;
+      z-index: 30;
+      min-width: 13rem;
+      max-width: calc(100vw - 2rem);
+      padding: 0.4rem;
+      display: grid;
+      gap: 0.15rem;
+      border: 1px solid var(--_line);
+      border-radius: 14px;
+      background: var(--_surface);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+    }
+    .navmenu__list a {
+      padding: 0.7rem 1rem; /* a 44px tap target */
+      border-radius: 10px;
+      font-size: 1rem;
+    }
+  }
+  @media (max-width: 640px) and (prefers-reduced-motion: no-preference) {
+    .navmenu__drop[open] .navmenu__list {
+      animation: navmenu-in 0.16s ease-out;
+    }
+    @keyframes navmenu-in {
+      from {
+        opacity: 0;
+        translate: 0 -6px;
+      }
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .navmenu__caret {
+      transition: none;
+    }
+  }
+</style>
+
+<script>
+  // Close a NavMenu's drop-down on Esc (focus goes back to its button), on a press outside it, and when a link inside is
+  // followed (so the browser's back button doesn't come back to an open menu).
+  for (const nav of document.querySelectorAll<HTMLElement>('[data-navmenu]')) {
+    const drop = nav.querySelector<HTMLDetailsElement>('.navmenu__drop');
+    if (!drop) continue;
+    const close = () => (drop.open = false);
+    document.addEventListener('pointerdown', (e) => {
+      if (drop.open && !drop.contains(e.target as Node)) close();
+    });
+    drop.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && drop.open) {
+        close();
+        drop.querySelector('summary')?.focus();
+      }
+    });
+    drop.querySelectorAll('a').forEach((a) => a.addEventListener('click', close));
+    addEventListener('pageshow', close);
+  }
+</script>
