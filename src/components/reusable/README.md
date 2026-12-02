@@ -8,6 +8,7 @@ Copy one into another repo as is.
 |---|---|---|
 | [PhotoViewer.astro](PhotoViewer.astro) | The one photo viewer (lightbox) for a page: every content picture, gallery button and link to an image file opens in it, with its caption and date; ‹ › between pictures. From Deovandski/Deovandski, with translatable words and dates in the page's language. | Every page (in `Base.astro`) |
 | [InstallApp.astro](InstallApp.astro) | An "Install app" button for an installable site (PWA): shown only when the browser can install it right now, otherwise a short line on how (open in Chrome on Android, Share → Add to Home Screen on iPhone), and "You're using the installed app" inside the app. From Deovandski/Deovandski (#292, #293), unchanged. | Settings menu (#1) |
+| [SharePage.astro](SharePage.astro) | A "Share this page" button: the device's share sheet with the page's title and address, or, where there is none, it copies the address and says so. `when="installed"` shows it only inside the installed app (no address bar there). Saves and sends nothing. From Deovandski/Deovandski (#452, #453), unchanged apart from a provenance line. | Settings menu, in the installed app (#14) |
 | [TerminalScreen.astro](TerminalScreen.astro) | An old-school computer terminal (green on black, amber headings, scan lines, blinking cursor) that types its text out one character at a time, fast. Click or any key shows it all; reduced motion shows it all at once. From Deovandski-repo-template (#19, merged in #20), unchanged. | Stats for nerds (`/debug/`, #2) |
 | [PixelLoader.astro](PixelLoader.astro) | A full-screen "one moment" cover while a page loads: a pixel-art sprite (PixelPet's shapes, drawn at build time) under a speech bubble. Lifts once the page's scripts and fonts are ready. From Deovandski/Deovandski (Deovandski#337), unchanged. | Every page: the 2016 donkey in pixels (#7), "Please wait a sec" (#3) |
 | [NavMenu.astro](NavMenu.astro) | A site's main menu: a row of pill links on wide screens; on phones one button with the current page's name and a ▾ that drops down every link. Built on `<details>` (works without JavaScript); Esc, a press outside or following a link closes it. From Deovandski/Deovandski (Deovandski#402), unchanged; the header standard of Deovandski-repo-template#23. | The header on every page (`src/layouts/Base.astro`, #5) |
@@ -58,6 +59,27 @@ Home Screen; elsewhere, which browsers can. Inside the installed app it says so.
 | `text` | | Replace any of its words: `install`, `installed`, `done`, `android`, `ios`, `other`. |
 
 Theme with `--install-accent`, `--install-ink` and `--install-muted`.
+
+## SharePage
+
+```astro
+---
+import SharePage from './reusable/SharePage.astro';
+---
+<SharePage />                    <!-- always shown -->
+<SharePage when="installed" />   <!-- only inside the installed app -->
+```
+
+| Prop | Default | |
+|---|---|---|
+| `when` | `"always"` | `"installed"` shows it only in the installed app (`display-mode: standalone`, or iOS's home-screen app). |
+| `text` | `{}` | Replace any of its words: `share` ("Share this page"), `copied`, `failed` (with a `{url}` slot). |
+| `class` | none | Extra class. |
+
+Pressing it opens the device's share sheet (`navigator.share`) with the page's title and its address as it is now, query
+and hash included. Where there is no share sheet (most desktop browsers) it copies the address and says "Link copied";
+if even that is refused, it shows the address. Closing the share sheet says nothing. Its words are in the page, so
+they're translated. Theme with `--share-accent` and `--share-muted`. From Deovandski/Deovandski (#452, #453).
 
 ## TerminalScreen
 
