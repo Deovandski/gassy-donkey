@@ -1,5 +1,5 @@
 class_name RunVisuals
-## Draws a stage: the sky and its scrolling layers, the floor, water and platforms, and the finish flag.
+## Draws a stage: the sky and its scrolling layers, the floor, water, pits and platforms, and the finish flag.
 ## World 1 (Amazon) uses the 2016 World 1 platform art (grass top, dirt blocks, water top); World 2 (desert)
 ## uses sand versions of it at the same sizes (art/new/).
 
@@ -54,7 +54,7 @@ func scroll_background(scroll_x: float, view_width: float) -> void:
 		s.region_rect = Rect2(scroll_x * p["factor"], 0, view_width + 8, s.texture.get_height())
 
 
-## Floor, water, platforms and the finish flag, as children of the moving world node.
+## Floor, water, pits, platforms and the finish flag, as children of the moving world node.
 func build_world(world_node: Node2D, layout: Dictionary, world: Dictionary) -> void:
 	var sand: bool = world["ground"] == "sand"
 	var top_tex: Texture2D = load(NEW + "sand_top.png") if sand else load(W1 + "grass_top.png")
@@ -63,7 +63,14 @@ func build_world(world_node: Node2D, layout: Dictionary, world: Dictionary) -> v
 	for g in layout["ground"]:
 		var x0: float = g["x0"]
 		var w: float = g["x1"] - g["x0"]
-		if g["water"]:
+		if g.get("pit", false):
+			# A pit: a dark hole between the floor pieces (a colour, no picture to replace).
+			var hole := ColorRect.new()
+			hole.color = Color(0.22, 0.15, 0.09) if sand else Color(0.1, 0.07, 0.05)
+			hole.position = Vector2(x0, FLOOR_Y + 6)
+			hole.size = Vector2(w, SCREEN_H - FLOOR_Y + 300)
+			world_node.add_child(hole)
+		elif g["water"]:
 			var deep := ColorRect.new()
 			deep.color = Color(0.12, 0.36, 0.45)
 			deep.position = Vector2(x0, FLOOR_Y + 14)

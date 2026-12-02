@@ -67,7 +67,7 @@ Made by `tools/make_art.py` (pycairo), in the style of the 2016 donkey: flat col
 | `tiger_1.png` | 230 × 120 |
 | `tiger_2.png` | 230 × 120 |
 
-Two-frame animations are `<name>_1.png` and `<name>_2.png`. The background layers (`amazon_far`, `amazon_near`, `desert_far`, `desert_near`, `clouds`) repeat sideways, so their left and right edges must match. `sand_top` and `sandstone_a/b` are the desert versions of the World 1 pieces, at the same sizes.
+Two-frame animations are `<name>_1.png` and `<name>_2.png`. The background layers (`amazon_far`, `amazon_near`, `desert_far`, `desert_near`, `clouds`) repeat sideways, so their left and right edges must match. `sand_top` and `sandstone_a/b` are the desert versions of the World 1 pieces, at the same sizes. Pits have no picture yet: `run_visuals.gd` fills them with a dark colour (brown in the Amazon, sandy brown in the desert), so pit art would be a new file there.
 
 ## Sound effects and music (`game/audio/`)
 

@@ -45,7 +45,7 @@ Where every part of the finished game comes from: the 2014 BIDU sketch (`legacy/
 | Stage names (Riverbank, Vine Valley, Tiger Trail, Dry Dunes, Cactus Canyon, High Noon), lengths, counts | Placeholders to tune. |
 | Achievements (13) | The sketch has an Achievements screen with progress bars but no list. |
 | Stages open one after another; World 2 opens after World 1 | So "Level X recommended" can guide without locking anything by level. |
-| No pits: the floor never ends, only water slows you | Falling out of the world felt unfair on touch screens. *(inferred)* |
+| Pits (Deo, #8: "Add pits"; this replaced "No pits"). Each is sized so a single jump at Jump power 1 clears it at the speed there, with a clear run-up, nothing just after it, and no water, tiger or platform end nearby. Falling in ends the run, keeping the XP earned so far | Deo chose to add them, and for a fall to fail the run. The sizes keep a pit fair on a touch screen, since one slip ends the run. *(inferred)* |
 | Each song plays its opening once, then loops a part that starts and ends on the beat, a whole number of bars long, with a 0.25 s cross-fade | Deo asked for loops "without issues"; looping from the very start would replay the intro every time. |
 
 ## Ideas log
@@ -70,3 +70,6 @@ Where every part of the finished game comes from: the 2014 BIDU sketch (`legacy/
 | 2026-12 | The 2016 port stays in English; only its two 2026 help lines are translated | Claude | kept | "The 2016 port stays a port" | `original_2016.gd` (Port extra) |
 | 2026-12 | The Credits panel scrolls | Claude | kept | Longer languages (German, French) didn't fit above the buttons | `credits.gd` |
 | 2026-12 | The website's loading screen shows the 2016 donkey in pixels, not Peeta; the bubble stays "Please wait a sec" | Deo (#7) | changed | Deo picked the donkey from the 2016 run sprite in the design review; it is made from the sprite copy so it can be redone | `tools/make_pixel_donkey.py`, `src/lib/pixelPets.ts` |
+| 2026-12 | Pits in the floor, more of them in later stages (`pit_chance` per stage) | Deo (#8) | kept | Deo picked "Add pits" over "No pits" in the design review | `stage_generator.gd`, `game/data/worlds.json` |
+| 2026-12 | A fall costs a heart and the donkey comes back just past the pit | Claude | changed | Proposed in #13 to work like any other hit; Deo chose "have it fail the run" | `run.gd` `_fell_in_pit()` |
+| 2026-12 | Falling in a pit ends the run (the XP earned so far is kept, like running out of hearts) | Deo (#13) | kept | Deo: "Have it fail the run" | `run.gd` `_fell_in_pit()` |

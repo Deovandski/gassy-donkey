@@ -7,8 +7,10 @@ extends Node2D
 
 const RunHud := preload("res://scripts/run/run_hud.gd")
 const DONKEY_SCREEN_X := 300.0
-const GRAVITY := 2200.0
-const JUMP_HEIGHT := 165.0
+const GRAVITY := StageGenerator.GRAVITY
+const JUMP_HEIGHT := StageGenerator.JUMP_HEIGHT
+## How far below the floor a donkey in a pit has fallen out of sight.
+const PIT_DEPTH := 220.0
 const HALF_W := 42.0
 const BODY_H := 92.0
 const GAS_MAX := 100.0
@@ -75,7 +77,7 @@ func _ready() -> void:
 	var stage_id: String = Router.params.get("stage", "amazon_1")
 	stage = GameData.stage(stage_id)
 	world_data = GameData.world_of_stage(stage_id)
-	layout = StageGenerator.generate(stage, GameData.worlds.get("things", {}))
+	layout = StageGenerator.generate(stage, GameData.worlds.get("things", {}), GameData.worlds["speed"])
 	stats = SaveManager.stats()
 	prog = GameData.progression
 	speed_data = GameData.worlds["speed"]
@@ -203,7 +205,7 @@ func _move_vertically(delta: float) -> void:
 		else:
 			y = support
 			if surface == 0:
-				var f := StageGenerator.floor_at(layout, x)
+				var f := StageGenerator.footing(layout, x)
 				if f["water"] and not in_water:
 					Audio.play("splash")
 					hud.float_text(tr("Splash! Slow going"), Vector2(x, y - 120), Color(0.7, 0.9, 1))
@@ -211,6 +213,9 @@ func _move_vertically(delta: float) -> void:
 			return
 	vy += gravity() * delta
 	y += vy * delta
+	if y > StageGenerator.FLOOR_Y + PIT_DEPTH:
+		_fell_in_pit()
+		return
 	if vy < 0:
 		return
 	# Landing: platforms from above, then the floor.
@@ -223,8 +228,9 @@ func _move_vertically(delta: float) -> void:
 		if prev_y <= top + 2 and y >= top and _on_platform(tier, x):
 			_land(tier, top)
 			return
-	var f := StageGenerator.floor_at(layout, x)
-	if y >= f["y"]:
+	# The floor, from above only (water sits 22 px lower): a donkey down in a pit can't climb its far side.
+	var f := StageGenerator.footing(layout, x)
+	if y >= f["y"] and prev_y <= f["y"] + 30:
 		drop_tier = -1
 		_land(0, f["y"])
 
@@ -234,14 +240,15 @@ func _land(tier: int, top: float) -> void:
 	vy = 0
 	surface = tier
 	jumps = 0
-	if tier > 0 or not StageGenerator.floor_at(layout, x)["water"]:
+	if tier > 0 or not StageGenerator.footing(layout, x)["water"]:
 		Audio.play("land", 1.0, -6)
 
 
 ## The y the donkey stands on at its tier, or -1 when there's nothing there.
 func _support_at(tier: int) -> float:
 	if tier == 0:
-		return StageGenerator.floor_at(layout, x)["y"]
+		var f := StageGenerator.footing(layout, x)
+		return -1.0 if f["pit"] else f["y"]
 	return StageGenerator.TIER_Y[tier] if _on_platform(tier, x) else -1.0
 
 
@@ -496,6 +503,32 @@ func _hurt() -> void:
 		_end(false)
 
 
+## Fell in a pit: it costs a heart, and the donkey comes back on the floor just past the pit.
+func _fell_in_pit() -> void:
+	if over:
+		return
+	var pit := StageGenerator.pit_behind(layout, x)
+	hearts -= 1
+	was_hit = true
+	if autoplay:
+		print("  fell in a pit at %d m" % metres())
+	Audio.play("hurt")
+	hud.shake()
+	if hearts <= 0:
+		_end(false)
+		return
+	if not pit.is_empty():
+		x = float(pit["x1"]) + 70.0
+	y = StageGenerator.FLOOR_Y
+	vy = 0
+	surface = 0
+	jumps = 0
+	drop_tier = -1
+	in_water = false
+	invulnerable = INVULNERABLE
+	hud.float_text(tr("Oops! Fell in a pit"), Vector2(x, y - 140), Color(1, 0.6, 0.6))
+
+
 func _on_bite(c: Chaser) -> void:
 	if invulnerable > 0:
 		return
@@ -571,12 +604,22 @@ func _autoplay() -> void:
 				do_fart()
 				break
 	if surface < 0:
+		# Coming down over a pit (after a hit or a bump): double jump across it.
+		if vy > 0 and jumps < 2 and y > StageGenerator.FLOOR_Y - 90 and StageGenerator.footing(layout, x + current_speed * 0.12)["pit"]:
+			do_jump()
+			return
 		# Double jump over tall things while still rising.
 		for t in things:
 			if is_instance_valid(t) and t.alive and t.position.x > x and t.position.x - x < 160 and jumps == 1 and vy > -150:
 				if y > t.rect().position.y - 10:
 					do_jump()
 		return
+	if surface == 0:
+		for g in layout["ground"]:
+			var edge: float = g["x0"] - (x - StageGenerator.FOOT)
+			if g["pit"] and edge > -StageGenerator.FOOT and edge < current_speed * 0.06 + 12:
+				do_jump()
+				return
 	var targets: Array = []
 	for t in things:
 		if is_instance_valid(t) and t.alive and int(t.tier) == surface:

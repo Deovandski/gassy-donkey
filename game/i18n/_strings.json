@@ -190,6 +190,12 @@
    ]
   },
   {
+   "en": "Oops! Fell in a pit",
+   "where": [
+    "scripts/run/run.gd"
+   ]
+  },
+  {
    "en": "Ouch! Bitten",
    "where": [
     "scripts/run/run.gd"
