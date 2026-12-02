@@ -12,7 +12,7 @@ var _donkey: AnimatedSprite2D
 func _ready() -> void:
 	add_backdrop(false, false)
 	add_back_button()
-	var title := UiTheme.title("Character", 60)
+	var title := UiTheme.title(tr("Character"), 60)
 	title.set_anchors_and_offsets_preset(Control.PRESET_CENTER_TOP)
 	title.grow_horizontal = Control.GROW_DIRECTION_BOTH
 	title.position.y = 14
@@ -56,7 +56,7 @@ func refresh() -> void:
 		c.queue_free()
 	var level := SaveManager.level()
 	var points := SaveManager.free_points()
-	_points.text = "Level %d   ·   %d point%s to spend" % [level, points, "" if points == 1 else "s"]
+	_points.text = tr("Level %d") % level + "   ·   " + (tr("1 point to spend") if points == 1 else tr("%d points to spend") % points)
 	var defs: Dictionary = GameData.progression["stats"]
 	var stat_max := int(GameData.progression.get("stat_max", 5))
 	for key in ORDER:
@@ -66,8 +66,8 @@ func refresh() -> void:
 		var text := VBoxContainer.new()
 		text.custom_minimum_size = Vector2(300, 0)
 		text.add_theme_constant_override("separation", 0)
-		text.add_child(UiTheme.label(defs[key]["name"], 26, UiTheme.INK, true))
-		var about := UiTheme.label(defs[key]["about"], 16, Color(0.3, 0.22, 0.15))
+		text.add_child(UiTheme.label(tr(defs[key]["name"]), 26, UiTheme.INK, true))
+		var about := UiTheme.label(tr(defs[key]["about"]), 16, Color(0.3, 0.22, 0.15))
 		about.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 		about.custom_minimum_size = Vector2(300, 0)
 		text.add_child(about)

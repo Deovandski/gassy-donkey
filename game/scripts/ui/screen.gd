@@ -27,7 +27,7 @@ func add_backdrop(sun := true, vessel := true) -> void:
 
 ## A back button in the top-left corner.
 func add_back_button() -> Button:
-	var b := UiTheme.button("‹ Back", func() -> void: Router.go(back_to), 160)
+	var b := UiTheme.button(tr("‹ Back"), func() -> void: Router.go(back_to), 160)
 	b.position = Vector2(20, 18)
 	add_child(b)
 	return b
@@ -40,7 +40,12 @@ func _unhandled_input(event: InputEvent) -> void:
 
 
 func _notification(what: int) -> void:
-	if what == NOTIFICATION_WM_GO_BACK_REQUEST and back_to != "":
+	if what == NOTIFICATION_READY:
+		# Right-to-left languages (#10): the game is laid out left to right (project.godot), so things placed at
+		# fixed spots (Back, the world arrows, titles) stay put; what's inside panels and columns mirrors. Deferred,
+		# so it runs after the screen's own _ready() has built them.
+		UiTheme.mirror_contents.call_deferred(self)
+	elif what == NOTIFICATION_WM_GO_BACK_REQUEST and back_to != "":
 		Router.go(back_to)
 
 

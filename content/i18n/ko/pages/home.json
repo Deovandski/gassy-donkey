@@ -33,7 +33,7 @@
  },
  "473bd4087262": {
   "en": "World 2, Earth – Desert: the donkey on a sandstone ledge above the cactus.",
-  "t": "월드 2, Earth – Desert: 선인장 위 사암 발판에 선 당나귀."
+  "t": "월드 2, 지구 – 사막: 선인장 위 사암 발판에 선 당나귀."
  },
  "496b7f0af277": {
   "en": "This website and the game have no cookies, no analytics, no ads and no accounts. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\" data-astro-cid-lcdefpme=\"\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/gassy-donkey/issues\" data-astro-cid-lcdefpme=\"\">GitHub issues</a>.",
@@ -51,13 +51,13 @@
   "en": "Brought to you by Deovandski, author of the #HusbandOutWorld series and CEO/Founder of Wizard Deo Solutions. Have fun! If you want to support me, buy the eBooks on Amazon. <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" data-astro-cid-lcdefpme=\"\">The eBooks on Amazon</a> · <a href=\"https://husbandoutworld.com/\" data-astro-cid-lcdefpme=\"\">#HusbandOutWorld</a>",
   "t": "#HusbandOutWorld 시리즈의 작가이자 Wizard Deo Solutions의 CEO 겸 창업자인 Deovandski가 드립니다. 즐겁게 노세요! 저를 응원하고 싶다면 Amazon에서 전자책을 사 주세요. <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" data-astro-cid-lcdefpme=\"\">Amazon의 전자책</a> · <a href=\"https://husbandoutworld.com/\" data-astro-cid-lcdefpme=\"\">#HusbandOutWorld</a>"
  },
- "5a201187a164": {
-  "en": "The game saves your progress (level, stats, stages, achievements and sound settings) in this browser's storage, so you can carry on next time. It never leaves your device; clearing the site's data wipes it, and so does Settings › Reset all progress in the game.",
-  "t": "게임은 진행 상황(레벨, 능력, 스테이지, 업적, 소리 설정)을 이 브라우저의 저장소에 저장해 다음에 이어서 할 수 있게 합니다. 기기 밖으로 나가지 않으며, 사이트 데이터를 지우면 사라지고, 게임 안의 Settings › Reset all progress로도 지워집니다."
- },
  "5b8bb36b1ade": {
   "en": "Running through World 1, Earth – Amazon: hearts, gas, distance and level at the top, the fart and headbutt buttons on the left.",
-  "t": "월드 1, Earth – Amazon을 달리는 모습: 위에 하트, 가스, 거리, 레벨, 왼쪽에 방귀와 박치기 버튼."
+  "t": "월드 1, 지구 – 아마존을 달리는 모습: 위에 하트, 가스, 거리, 레벨, 왼쪽에 방귀와 박치기 버튼."
+ },
+ "5e71dd5f4a71": {
+  "en": "The game saves your progress (level, stats, stages, achievements, sound and language settings) in this browser's storage, so you can carry on next time. It never leaves your device; clearing the site's data wipes it, and so does Settings › Reset all progress in the game. To pick its language, the game reads this site's Language setting and your browser's languages; it sends nothing.",
+  "t": "게임은 진행 상황(레벨, 능력, 스테이지, 업적, 소리와 언어 설정)을 이 브라우저의 저장소에 저장해 다음에 이어서 할 수 있게 합니다. 기기 밖으로 나가지 않으며, 사이트 데이터를 지우면 사라지고, 게임 안의 설정 › 모든 진행 상황 초기화로도 지워집니다. 언어를 고르기 위해 게임은 이 사이트의 언어 설정과 브라우저의 언어를 읽습니다. 아무것도 보내지 않습니다."
  },
  "660251a2f72c": {
   "en": "Gassy Donkey",
@@ -125,7 +125,7 @@
  },
  "b7ae1d8072ff": {
   "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets say \"Coming soon!\", as they did in 2016.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">월드 둘, 각각 스테이지 셋:</strong> Earth – Amazon과 Earth – Desert, 2016년 계획의 첫 단계. 나머지 행성은 2016년처럼 \"Coming soon!\"이라고 나옵니다."
+  "t": "<strong data-astro-cid-lcdefpme=\"\">월드 둘, 각각 스테이지 셋:</strong> 지구 – 아마존과 지구 – 사막, 2016년 계획의 첫 단계. 나머지 행성은 2016년처럼 \"곧 공개!\"라고 나옵니다."
  },
  "ba409f8fe9b0": {
   "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",

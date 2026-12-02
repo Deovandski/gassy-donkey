@@ -31,5 +31,5 @@
   "Text size": "ขนาดตัวอักษร",
   "Language": "ภาษา"
  },
- "game_text": "Words shown on the game's own screens stay in English, in quotes where the sentence needs it, because the game itself is in English: button names (Select World, Character, Achievements, Credits), world names (Earth – Amazon, Earth – Desert), \"Coming soon!\", \"Level 1 recommended\", Settings › Reset all progress."
+ "game_text": "The finished game is translated too (game/i18n/th.json, #10). When the website names something on the finished game's screens (world names such as Earth – Amazon, \"Coming soon!\", Settings › Reset all progress, Character), use the game's own translation from that file, so the page matches what the player sees. The 2016 port stays in English, so the buttons of the 2016 menu (Select World, Character, Achievements, Credits) stay in English when the page is about the 2016 version."
 }

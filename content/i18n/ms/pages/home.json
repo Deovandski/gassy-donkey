@@ -33,7 +33,7 @@
  },
  "473bd4087262": {
   "en": "World 2, Earth – Desert: the donkey on a sandstone ledge above the cactus.",
-  "t": "Dunia 2, Earth – Desert: keldai di atas pelantar batu pasir di atas kaktus."
+  "t": "Dunia 2, Bumi – Gurun: keldai di atas pelantar batu pasir di atas kaktus."
  },
  "496b7f0af277": {
   "en": "This website and the game have no cookies, no analytics, no ads and no accounts. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\" data-astro-cid-lcdefpme=\"\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/gassy-donkey/issues\" data-astro-cid-lcdefpme=\"\">GitHub issues</a>.",
@@ -51,13 +51,13 @@
   "en": "Brought to you by Deovandski, author of the #HusbandOutWorld series and CEO/Founder of Wizard Deo Solutions. Have fun! If you want to support me, buy the eBooks on Amazon. <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" data-astro-cid-lcdefpme=\"\">The eBooks on Amazon</a> · <a href=\"https://husbandoutworld.com/\" data-astro-cid-lcdefpme=\"\">#HusbandOutWorld</a>",
   "t": "Dibawakan kepada anda oleh Deovandski, pengarang siri #HusbandOutWorld dan CEO/Pengasas Wizard Deo Solutions. Selamat berseronok! Jika anda mahu menyokong saya, belilah e-buku di Amazon. <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" data-astro-cid-lcdefpme=\"\">E-buku di Amazon</a> · <a href=\"https://husbandoutworld.com/\" data-astro-cid-lcdefpme=\"\">#HusbandOutWorld</a>"
  },
- "5a201187a164": {
-  "en": "The game saves your progress (level, stats, stages, achievements and sound settings) in this browser's storage, so you can carry on next time. It never leaves your device; clearing the site's data wipes it, and so does Settings › Reset all progress in the game.",
-  "t": "Permainan menyimpan kemajuan anda (tahap, statistik, peringkat, pencapaian dan tetapan bunyi) dalam storan pelayar ini, supaya anda boleh sambung lain kali. Ia tidak pernah keluar dari peranti anda; mengosongkan data laman memadamnya, begitu juga Settings › Reset all progress dalam permainan."
- },
  "5b8bb36b1ade": {
   "en": "Running through World 1, Earth – Amazon: hearts, gas, distance and level at the top, the fart and headbutt buttons on the left.",
-  "t": "Berlari di Dunia 1, Earth – Amazon: hati, gas, jarak dan tahap di atas, butang kentut dan tandukan di kiri."
+  "t": "Berlari di Dunia 1, Bumi – Amazon: hati, gas, jarak dan tahap di atas, butang kentut dan tandukan di kiri."
+ },
+ "5e71dd5f4a71": {
+  "en": "The game saves your progress (level, stats, stages, achievements, sound and language settings) in this browser's storage, so you can carry on next time. It never leaves your device; clearing the site's data wipes it, and so does Settings › Reset all progress in the game. To pick its language, the game reads this site's Language setting and your browser's languages; it sends nothing.",
+  "t": "Permainan menyimpan kemajuan anda (tahap, statistik, peringkat, pencapaian serta tetapan bunyi dan bahasa) dalam storan pelayar ini, supaya anda boleh sambung lain kali. Ia tidak pernah keluar dari peranti anda; mengosongkan data laman memadamnya, begitu juga Tetapan › Set semula semua kemajuan dalam permainan. Untuk memilih bahasanya, permainan membaca tetapan Bahasa laman ini dan bahasa pelayar anda; ia tidak menghantar apa-apa."
  },
  "660251a2f72c": {
   "en": "Gassy Donkey",
@@ -125,7 +125,7 @@
  },
  "b7ae1d8072ff": {
   "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets say \"Coming soon!\", as they did in 2016.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">Dua dunia, tiga peringkat setiap satu:</strong> Earth – Amazon dan Earth – Desert, fasa pertama rancangan 2016. Planet lain memaparkan \"Coming soon!\", seperti pada 2016."
+  "t": "<strong data-astro-cid-lcdefpme=\"\">Dua dunia, tiga peringkat setiap satu:</strong> Bumi – Amazon dan Bumi – Gurun, fasa pertama rancangan 2016. Planet lain memaparkan \"Akan datang!\", seperti pada 2016."
  },
  "ba409f8fe9b0": {
   "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",

@@ -38,6 +38,8 @@ var world_switcher: Node2D
 
 
 func _ready() -> void:
+	# Port extra (#10): the finished game can be translated; the 2016 menu keeps its 2016 English, left to right.
+	auto_translate_mode = Node.AUTO_TRANSLATE_MODE_DISABLED
 	RenderingServer.set_default_clear_color(Color(0, 0, 0))  # Main Camera: solid black
 
 	# "Stars" (Unity scale 15) holds the Sun and the Background; their world values are used directly.
@@ -214,20 +216,25 @@ func _vessel(parent: Node2D) -> void:
 func _port_extras() -> void:
 	var layer := CanvasLayer.new()
 	layer.name = "Port extras"
+	# These two are 2026 help for players, not 2016 text, so they follow the game's language (#10).
+	layer.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_ALWAYS
+	# Liberation Sans as before, plus the finished game's fonts for the other scripts.
+	var extras_font: FontFile = FONT.duplicate()
+	extras_font.fallbacks = UiTheme.FONT.fallbacks
 	add_child(layer)
 	var back := Button.new()
 	back.name = "Back"
-	back.text = "‹ Gassy Donkey (finished game)"
+	back.text = tr("‹ Gassy Donkey (finished game)")
 	back.position = Vector2(12, 12)
-	back.add_theme_font_override("font", FONT)
+	back.add_theme_font_override("font", extras_font)
 	back.add_theme_font_size_override("font_size", 18)
 	back.modulate = Color(1, 1, 1, 0.75)
 	back.pressed.connect(func() -> void: Router.go("main_menu"))
 	layer.add_child(back)
 	var caption := Label.new()
 	caption.name = "Caption"
-	caption.text = "The 2016 Unity version, ported to Godot. Only Select World worked back then; swipe the planets, Esc goes back."
-	caption.add_theme_font_override("font", FONT)
+	caption.text = tr("The 2016 Unity version, ported to Godot. Only Select World worked back then; swipe the planets, Esc goes back.")
+	caption.add_theme_font_override("font", extras_font)
 	caption.add_theme_font_size_override("font_size", 15)
 	caption.add_theme_color_override("font_color", Color(1, 1, 1, 0.55))
 	caption.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_WIDE, Control.PRESET_MODE_MINSIZE, 10)

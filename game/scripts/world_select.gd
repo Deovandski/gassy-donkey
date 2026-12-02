@@ -95,7 +95,7 @@ func _layout() -> void:
 func show_entry() -> void:
 	var e: Dictionary = entries[index]
 	var d: Dictionary = e["data"]
-	_name.text = d["name"]
+	_name.text = tr(d["name"])
 	_planet.texture = load(ART + d["planet"] + ".png")
 	var tex_size := _planet.texture.get_size()
 	_planet.scale = Vector2.ONE * (230.0 / maxf(tex_size.x, tex_size.y)) * (1.6 if d["planet"] == "saturn" else 1.0)
@@ -103,7 +103,7 @@ func show_entry() -> void:
 	for c in _stages.get_children():
 		c.queue_free()
 	if e["kind"] == "soon":
-		_note.text = "Coming soon!"
+		_note.text = tr("Coming soon!")
 		_planet.modulate = Color(0.6, 0.6, 0.7)
 		return
 	_planet.modulate = Color.WHITE
@@ -115,27 +115,27 @@ func show_entry() -> void:
 		if open and not SaveManager.is_stage_done(s["id"]) and recommended == 0:
 			recommended = int(s["recommended_level"])
 	if not SaveManager.is_world_open(d["id"]):
-		_note.text = "Finish World %d to open this world" % (int(d["number"]) - 1)
+		_note.text = tr("Finish World %d to open this world") % (int(d["number"]) - 1)
 	elif recommended > level:
-		_note.text = "Level %d recommended" % recommended
+		_note.text = tr("Level %d recommended") % recommended
 	else:
-		_note.text = "World %d" % int(d["number"])
+		_note.text = tr("World %d") % int(d["number"])
 
 
 func _stage_card(world: Dictionary, s: Dictionary, open: bool) -> Button:
 	var rec: Dictionary = SaveManager.stage_record(s["id"])
-	var lines := ["%d. %s" % [int(s["id"].right(1)), s["name"]]]
+	var lines := ["%d. %s" % [int(s["id"].right(1)), tr(s["name"])]]
 	if open:
-		lines.append("Level %d recommended" % int(s["recommended_level"]))
+		lines.append(tr("Level %d recommended") % int(s["recommended_level"]))
 		if rec.is_empty():
-			lines.append("%d m · new" % int(s["length_m"]))
+			lines.append(tr("%d m · new") % int(s["length_m"]))
 		else:
 			var tick := "  ✓" if rec.get("done", false) else ""
-			lines.append("best %d / %d m%s" % [int(rec["best_m"]), int(s["length_m"]), tick])
-			lines.append("%s %d / %d%s" % [world["gas_item_name"], int(rec["best_gas"]), int(s["gas_items"]), "  ★" if rec.get("all_gas", false) else ""])
+			lines.append(tr("best %d / %d m") % [int(rec["best_m"]), int(s["length_m"])] + tick)
+			lines.append("%s %d / %d%s" % [tr(world["gas_item_name"]), int(rec["best_gas"]), int(s["gas_items"]), "  ★" if rec.get("all_gas", false) else ""])
 	else:
-		lines.append("Locked")
-		lines.append("Finish the stage before")
+		lines.append(tr("Locked"))
+		lines.append(tr("Finish the stage before"))
 	var b := Button.new()
 	b.text = "\n".join(lines)
 	b.custom_minimum_size = Vector2(300, 150)

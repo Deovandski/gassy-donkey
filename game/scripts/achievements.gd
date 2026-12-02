@@ -5,7 +5,7 @@ extends Screen
 func _ready() -> void:
 	add_backdrop(false, false)
 	add_back_button()
-	var title := UiTheme.title("Achievements", 60)
+	var title := UiTheme.title(tr("Achievements"), 60)
 	title.set_anchors_and_offsets_preset(Control.PRESET_CENTER_TOP)
 	title.grow_horizontal = Control.GROW_DIRECTION_BOTH
 	title.position.y = 14
@@ -13,7 +13,7 @@ func _ready() -> void:
 	var got := 0
 	for a in GameData.achievements:
 		got += 1 if SaveManager.is_unlocked(a["id"]) else 0
-	var count := UiTheme.label("%d of %d" % [got, GameData.achievements.size()], 24, UiTheme.CYAN, true)
+	var count := UiTheme.label(tr("%d of %d") % [got, GameData.achievements.size()], 24, UiTheme.CYAN, true)
 	count.set_anchors_and_offsets_preset(Control.PRESET_TOP_RIGHT)
 	count.position = Vector2(-150, 30)
 	add_child(count)
@@ -47,11 +47,11 @@ func _ready() -> void:
 		var text := VBoxContainer.new()
 		text.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		text.add_theme_constant_override("separation", 0)
-		var name_text: String = a["name"]
+		var name_text: String = tr(a["name"])
 		if unlocked:
 			name_text += "   (%s)" % SaveManager.data["achievements"][a["id"]]
 		text.add_child(UiTheme.label(name_text, 24, UiTheme.INK, true))
-		text.add_child(UiTheme.label(a["about"], 18, Color(0.3, 0.22, 0.15)))
+		text.add_child(UiTheme.label(tr(a["about"]), 18, Color(0.3, 0.22, 0.15)))
 		row.add_child(text)
 		var p := SaveManager.achievement_progress(a)
 		var bar := ProgressBar.new()

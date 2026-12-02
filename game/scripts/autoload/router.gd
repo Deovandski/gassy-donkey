@@ -63,7 +63,7 @@ func _on_achievement(id: String) -> void:
 	panel.grow_horizontal = Control.GROW_DIRECTION_BOTH
 	panel.grow_vertical = Control.GROW_DIRECTION_BEGIN
 	panel.position.y -= 24
-	var l := UiTheme.label("Achievement: %s" % a.get("name", id), 26, UiTheme.INK, true)
+	var l := UiTheme.label(tr("Achievement: %s") % tr(a.get("name", id)), 26, UiTheme.INK, true)
 	panel.add_child(l)
 	layer.add_child(panel)
 	Audio.play("achievement")

@@ -29,6 +29,7 @@ SaveManager="*res://scripts/autoload/save_manager.gd"
 GameData="*res://scripts/autoload/game_data.gd"
 Audio="*res://scripts/autoload/audio.gd"
 Router="*res://scripts/autoload/router.gd"
+Lang="*res://scripts/autoload/lang.gd"
 
 [display]
 
@@ -86,6 +87,12 @@ pause={
 [input_devices]
 
 pointing/emulate_touch_from_mouse=true
+
+[internationalization]
+
+; Left to right everywhere, even in Arabic: screens are laid out by hand (#10). Panels and columns mirror
+; their contents for right-to-left languages (UiTheme.mirror_contents), and Arabic text still reads right to left.
+rendering/root_node_layout_direction=1
 
 [rendering]
 

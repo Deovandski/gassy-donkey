@@ -27,7 +27,11 @@
     },
     {
       "role": "Fonts",
-      "who": "Comic Relief and Liberation Sans (SIL Open Font License)"
+      "who": "Comic Relief, Liberation Sans and Noto Sans (SIL Open Font License)"
+    },
+    {
+      "role": "Translations",
+      "who": "AI-translated from English by Claude (Anthropic)"
     },
     {
       "role": "Engine",
