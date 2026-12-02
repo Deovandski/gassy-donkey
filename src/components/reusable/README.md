@@ -9,7 +9,7 @@ Copy one into another repo as is.
 | [PhotoViewer.astro](PhotoViewer.astro) | The one photo viewer (lightbox) for a page: every content picture, gallery button and link to an image file opens in it, with its caption and date; ‹ › between pictures. From Deovandski/Deovandski, with translatable words and dates in the page's language. | Every page (in `Base.astro`) |
 | [InstallApp.astro](InstallApp.astro) | An "Install app" button for an installable site (PWA): shown only when the browser can install it right now, otherwise a short line on how (open in Chrome on Android, Share → Add to Home Screen on iPhone), and "You're using the installed app" inside the app. From Deovandski/Deovandski (#292, #293), unchanged. | Settings menu (#1) |
 | [TerminalScreen.astro](TerminalScreen.astro) | An old-school computer terminal (green on black, amber headings, scan lines, blinking cursor) that types its text out one character at a time, fast. Click or any key shows it all; reduced motion shows it all at once. From Deovandski-repo-template (#19, merged in #20), unchanged. | Stats for nerds (`/debug/`, #2) |
-| [PixelLoader.astro](PixelLoader.astro) | A full-screen "one moment" cover while a page loads: a pixel-art sprite (PixelPet's shapes, drawn at build time) under a speech bubble. Lifts once the page's scripts and fonts are ready. From Deovandski/Deovandski (Deovandski#337), unchanged. | Every page: Peeta, "Please wait a sec" (#3) |
+| [PixelLoader.astro](PixelLoader.astro) | A full-screen "one moment" cover while a page loads: a pixel-art sprite (PixelPet's shapes, drawn at build time) under a speech bubble. Lifts once the page's scripts and fonts are ready. From Deovandski/Deovandski (Deovandski#337), unchanged. | Every page: the 2016 donkey in pixels (#7), "Please wait a sec" (#3) |
 | [NavMenu.astro](NavMenu.astro) | A site's main menu: a row of pill links on wide screens; on phones one button with the current page's name and a ▾ that drops down every link. Built on `<details>` (works without JavaScript); Esc, a press outside or following a link closes it. From Deovandski/Deovandski (Deovandski#402), unchanged; the header standard of Deovandski-repo-template#23. | The header on every page (`src/layouts/Base.astro`, #5) |
 
 ## PhotoViewer
@@ -96,7 +96,7 @@ always left to right and `translate="no"`. Theme with `--term-bg`, `--term-ink`,
 import PixelLoader from './reusable/PixelLoader.astro';
 import { PIXEL_PETS } from '../lib/pixelPets';
 ---
-<PixelLoader shapes={PIXEL_PETS.peeta.shapes} text="Please wait a sec" label="Loading" />
+<PixelLoader shapes={PIXEL_PETS.donkey.shapes} text="Please wait a sec" label="Loading" />
 ```
 
 | Prop | Default | |
