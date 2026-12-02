@@ -83,10 +83,6 @@
   "en": "The Stats for nerds page (Settings › DEBUG) shows what your browser tells the page about itself, such as your browser, screen, connection and page timings. It only shows this to you: nothing is saved and nothing is sent anywhere.",
   "t": "La pagina Statistiche per nerd (Impostazioni › DEBUG) mostra ciò che il tuo browser dice alla pagina su sé stesso, come browser, schermo, connessione e tempi della pagina. Lo mostra solo a te: non viene salvato nulla e non viene inviato nulla da nessuna parte."
  },
- "70c9afeb7702": {
-  "en": "Each stage is a run to the finish flag. The donkey speeds up every 200 metres. Hearts go when you bump into things or get bitten; run out and the run ends, but the XP you earned is kept, so you come back stronger.",
-  "t": "Ogni livello è una corsa fino alla bandiera d'arrivo. L'asino accelera ogni 200 metri. Perdi cuori quando urti qualcosa o vieni morso; quando finiscono la corsa termina, ma i PE guadagnati restano, così torni più forte."
- },
  "78bd47823cb7": {
   "en": "<kbd data-astro-cid-lcdefpme=\"\">A</kbd>, <kbd data-astro-cid-lcdefpme=\"\">←</kbd> or <kbd data-astro-cid-lcdefpme=\"\">Z</kbd> fart; <kbd data-astro-cid-lcdefpme=\"\">D</kbd>, <kbd data-astro-cid-lcdefpme=\"\">→</kbd> or <kbd data-astro-cid-lcdefpme=\"\">X</kbd> headbutt.",
   "t": "<kbd data-astro-cid-lcdefpme=\"\">A</kbd>, <kbd data-astro-cid-lcdefpme=\"\">←</kbd> o <kbd data-astro-cid-lcdefpme=\"\">Z</kbd> per scoreggiare; <kbd data-astro-cid-lcdefpme=\"\">D</kbd>, <kbd data-astro-cid-lcdefpme=\"\">→</kbd> o <kbd data-astro-cid-lcdefpme=\"\">X</kbd> per dare una testata."
@@ -102,6 +98,10 @@
  "870a742c6a78": {
   "en": "Swipe down on the right side to drop down a level.",
   "t": "Scorri verso il basso sul lato destro per scendere di un livello."
+ },
+ "897636daed6b": {
+  "en": "Each stage is a run to the finish flag. The donkey speeds up every 200 metres. Hearts go when you bump into things or get bitten. Run out, or fall in a pit, and the run ends, but the XP you earned is kept, so you come back stronger.",
+  "t": "Ogni livello è una corsa fino alla bandiera d'arrivo. L'asino accelera ogni 200 metri. Perdi cuori quando urti qualcosa o vieni morso. Quando finiscono, o se cadi in una buca, la corsa termina, ma i PE guadagnati restano, così torni più forte."
  },
  "935edbe91f7d": {
   "en": "Pictures",

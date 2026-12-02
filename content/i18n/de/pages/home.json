@@ -83,10 +83,6 @@
   "en": "The Stats for nerds page (Settings › DEBUG) shows what your browser tells the page about itself, such as your browser, screen, connection and page timings. It only shows this to you: nothing is saved and nothing is sent anywhere.",
   "t": "Die Seite „Statistiken für Nerds“ (Einstellungen › DEBUG) zeigt, was dein Browser der Seite über sich selbst verrät, etwa Browser, Bildschirm, Verbindung und Ladezeiten der Seite. Sie zeigt das nur dir: Nichts wird gespeichert und nichts wird irgendwohin gesendet."
  },
- "70c9afeb7702": {
-  "en": "Each stage is a run to the finish flag. The donkey speeds up every 200 metres. Hearts go when you bump into things or get bitten; run out and the run ends, but the XP you earned is kept, so you come back stronger.",
-  "t": "Jedes Level ist ein Lauf bis zur Zielflagge. Der Esel wird alle 200 Meter schneller. Du verlierst Herzen, wenn du irgendwo gegenstößt oder gebissen wirst; sind sie weg, endet der Lauf, aber die verdienten EP bleiben, also kommst du stärker zurück."
- },
  "78bd47823cb7": {
   "en": "<kbd data-astro-cid-lcdefpme=\"\">A</kbd>, <kbd data-astro-cid-lcdefpme=\"\">←</kbd> or <kbd data-astro-cid-lcdefpme=\"\">Z</kbd> fart; <kbd data-astro-cid-lcdefpme=\"\">D</kbd>, <kbd data-astro-cid-lcdefpme=\"\">→</kbd> or <kbd data-astro-cid-lcdefpme=\"\">X</kbd> headbutt.",
   "t": "<kbd data-astro-cid-lcdefpme=\"\">A</kbd>, <kbd data-astro-cid-lcdefpme=\"\">←</kbd> oder <kbd data-astro-cid-lcdefpme=\"\">Z</kbd> furzt; <kbd data-astro-cid-lcdefpme=\"\">D</kbd>, <kbd data-astro-cid-lcdefpme=\"\">→</kbd> oder <kbd data-astro-cid-lcdefpme=\"\">X</kbd> stößt mit dem Kopf."
@@ -102,6 +98,10 @@
  "870a742c6a78": {
   "en": "Swipe down on the right side to drop down a level.",
   "t": "Wische auf der rechten Seite nach unten, um eine Ebene tiefer zu gehen."
+ },
+ "897636daed6b": {
+  "en": "Each stage is a run to the finish flag. The donkey speeds up every 200 metres. Hearts go when you bump into things or get bitten. Run out, or fall in a pit, and the run ends, but the XP you earned is kept, so you come back stronger.",
+  "t": "Jedes Level ist ein Lauf bis zur Zielflagge. Der Esel wird alle 200 Meter schneller. Du verlierst Herzen, wenn du irgendwo gegenstößt oder gebissen wirst. Sind sie weg oder fällst du in eine Grube, endet der Lauf, aber die verdienten EP bleiben, also kommst du stärker zurück."
  },
  "935edbe91f7d": {
   "en": "Pictures",
