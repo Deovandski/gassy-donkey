@@ -27,6 +27,18 @@ func test_apply_fills_missing_keys_and_rejects_bad_versions() -> void:
 	check(not SaveManager.apply({"format": SaveManager.FORMAT}), "rejects a save with no version")
 
 
+func test_migrates_version_1_to_2() -> void:
+	_fresh()
+	var v1 := {"format": SaveManager.FORMAT, "version": 1, "xp": 120,
+		"settings": {"music": 0.3, "sfx": 0.5, "touch_buttons": false}}
+	check(SaveManager.apply(v1), "applies a version 1 save")
+	check_eq(SaveManager.data["version"], 2, "now version 2")
+	check_eq(SaveManager.setting("language"), "auto", "language follows the website or device")
+	check_eq(SaveManager.setting("music"), 0.3, "keeps the music volume")
+	check_eq(SaveManager.setting("touch_buttons"), false, "keeps the touch buttons choice")
+	check_eq(SaveManager.data["xp"], 120, "keeps xp")
+
+
 func test_points_and_stats() -> void:
 	_fresh()
 	check(not SaveManager.raise_stat("fart"), "no points at level 1")

@@ -59,6 +59,9 @@ jobs:
         run: ~/godot/godot --headless --path game --import
       - name: Tests
         run: ~/godot/godot --headless --path game -- --scene=tests
+
+      - name: Game translations (the string list is current, every %d/%s matches)
+        run: python3 tools/game_i18n.py check
       - name: The bot finishes every stage with mid-game stats
         run: |
           for stage in amazon_1 amazon_2 amazon_3 desert_1 desert_2 desert_3; do

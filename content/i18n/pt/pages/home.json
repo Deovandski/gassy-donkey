@@ -33,7 +33,7 @@
  },
  "473bd4087262": {
   "en": "World 2, Earth – Desert: the donkey on a sandstone ledge above the cactus.",
-  "t": "Mundo 2, Earth – Desert: o burro numa plataforma de arenito acima dos cactos."
+  "t": "Mundo 2, Terra – Deserto: o burro numa plataforma de arenito acima dos cactos."
  },
  "496b7f0af277": {
   "en": "This website and the game have no cookies, no analytics, no ads and no accounts. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\" data-astro-cid-lcdefpme=\"\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/gassy-donkey/issues\" data-astro-cid-lcdefpme=\"\">GitHub issues</a>.",
@@ -51,13 +51,13 @@
   "en": "Brought to you by Deovandski, author of the #HusbandOutWorld series and CEO/Founder of Wizard Deo Solutions. Have fun! If you want to support me, buy the eBooks on Amazon. <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" data-astro-cid-lcdefpme=\"\">The eBooks on Amazon</a> · <a href=\"https://husbandoutworld.com/\" data-astro-cid-lcdefpme=\"\">#HusbandOutWorld</a>",
   "t": "Um oferecimento do Deovandski, autor da série #HusbandOutWorld e CEO/Fundador da Wizard Deo Solutions. Divirta-se! Se quiser me apoiar, compre os eBooks na Amazon. <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" data-astro-cid-lcdefpme=\"\">Os eBooks na Amazon</a> · <a href=\"https://husbandoutworld.com/\" data-astro-cid-lcdefpme=\"\">#HusbandOutWorld</a>"
  },
- "5a201187a164": {
-  "en": "The game saves your progress (level, stats, stages, achievements and sound settings) in this browser's storage, so you can carry on next time. It never leaves your device; clearing the site's data wipes it, and so does Settings › Reset all progress in the game.",
-  "t": "O jogo salva o seu progresso (nível, atributos, fases, conquistas e configurações de som) no armazenamento deste navegador, para você continuar da próxima vez. Ele nunca sai do seu aparelho; limpar os dados do site apaga tudo, e o Settings › Reset all progress do jogo também."
- },
  "5b8bb36b1ade": {
   "en": "Running through World 1, Earth – Amazon: hearts, gas, distance and level at the top, the fart and headbutt buttons on the left.",
-  "t": "Correndo pelo Mundo 1, Earth – Amazon: corações, gás, distância e nível em cima, os botões de peido e cabeçada à esquerda."
+  "t": "Correndo pelo Mundo 1, Terra – Amazônia: corações, gás, distância e nível em cima, os botões de peido e cabeçada à esquerda."
+ },
+ "5e71dd5f4a71": {
+  "en": "The game saves your progress (level, stats, stages, achievements, sound and language settings) in this browser's storage, so you can carry on next time. It never leaves your device; clearing the site's data wipes it, and so does Settings › Reset all progress in the game. To pick its language, the game reads this site's Language setting and your browser's languages; it sends nothing.",
+  "t": "O jogo salva o seu progresso (nível, atributos, fases, conquistas e configurações de som e idioma) no armazenamento deste navegador, para você continuar da próxima vez. Ele nunca sai do seu aparelho; limpar os dados do site apaga tudo, e Configurações › Apagar todo o progresso no jogo também. Para escolher o idioma, o jogo lê a configuração de Idioma deste site e os idiomas do seu navegador; ele não envia nada."
  },
  "660251a2f72c": {
   "en": "Gassy Donkey",
@@ -125,7 +125,7 @@
  },
  "b7ae1d8072ff": {
   "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets say \"Coming soon!\", as they did in 2016.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">Dois mundos, três fases cada:</strong> Earth – Amazon e Earth – Desert, a primeira etapa do plano de 2016. Os outros planetas dizem \"Coming soon!\", como em 2016."
+  "t": "<strong data-astro-cid-lcdefpme=\"\">Dois mundos, três fases cada:</strong> Terra – Amazônia e Terra – Deserto, a primeira etapa do plano de 2016. Os outros planetas dizem \"Em breve!\", como em 2016."
  },
  "ba409f8fe9b0": {
   "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",

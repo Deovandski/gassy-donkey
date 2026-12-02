@@ -1,0 +1,901 @@
+{
+ "_about": "Every English string the game shows, written by `python3 tools/game_i18n.py extract`. Don't edit by hand. Each language's file (<code>.json) translates these, keyed by the English.",
+ "strings": [
+  {
+   "en": "Achievements",
+   "where": [
+    "scripts/achievements.gd",
+    "scripts/main_menu.gd"
+   ]
+  },
+  {
+   "en": "%d of %d",
+   "where": [
+    "scripts/achievements.gd"
+   ]
+  },
+  {
+   "en": "Settings",
+   "where": [
+    "scripts/autoload/lang.gd",
+    "scripts/main_menu.gd",
+    "scripts/settings.gd"
+   ]
+  },
+  {
+   "en": "Achievement: %s",
+   "where": [
+    "scripts/autoload/router.gd",
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "Character",
+   "where": [
+    "scripts/character.gd",
+    "scripts/main_menu.gd",
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "Level %d",
+   "where": [
+    "scripts/character.gd",
+    "scripts/main_menu.gd"
+   ]
+  },
+  {
+   "en": "1 point to spend",
+   "where": [
+    "scripts/character.gd"
+   ]
+  },
+  {
+   "en": "%d points to spend",
+   "where": [
+    "scripts/character.gd"
+   ]
+  },
+  {
+   "en": "Credits",
+   "where": [
+    "scripts/credits.gd",
+    "scripts/main_menu.gd"
+   ]
+  },
+  {
+   "en": "%s:  %s",
+   "where": [
+    "scripts/credits.gd"
+   ]
+  },
+  {
+   "en": "eBooks on Amazon",
+   "where": [
+    "scripts/credits.gd"
+   ]
+  },
+  {
+   "en": "Source code",
+   "where": [
+    "scripts/credits.gd"
+   ]
+  },
+  {
+   "en": "%d / %d XP",
+   "where": [
+    "scripts/main_menu.gd"
+   ]
+  },
+  {
+   "en": "max level",
+   "where": [
+    "scripts/main_menu.gd"
+   ]
+  },
+  {
+   "en": "1 stat point to spend in Character!",
+   "where": [
+    "scripts/main_menu.gd"
+   ]
+  },
+  {
+   "en": "%d stat points to spend in Character!",
+   "where": [
+    "scripts/main_menu.gd"
+   ]
+  },
+  {
+   "en": "Select World",
+   "where": [
+    "scripts/main_menu.gd"
+   ]
+  },
+  {
+   "en": "Play the 2016 original",
+   "where": [
+    "scripts/main_menu.gd"
+   ]
+  },
+  {
+   "en": "Splash! Slow going",
+   "where": [
+    "scripts/run/run.gd"
+   ]
+  },
+  {
+   "en": "No gas! Eat some %s",
+   "where": [
+    "scripts/run/run.gd"
+   ]
+  },
+  {
+   "en": "SUPER FART!",
+   "where": [
+    "scripts/run/run.gd"
+   ]
+  },
+  {
+   "en": "Mosquito gone!",
+   "where": [
+    "scripts/run/run.gd"
+   ]
+  },
+  {
+   "en": "Tiger scared away!",
+   "where": [
+    "scripts/run/run.gd"
+   ]
+  },
+  {
+   "en": "Not stinky enough! Farting power 2 scares tigers",
+   "where": [
+    "scripts/run/run.gd"
+   ]
+  },
+  {
+   "en": "A mosquito! Fart it away",
+   "where": [
+    "scripts/run/run.gd"
+   ]
+  },
+  {
+   "en": "Speed %d!",
+   "where": [
+    "scripts/run/run.gd"
+   ]
+  },
+  {
+   "en": "All the %s! +%d XP",
+   "where": [
+    "scripts/run/run.gd"
+   ]
+  },
+  {
+   "en": "Tigers don't mind headbutts. Jump over!",
+   "where": [
+    "scripts/run/run.gd"
+   ]
+  },
+  {
+   "en": "BAM!",
+   "where": [
+    "scripts/run/run.gd"
+   ]
+  },
+  {
+   "en": "Too tough! Headbutt power %d needed",
+   "where": [
+    "scripts/run/run.gd"
+   ]
+  },
+  {
+   "en": "Ouch! Bitten",
+   "where": [
+    "scripts/run/run.gd"
+   ]
+  },
+  {
+   "en": "Bzzz! Bitten",
+   "where": [
+    "scripts/run/run.gd"
+   ]
+  },
+  {
+   "en": "%s +%d XP",
+   "where": [
+    "scripts/run/run.gd"
+   ]
+  },
+  {
+   "en": "Gas",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "Tap the right side to jump (twice to go up a level) · swipe down to drop",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "%d / %d m",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "Speed %d",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "LV %d   XP %d",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "Paused",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "Keep running",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "Start the stage again",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "Back to the worlds",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "Stage clear!",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "Out of hearts!",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "Distance: %d / %d m",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "%s: %d / %d",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "all of it!",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "Enemies beaten: %d",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "XP: %d (distance %d, pickups and enemies %d, finish %d)",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "XP: %d (distance %d, pickups and enemies %d)",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "Not a scratch!",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "Level up! Level %d · spend your points in Character",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "Your XP is kept. Level up, raise your stats, try again!",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "Next stage",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "Again",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "Worlds",
+   "where": [
+    "scripts/run/run_hud.gd"
+   ]
+  },
+  {
+   "en": "Music",
+   "where": [
+    "scripts/settings.gd"
+   ]
+  },
+  {
+   "en": "Sound effects",
+   "where": [
+    "scripts/settings.gd"
+   ]
+  },
+  {
+   "en": "Show the touch buttons while running",
+   "where": [
+    "scripts/settings.gd"
+   ]
+  },
+  {
+   "en": "Keyboard: Space / W / ↑ jump (twice: double jump up a level) · S / ↓ drop a level · A / ← / Z fart · D / → / X headbutt · P or Esc pause.",
+   "where": [
+    "scripts/settings.gd"
+   ]
+  },
+  {
+   "en": "Touch: tap the right side to jump, swipe down to drop, the left buttons fart and headbutt.",
+   "where": [
+    "scripts/settings.gd"
+   ]
+  },
+  {
+   "en": "Reset all progress",
+   "where": [
+    "scripts/settings.gd"
+   ]
+  },
+  {
+   "en": "Language",
+   "where": [
+    "scripts/settings.gd"
+   ]
+  },
+  {
+   "en": "Automatic",
+   "where": [
+    "scripts/settings.gd"
+   ]
+  },
+  {
+   "en": "Start over? Your level, stats, stages and achievements will be wiped.",
+   "where": [
+    "scripts/settings.gd"
+   ]
+  },
+  {
+   "en": "This can't be undone.",
+   "where": [
+    "scripts/settings.gd"
+   ]
+  },
+  {
+   "en": "Wipe it",
+   "where": [
+    "scripts/settings.gd"
+   ]
+  },
+  {
+   "en": "Cancel",
+   "where": [
+    "scripts/settings.gd"
+   ]
+  },
+  {
+   "en": "‹ Back",
+   "where": [
+    "scripts/ui/screen.gd"
+   ]
+  },
+  {
+   "en": "Coming soon!",
+   "where": [
+    "scripts/world_select.gd"
+   ]
+  },
+  {
+   "en": "Finish World %d to open this world",
+   "where": [
+    "scripts/world_select.gd"
+   ]
+  },
+  {
+   "en": "Level %d recommended",
+   "where": [
+    "scripts/world_select.gd"
+   ]
+  },
+  {
+   "en": "World %d",
+   "where": [
+    "scripts/world_select.gd"
+   ]
+  },
+  {
+   "en": "%d m · new",
+   "where": [
+    "scripts/world_select.gd"
+   ]
+  },
+  {
+   "en": "best %d / %d m",
+   "where": [
+    "scripts/world_select.gd"
+   ]
+  },
+  {
+   "en": "Locked",
+   "where": [
+    "scripts/world_select.gd"
+   ]
+  },
+  {
+   "en": "Finish the stage before",
+   "where": [
+    "scripts/world_select.gd"
+   ]
+  },
+  {
+   "en": "‹ Gassy Donkey (finished game)",
+   "where": [
+    "original_2016/original_2016.gd"
+   ]
+  },
+  {
+   "en": "The 2016 Unity version, ported to Godot. Only Select World worked back then; swipe the planets, Esc goes back.",
+   "where": [
+    "original_2016/original_2016.gd"
+   ]
+  },
+  {
+   "en": "Earth – Amazon",
+   "where": [
+    "data/worlds.json"
+   ]
+  },
+  {
+   "en": "Earth – Desert",
+   "where": [
+    "data/worlds.json"
+   ]
+  },
+  {
+   "en": "corn",
+   "where": [
+    "data/worlds.json"
+   ]
+  },
+  {
+   "en": "beans",
+   "where": [
+    "data/worlds.json"
+   ]
+  },
+  {
+   "en": "Riverbank",
+   "where": [
+    "data/worlds.json"
+   ]
+  },
+  {
+   "en": "Vine Valley",
+   "where": [
+    "data/worlds.json"
+   ]
+  },
+  {
+   "en": "Tiger Trail",
+   "where": [
+    "data/worlds.json"
+   ]
+  },
+  {
+   "en": "Dry Dunes",
+   "where": [
+    "data/worlds.json"
+   ]
+  },
+  {
+   "en": "Cactus Canyon",
+   "where": [
+    "data/worlds.json"
+   ]
+  },
+  {
+   "en": "High Noon",
+   "where": [
+    "data/worlds.json"
+   ]
+  },
+  {
+   "en": "Mercury",
+   "where": [
+    "data/worlds.json"
+   ]
+  },
+  {
+   "en": "Venus",
+   "where": [
+    "data/worlds.json"
+   ]
+  },
+  {
+   "en": "Mars",
+   "where": [
+    "data/worlds.json"
+   ]
+  },
+  {
+   "en": "Jupiter",
+   "where": [
+    "data/worlds.json"
+   ]
+  },
+  {
+   "en": "Saturn",
+   "where": [
+    "data/worlds.json"
+   ]
+  },
+  {
+   "en": "Uranus",
+   "where": [
+    "data/worlds.json"
+   ]
+  },
+  {
+   "en": "Neptune",
+   "where": [
+    "data/worlds.json"
+   ]
+  },
+  {
+   "en": "First Toot",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Corn Collector",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Tiger Tamer",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Bear Bonker",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Sheriff Donkey",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Mosquito Swatter",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Super Gas",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Untouchable",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Marathon Donkey",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Growing Donkey",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Mighty Donkey",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Amazon Runner",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Desert Runner",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Fart for the first time.",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Collect every gas item in a stage.",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Jump over a tiger, then fart it away.",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Knock over a bear with a headbutt.",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Headbutt 10 cowboys.",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Fart away 25 mosquitoes.",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Fart with a full gas tank for a super fart.",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Finish a stage without losing a heart.",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Run 5,000 m in total.",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Reach level 5.",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Reach level 17 and fill every stat.",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Finish every stage of Earth – Amazon.",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Finish every stage of Earth – Desert.",
+   "where": [
+    "data/achievements.json"
+   ]
+  },
+  {
+   "en": "Health",
+   "where": [
+    "data/progression.json"
+   ]
+  },
+  {
+   "en": "Farting power",
+   "where": [
+    "data/progression.json"
+   ]
+  },
+  {
+   "en": "Jump power",
+   "where": [
+    "data/progression.json"
+   ]
+  },
+  {
+   "en": "Headbutt power",
+   "where": [
+    "data/progression.json"
+   ]
+  },
+  {
+   "en": "More hearts.",
+   "where": [
+    "data/progression.json"
+   ]
+  },
+  {
+   "en": "Longer gas boosts, a bigger cloud, and enough stink to scare a tiger from rank 2.",
+   "where": [
+    "data/progression.json"
+   ]
+  },
+  {
+   "en": "Higher jumps, for the later stages where gravity pulls harder.",
+   "where": [
+    "data/progression.json"
+   ]
+  },
+  {
+   "en": "Breaks tougher things: rocks at rank 1, cactus and bears from rank 2.",
+   "where": [
+    "data/progression.json"
+   ]
+  },
+  {
+   "en": "Thanks for playing my 1st game!",
+   "where": [
+    "data/credits.json"
+   ]
+  },
+  {
+   "en": "BIDU, the farting donkey, started as a sketch in 2014. In 2016 it became Gassy Donkey, a Unity 5.3.5 project that got as far as its main menu. In 2026 it was ported to Godot and finished.",
+   "where": [
+    "data/credits.json"
+   ]
+  },
+  {
+   "en": "Brought to you by Deovandski, author of the #HusbandOutWorld series and CEO/Founder of Wizard Deo Solutions. Have fun! If you want to support me, buy the eBooks on Amazon.",
+   "where": [
+    "data/credits.json"
+   ]
+  },
+  {
+   "en": "Idea, design, the 2014 sketch and the 2016 originals",
+   "where": [
+    "data/credits.json"
+   ]
+  },
+  {
+   "en": "2016 art: the donkey, the vessel, the World 1 platforms, the logo",
+   "where": [
+    "data/credits.json"
+   ]
+  },
+  {
+   "en": "Music: the BIDU songs (2014)",
+   "where": [
+    "data/credits.json"
+   ]
+  },
+  {
+   "en": "Planet pictures in the 2016 menu",
+   "where": [
+    "data/credits.json"
+   ]
+  },
+  {
+   "en": "Godot port and finishing the game (code, placeholder art, sound effects, song loops)",
+   "where": [
+    "data/credits.json"
+   ]
+  },
+  {
+   "en": "Fonts",
+   "where": [
+    "data/credits.json"
+   ]
+  },
+  {
+   "en": "Translations",
+   "where": [
+    "data/credits.json"
+   ]
+  },
+  {
+   "en": "Engine",
+   "where": [
+    "data/credits.json"
+   ]
+  },
+  {
+   "en": "Deovandski Skibinski Junior",
+   "where": [
+    "data/credits.json"
+   ]
+  },
+  {
+   "en": "Deovandski Skibinski (Deovandski's father)",
+   "where": [
+    "data/credits.json"
+   ]
+  },
+  {
+   "en": "most likely NASA (source not recorded in 2016)",
+   "where": [
+    "data/credits.json"
+   ]
+  },
+  {
+   "en": "Claude (Anthropic), directed by Deovandski",
+   "where": [
+    "data/credits.json"
+   ]
+  },
+  {
+   "en": "Comic Relief, Liberation Sans and Noto Sans (SIL Open Font License)",
+   "where": [
+    "data/credits.json"
+   ]
+  },
+  {
+   "en": "AI-translated from English by Claude (Anthropic)",
+   "where": [
+    "data/credits.json"
+   ]
+  },
+  {
+   "en": "Godot Engine (MIT)",
+   "where": [
+    "data/credits.json"
+   ]
+  }
+ ]
+}

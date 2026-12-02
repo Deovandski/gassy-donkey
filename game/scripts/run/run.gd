@@ -119,7 +119,7 @@ func _ready() -> void:
 	hud.run = self
 	add_child(hud)
 	Audio.music(GameData.stage_music(stage["id"]))
-	hud.toast("%s · %s" % [world_data["name"], stage["name"]], 2.5)
+	hud.toast("%s · %s" % [tr(world_data["name"]), tr(stage["name"])], 2.5)
 
 
 # ------------------------------------------------------------------------------------------- per frame
@@ -206,7 +206,7 @@ func _move_vertically(delta: float) -> void:
 				var f := StageGenerator.floor_at(layout, x)
 				if f["water"] and not in_water:
 					Audio.play("splash")
-					hud.float_text("Splash! Slow going", Vector2(x, y - 120), Color(0.7, 0.9, 1))
+					hud.float_text(tr("Splash! Slow going"), Vector2(x, y - 120), Color(0.7, 0.9, 1))
 				in_water = f["water"]
 			return
 	vy += gravity() * delta
@@ -311,7 +311,7 @@ func do_fart() -> void:
 	var super_fart := gas >= GAS_MAX - 0.5
 	if gas < FART_COST and not super_fart:
 		Audio.play("fart_fizzle")
-		hud.float_text("No gas! Eat some %s" % world_data["gas_item_name"], Vector2(x, y - 140), UiTheme.PEACH)
+		hud.float_text(tr("No gas! Eat some %s") % tr(world_data["gas_item_name"]), Vector2(x, y - 140), UiTheme.PEACH)
 		return
 	SaveManager.count("farts")
 	var radius := Progression.fart_radius(stats, prog)
@@ -323,7 +323,7 @@ func do_fart() -> void:
 		boost_factor = Progression.fart_boost(stats, prog) + 0.3
 		invulnerable = maxf(invulnerable, 2.0)
 		radius *= 2.0
-		hud.float_text("SUPER FART!", Vector2(x, y - 160), UiTheme.ORANGE, 40)
+		hud.float_text(tr("SUPER FART!"), Vector2(x, y - 160), UiTheme.ORANGE, 40)
 	else:
 		gas -= FART_COST
 		Audio.fart()
@@ -340,14 +340,14 @@ func do_fart() -> void:
 		if c.kind == "mosquito":
 			c.leave(Vector2(-1, -1))
 			SaveManager.count("mosquitoes")
-			_reward(int(prog["xp"]["enemy"]), "Mosquito gone!", c.position)
+			_reward(int(prog["xp"]["enemy"]), tr("Mosquito gone!"), c.position)
 		elif c.state == Chaser.State.CHASING:
 			if super_fart or Progression.scares_tiger(stats):
 				c.leave(Vector2(-1, 0))
 				SaveManager.count("tigers")
-				_reward(int(prog["xp"]["tiger_scared"]), "Tiger scared away!", c.position)
+				_reward(int(prog["xp"]["tiger_scared"]), tr("Tiger scared away!"), c.position)
 			else:
-				hud.float_text("Not stinky enough! Farting power 2 scares tigers", Vector2(x, y - 150), UiTheme.PEACH)
+				hud.float_text(tr("Not stinky enough! Farting power 2 scares tigers"), Vector2(x, y - 150), UiTheme.PEACH)
 
 
 func do_headbutt() -> void:
@@ -399,11 +399,11 @@ func _events(old_x: float) -> void:
 			world.add_child(mosquito)
 			chasers.append(mosquito)
 			Audio.play("buzz")
-			hud.float_text("A mosquito! Fart it away", Vector2(x, y - 170), UiTheme.PEACH)
+			hud.float_text(tr("A mosquito! Fart it away"), Vector2(x, y - 170), UiTheme.PEACH)
 	# Distance marks every 200 m, when the speed goes up.
 	if floori(metres() / float(speed_data["step_every_m"])) > floori((old_x / StageGenerator.PX_PER_M) / float(speed_data["step_every_m"])):
 		if Progression.speed_factor(metres(), speed_data) < float(speed_data["max_factor"]) + 0.001:
-			hud.toast("Speed %d!" % Progression.speed_level(metres(), speed_data), 1.2)
+			hud.toast(tr("Speed %d!") % Progression.speed_level(metres(), speed_data), 1.2)
 
 
 func _collide() -> void:
@@ -420,7 +420,7 @@ func _collide() -> void:
 			Audio.play(world_data["gas_item"], randf_range(0.95, 1.1))
 			if gas_got == layout["gas"].size():
 				Audio.play("all_corn")
-				hud.toast("All the %s! +%d XP" % [world_data["gas_item_name"], int(prog["xp"]["all_corn"])], 2.0)
+				hud.toast(tr("All the %s! +%d XP") % [tr(world_data["gas_item_name"]), int(prog["xp"]["all_corn"])], 2.0)
 				xp_run += int(prog["xp"]["all_corn"])
 	# Headbutt reach
 	if headbutt > 0 and not headbutt_done:
@@ -433,7 +433,7 @@ func _collide() -> void:
 		for c in chasers:
 			if is_instance_valid(c) and c.kind == "tiger" and c.state == Chaser.State.WAITING and c.rect().intersects(reach):
 				headbutt_done = true
-				_bonk("Tigers don't mind headbutts. Jump over!")
+				_bonk(tr("Tigers don't mind headbutts. Jump over!"))
 				_hurt()
 				break
 	# Obstacles and enemies
@@ -457,9 +457,9 @@ func _headbutt_hit(t: Thing) -> void:
 			SaveManager.count("bears")
 		elif t.type == "cowboy":
 			SaveManager.count("cowboys")
-		_reward(int(prog["xp"]["enemy"]) if enemy else 5, "BAM!", t.position + Vector2(0, -t.rect().size.y))
+		_reward(int(prog["xp"]["enemy"]) if enemy else 5, tr("BAM!"), t.position + Vector2(0, -t.rect().size.y))
 	else:
-		_bonk("Too tough! Headbutt power %d needed" % t.hp)
+		_bonk(tr("Too tough! Headbutt power %d needed") % t.hp)
 		if t.data.get("hurts_on_bonk", false):
 			_hurt()
 
@@ -499,7 +499,7 @@ func _hurt() -> void:
 func _on_bite(c: Chaser) -> void:
 	if invulnerable > 0:
 		return
-	hud.float_text("Ouch! Bitten" if c.kind == "tiger" else "Bzzz! Bitten", Vector2(x, y - 140), Color(1, 0.6, 0.6))
+	hud.float_text(tr("Ouch! Bitten") if c.kind == "tiger" else tr("Bzzz! Bitten"), Vector2(x, y - 140), Color(1, 0.6, 0.6))
 	_hurt()
 
 
@@ -528,7 +528,7 @@ func _move_bullets(delta: float) -> void:
 
 func _reward(xp: int, text: String, at: Vector2) -> void:
 	xp_run += xp
-	hud.float_text("%s +%d XP" % [text, xp], at + Vector2(0, -40), UiTheme.CYAN)
+	hud.float_text(tr("%s +%d XP") % [text, xp], at + Vector2(0, -40), UiTheme.CYAN)
 
 
 # ------------------------------------------------------------------------------------------- the end

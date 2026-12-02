@@ -33,7 +33,7 @@
  },
  "473bd4087262": {
   "en": "World 2, Earth – Desert: the donkey on a sandstone ledge above the cactus.",
-  "t": "ワールド 2、Earth – Desert：サボテンの上の砂岩の足場にいるロバ。"
+  "t": "ワールド 2、地球 – 砂漠：サボテンの上の砂岩の足場にいるロバ。"
  },
  "496b7f0af277": {
   "en": "This website and the game have no cookies, no analytics, no ads and no accounts. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\" data-astro-cid-lcdefpme=\"\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/gassy-donkey/issues\" data-astro-cid-lcdefpme=\"\">GitHub issues</a>.",
@@ -51,13 +51,13 @@
   "en": "Brought to you by Deovandski, author of the #HusbandOutWorld series and CEO/Founder of Wizard Deo Solutions. Have fun! If you want to support me, buy the eBooks on Amazon. <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" data-astro-cid-lcdefpme=\"\">The eBooks on Amazon</a> · <a href=\"https://husbandoutworld.com/\" data-astro-cid-lcdefpme=\"\">#HusbandOutWorld</a>",
   "t": "お届けするのは #HusbandOutWorld シリーズの作者で、Wizard Deo Solutions の CEO・創業者の Deovandski です。楽しんでください！応援してくれるなら、Amazon で電子書籍を買ってください。<a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" data-astro-cid-lcdefpme=\"\">Amazon の電子書籍</a> · <a href=\"https://husbandoutworld.com/\" data-astro-cid-lcdefpme=\"\">#HusbandOutWorld</a>"
  },
- "5a201187a164": {
-  "en": "The game saves your progress (level, stats, stages, achievements and sound settings) in this browser's storage, so you can carry on next time. It never leaves your device; clearing the site's data wipes it, and so does Settings › Reset all progress in the game.",
-  "t": "ゲームは進行状況（レベル、能力、ステージ、実績、サウンド設定）をこのブラウザのストレージに保存し、次回の続きに使います。端末の外に出ることはありません。サイトのデータを消すと消え、ゲーム内の Settings › Reset all progress でも消えます。"
- },
  "5b8bb36b1ade": {
   "en": "Running through World 1, Earth – Amazon: hearts, gas, distance and level at the top, the fart and headbutt buttons on the left.",
-  "t": "ワールド 1、Earth – Amazon を走る：上にハート、ガス、距離、レベル、左におならと頭突きのボタン。"
+  "t": "ワールド 1、地球 – アマゾン を走る：上にハート、ガス、距離、レベル、左におならと頭突きのボタン。"
+ },
+ "5e71dd5f4a71": {
+  "en": "The game saves your progress (level, stats, stages, achievements, sound and language settings) in this browser's storage, so you can carry on next time. It never leaves your device; clearing the site's data wipes it, and so does Settings › Reset all progress in the game. To pick its language, the game reads this site's Language setting and your browser's languages; it sends nothing.",
+  "t": "ゲームは進行状況（レベル、能力、ステージ、実績、サウンドと言語の設定）をこのブラウザのストレージに保存し、次回の続きに使います。端末の外に出ることはありません。サイトのデータを消すと消え、ゲーム内の 設定 › 進行状況をすべてリセット でも消えます。言語を選ぶために、ゲームはこのサイトの言語設定とブラウザの言語を読み取ります。何も送信しません。"
  },
  "660251a2f72c": {
   "en": "Gassy Donkey",
@@ -125,7 +125,7 @@
  },
  "b7ae1d8072ff": {
   "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets say \"Coming soon!\", as they did in 2016.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">2 つのワールド、各 3 ステージ：</strong>Earth – Amazon と Earth – Desert。2016 年の計画の第 1 フェーズです。ほかの惑星は 2016 年と同じく「Coming soon!」と表示されます。"
+  "t": "<strong data-astro-cid-lcdefpme=\"\">2 つのワールド、各 3 ステージ：</strong>地球 – アマゾン と 地球 – 砂漠。2016 年の計画の第 1 フェーズです。ほかの惑星は 2016 年と同じく「近日公開！」と表示されます。"
  },
  "ba409f8fe9b0": {
   "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",

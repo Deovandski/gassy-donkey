@@ -13,6 +13,7 @@ A farting donkey runs, jumps, headbutts and farts through the Amazon and the des
 - **Two worlds, three stages each:** Earth – Amazon and Earth – Desert (Phase I of the 2016 plan). Rocks, snakes, honey hives, bears, cactus and cowboys in the way; mosquitoes and tigers behind you. The other planets say "Coming soon!".
 - **Levels instead of waiting.** Every level gives a point for health, farting power, jump power or headbutt power. Later stages have higher gravity. Achievements, local saves.
 - **Music: the 2014 BIDU songs**, made by Deovandski's father, Deovandski Skibinski (MIT, like the rest), turned into seamless loops.
+- **15 languages**, the same as the website: English, Chinese, Japanese, Portuguese, Spanish, Arabic (right to left), Korean, Malay, Thai, German, Vietnamese, Italian, French, Hindi and Indonesian. The game picks the language you chose on the website, or your browser's or phone's; Settings › Language changes it. AI-translated, and the Credits say so.
 - **The 2016 original**, ported from the Unity scene as it was: the main menu and the planet carousel, with each C# script rewritten in GDScript.
 
 ## Repository layout
@@ -26,6 +27,7 @@ game/                 the Godot 4.7 project (GDScript)
   original_2016/      the 2016 Unity menu, ported
   scenes/, scripts/   the finished game (scripts/run/ is the running part)
   data/               worlds, stages, obstacles, progression, achievements, credits (JSON)
+  i18n/               the game's translations, keyed by the English (tools/game_i18n.py)
   art/legacy/         copies of the 2016 art made by tools/import_legacy_art.py
   art/new/, audio/sfx/  placeholder art and sound effects made by tools/make_art.py and tools/make_audio.py
   audio/music/        the 2014 BIDU songs as loops, made by tools/make_bidu_music.py
@@ -33,6 +35,7 @@ game/                 the Godot 4.7 project (GDScript)
 src/, content/i18n/   the website (Astro + TypeScript, from Deovandski-repo-template), in 15 languages
 tools/                web_postexport.py and check_fresh_deploy.py (the game's web build),
                       import_legacy_art.py, make_art.py, make_audio.py, make_bidu_music.py, render_aup.py,
+                      game_i18n.py and make_game_fonts.py (the game's translations and their fonts),
                       the website's i18n/llms tools
 docs/                 DESIGN.md, ART.md, BUILDING.md, SAVE_FORMAT.md, ARCHITECTURE.md
 .github/workflows/    ci.yml (site checks, game tests), pages.yml (site + game -> GitHub Pages), android.yml (debug APK)

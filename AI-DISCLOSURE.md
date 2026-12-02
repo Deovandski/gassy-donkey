@@ -39,6 +39,8 @@ Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.
 | [.github/](.github) | The template's and Sinoi the Fisherman's workflows. | Written or adapted by the AI. |
 | [README.md](README.md), [CLAUDE.md](CLAUDE.md), [docs/](docs), [PRIVACY.md](PRIVACY.md), [SECURITY.md](SECURITY.md), [CONTRIBUTING.md](CONTRIBUTING.md), this page | Patterns from Deovandski's other repositories. | Written by the AI. |
 | [game/fonts/](game/fonts) | Comic Relief and Liberation Sans (SIL Open Font License). | Included unaltered. |
+| [game/fonts/i18n/](game/fonts/i18n) | Noto Sans fonts (SIL Open Font License). | Cut down to the letters the game uses, line height matched, by `tools/make_game_fonts.py`, which the AI wrote. |
+| [game/i18n/](game/i18n) | The game's English. | **Translated by the AI** into 14 languages (#10); the Credits screen says so in every language. |
 
 ## Contributing
 PRs are welcome, with or without AI help. If you used AI for a contribution, say so in the PR description and add a line to the table above.

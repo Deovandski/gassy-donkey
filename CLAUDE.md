@@ -18,6 +18,7 @@ Three parts:
 - **Placeholders are replaceable.** `tools/make_art.py` and `tools/make_audio.py` draw and synthesize the new art and sound; a hand-made file with the same name and size replaces any of them.
 - **Data, not code:** worlds, stages, obstacles, speeds, progression, achievements and credits live in `game/data/*.json`.
 - **Active play only:** no idle progress, energy timers, ads or in-app purchases. Levels are the only wall (2016: "a dynamic leveling wall instead of wait times, or money type of walls"), and "Level X recommended" never locks anything.
+- **Every word the game shows goes through `tr()`** (translated, #10), and data shown on screen is wrapped where it's shown (`tr(stage["name"])`). The 2016 port's own text isn't wrapped: it stays in 2016 English. See "Game translations" below.
 - **Touch first, keyboard too:** right side jumps (double jump up a level, swipe down a level), left buttons fart and headbutt (2016 control sketch). Every action also has keys and a controller button.
 - **Saves:** any change to save data bumps `SaveManager.VERSION`, adds a `_migrate()` step, and updates `docs/SAVE_FORMAT.md` and the tests.
 - **Never commit secrets:** keystores, `export_credentials.cfg`, passwords, service-account JSON, `.env`. CI builds debug APKs only.
@@ -35,8 +36,20 @@ python3 tools/check_fresh_deploy.py _site                     # fake deploy: fre
 python3 tools/import_legacy_art.py                            # after changing what is copied from legacy/
 python3 tools/make_art.py && python3 tools/make_audio.py      # after changing the placeholders
 python3 tools/make_bidu_music.py                              # after changing how the songs loop
+python3 tools/game_i18n.py status                             # the game's translations (extract / todo / apply / prune / check)
+FONTSOURCE=/tmp/fs/node_modules/@fontsource python3 tools/make_game_fonts.py   # after changing a translation
 ```
+Screenshots in another language: add `--lang=ja` (or any code with a file in `game/i18n/`) to the screenshot command.
 Screenshots: `godot --path game -- --scene=main_menu --screenshot=shot.png --frames=90` (see `game/scripts/autoload/router.gd`). CI: `.github/workflows/ci.yml` (site checks, game tests, bot), `pages.yml` (site + game + Pages), `android.yml` (debug APK).
+
+## Game translations
+The finished game speaks the website's 14 languages (#10). English is written in the scripts and `game/data/*.json`; each language is `game/i18n/<code>.json`, keyed by the English, loaded by `game/scripts/autoload/lang.gd` into Godot's TranslationServer. A string with no translation shows in English.
+- **Which language:** the Settings › Language row; "Automatic" (the default) follows the website's Language setting (`lang` in `localStorage["gassy-donkey-site"]`, on the web), then the browser's or phone's languages, then English. Saved as `settings.language` (save version 2).
+- **The loop**, like the website's: change the English, then `python3 tools/game_i18n.py extract` (writes `game/i18n/_strings.json`, every string the game shows), `todo --lang ja > work.json`, fill in each `"t"`, `apply work.json`, then re-run `tools/make_game_fonts.py` and the tests. `check` runs in CI: it fails on a stale `_strings.json` or a `%d`/`%s` that doesn't match (Godot's `%` can't reorder them, so keep their order); missing strings are only reported. Names follow `content/i18n/<code>/glossary.json` (by sound, never translated).
+- **Fonts:** Comic Relief has only Latin letters. `tools/make_game_fonts.py` cuts Noto Sans CJK (SC/JP/KR), Arabic, Thai, Devanagari, Noto Sans (Vietnamese) and Symbols 2 down to the letters the translations use and writes `game/fonts/i18n/`; `UiTheme.set_language()` hangs them behind Comic Relief, the player's own Chinese/Japanese/Korean font first. Vietnamese uses Noto Sans for whole words. The test fails if any letter has no font.
+- **Right to left (Arabic):** the game is laid out left to right (`project.godot`), so things placed at fixed spots stay put; `UiTheme.mirror_contents()` mirrors what's inside each panel and column on a `Screen`. Labels and buttons made by `UiTheme` read their text's own direction. The run itself stays left to right.
+- **Line breaks:** the web build leaves out Godot's line-breaking data (about 4.8 MB), so `Lang.breakable()` adds invisible break points between Chinese and Japanese characters. Thai breaks only at spaces: keep spaces between Thai phrases.
+- **The 2016 port** keeps its 2016 English (`auto_translate_mode` off, a Port extra); its two 2026 help lines are translated.
 
 ## Game style
 GDScript with tabs, typed variables where practical, `snake_case` files and functions, one responsibility per script. Plain, short docs.
@@ -113,6 +126,7 @@ The website is also published at `/zh/`, `/ja/`, `/pt/`, `/es/`, `/ar/`, `/ko/`,
 - A language is offered to search engines (`hreflang`) and to the browser-language auto-select only once a page is 90% translated (`INDEX_COVERAGE` in tools/i18n.ts).
 - **Adding a language:** create `content/i18n/<code>/meta.json` and `glossary.json` (copy another language's), add the code to `site.config.json`, then run the loop. Requests come in through the "Add a language" issue form, which the Settings menu's "Want a language added?" link opens.
 - `npm run dev` shows English only, live. Translated pages exist only after `npm run build`.
+- **The game is translated too** (`game/i18n/`, see "Game translations"). When a page names something on the finished game's screens, use the game's own translation, so the page matches what the player sees; the 2016 port's buttons stay in English (each glossary's `game_text`).
 
 ## Website settings
 The gear (top right, `src/components/Gear.astro`) opens Settings (`src/components/SettingsDialog.astro`): Language, "Want a language added?", Text size, as on husbandoutworld.com, and **App**: the Install app button (`src/components/reusable/InstallApp.astro`, from Deovandski/Deovandski, #1). It shows the button only when the browser can install the site right now, otherwise how to (Chrome on Android, Share → Add to Home Screen on iPhone); it saves nothing. Installing opens straight into the game (`start_url` is `play/`). Last comes **Stats for nerds**: a black DEBUG button (green text) that opens `/debug/` (see below). The × at the top right closes the dialog (there is no Done button), and so does Esc. `src/scripts/settings.ts` saves the choices in `localStorage` under `gassy-donkey-site` (`lang`, `size`); the inline script in `Base.astro` applies them before the page paints. Text size scales every font size through `--scale` (17px = 1). Add more settings (theme, a Vraki mode, …) to the same dialog and the same storage key, and list them in PRIVACY.md.

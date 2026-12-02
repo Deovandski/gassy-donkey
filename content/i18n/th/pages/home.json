@@ -33,7 +33,7 @@
  },
  "473bd4087262": {
   "en": "World 2, Earth – Desert: the donkey on a sandstone ledge above the cactus.",
-  "t": "โลก 2 Earth – Desert: ลาอยู่บนแท่นหินทรายเหนือกระบองเพชร"
+  "t": "โลก 2 โลก – ทะเลทราย: ลาอยู่บนแท่นหินทรายเหนือกระบองเพชร"
  },
  "496b7f0af277": {
   "en": "This website and the game have no cookies, no analytics, no ads and no accounts. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\" data-astro-cid-lcdefpme=\"\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/gassy-donkey/issues\" data-astro-cid-lcdefpme=\"\">GitHub issues</a>.",
@@ -51,13 +51,13 @@
   "en": "Brought to you by Deovandski, author of the #HusbandOutWorld series and CEO/Founder of Wizard Deo Solutions. Have fun! If you want to support me, buy the eBooks on Amazon. <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" data-astro-cid-lcdefpme=\"\">The eBooks on Amazon</a> · <a href=\"https://husbandoutworld.com/\" data-astro-cid-lcdefpme=\"\">#HusbandOutWorld</a>",
   "t": "นำเสนอโดย Deovandski ผู้เขียนซีรีส์ #HusbandOutWorld และ CEO/ผู้ก่อตั้ง Wizard Deo Solutions ขอให้สนุก! ถ้าอยากสนับสนุน ซื้ออีบุ๊กบน Amazon ได้เลย <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" data-astro-cid-lcdefpme=\"\">อีบุ๊กบน Amazon</a> · <a href=\"https://husbandoutworld.com/\" data-astro-cid-lcdefpme=\"\">#HusbandOutWorld</a>"
  },
- "5a201187a164": {
-  "en": "The game saves your progress (level, stats, stages, achievements and sound settings) in this browser's storage, so you can carry on next time. It never leaves your device; clearing the site's data wipes it, and so does Settings › Reset all progress in the game.",
-  "t": "เกมบันทึกความคืบหน้าของคุณ (เลเวล ค่าพลัง ด่าน ความสำเร็จ และการตั้งค่าเสียง) ไว้ในพื้นที่เก็บข้อมูลของเบราว์เซอร์นี้ เพื่อให้เล่นต่อได้ครั้งหน้า ข้อมูลไม่เคยออกจากอุปกรณ์ของคุณ การล้างข้อมูลของเว็บไซต์จะลบมัน และ Settings › Reset all progress ในเกมก็ลบได้เช่นกัน"
- },
  "5b8bb36b1ade": {
   "en": "Running through World 1, Earth – Amazon: hearts, gas, distance and level at the top, the fart and headbutt buttons on the left.",
-  "t": "วิ่งในโลก 1 Earth – Amazon: หัวใจ แก๊ส ระยะทาง และเลเวลอยู่ด้านบน ปุ่มตดและโขกหัวอยู่ทางซ้าย"
+  "t": "วิ่งในโลก 1 โลก – แอมะซอน: หัวใจ แก๊ส ระยะทาง และเลเวลอยู่ด้านบน ปุ่มตดและโขกหัวอยู่ทางซ้าย"
+ },
+ "5e71dd5f4a71": {
+  "en": "The game saves your progress (level, stats, stages, achievements, sound and language settings) in this browser's storage, so you can carry on next time. It never leaves your device; clearing the site's data wipes it, and so does Settings › Reset all progress in the game. To pick its language, the game reads this site's Language setting and your browser's languages; it sends nothing.",
+  "t": "เกมบันทึกความคืบหน้าของคุณ (เลเวล ค่าพลัง ด่าน ความสำเร็จ และการตั้งค่าเสียงและภาษา) ไว้ในพื้นที่เก็บข้อมูลของเบราว์เซอร์นี้ เพื่อให้เล่นต่อได้ครั้งหน้า ข้อมูลไม่เคยออกจากอุปกรณ์ของคุณ การล้างข้อมูลของเว็บไซต์จะลบมัน และ การตั้งค่า › รีเซ็ตความคืบหน้าทั้งหมด ในเกมก็ลบได้เช่นกัน เพื่อเลือกภาษา เกมจะอ่านการตั้งค่าภาษาของเว็บไซต์นี้และภาษาของเบราว์เซอร์ โดยไม่ส่งอะไรออกไปเลย"
  },
  "660251a2f72c": {
   "en": "Gassy Donkey",
@@ -125,7 +125,7 @@
  },
  "b7ae1d8072ff": {
   "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets say \"Coming soon!\", as they did in 2016.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">สองโลก โลกละสามด่าน:</strong> Earth – Amazon และ Earth – Desert ช่วงแรกของแผนปี 2016 ดาวเคราะห์อื่นขึ้นว่า \"Coming soon!\" เหมือนปี 2016"
+  "t": "<strong data-astro-cid-lcdefpme=\"\">สองโลก โลกละสามด่าน:</strong> โลก – แอมะซอน และ โลก – ทะเลทราย ช่วงแรกของแผนปี 2016 ดาวเคราะห์อื่นขึ้นว่า \"เร็ว ๆ นี้!\" เหมือนปี 2016"
  },
  "ba409f8fe9b0": {
   "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",

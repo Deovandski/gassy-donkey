@@ -30,6 +30,8 @@ func _ready() -> void:
 	layer = 10
 	process_mode = Node.PROCESS_MODE_ALWAYS
 	var root := Control.new()
+	# The run stays left to right in every language (the donkey runs right; fart and headbutt are on the left).
+	root.layout_direction = Control.LAYOUT_DIRECTION_LTR
 	root.set_anchors_preset(Control.PRESET_FULL_RECT)
 	root.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	root.theme = UiTheme.theme()
@@ -50,7 +52,7 @@ func _ready() -> void:
 	_gas = _bar(Color(0.62, 0.83, 0.42), Vector2(200, 24))
 	_gas.max_value = run.GAS_MAX
 	gas_row.add_child(_gas)
-	var gas_label := UiTheme.label("Gas", 18, Color.WHITE, true)
+	var gas_label := UiTheme.label(tr("Gas"), 18, Color.WHITE, true)
 	gas_row.add_child(gas_label)
 	tl.add_child(gas_row)
 
@@ -136,7 +138,7 @@ func _build_touch() -> void:
 		b.passby_press = false
 		b.name = "Touch_" + spec[0]
 		add_child(b)
-	_hint = UiTheme.label("Tap the right side to jump (twice to go up a level) · swipe down to drop", 22, Color.WHITE, true)
+	_hint = UiTheme.label(tr("Tap the right side to jump (twice to go up a level) · swipe down to drop"), 22, Color.WHITE, true)
 	_hint.set_anchors_and_offsets_preset(Control.PRESET_CENTER_BOTTOM)
 	_hint.grow_horizontal = Control.GROW_DIRECTION_BOTH
 	_hint.position.y = -50
@@ -200,12 +202,12 @@ func refresh() -> void:
 	_gas.value = run.gas
 	_gas.modulate = Color(1.3, 1.3, 0.7) if run.gas >= run.GAS_MAX - 0.5 else Color.WHITE
 	_distance.value = minf(run.x, run.layout["length"])
-	_distance_label.text = "%d / %d m" % [int(run.metres()), int(run.stage["length_m"])]
-	_speed.text = "Speed %d" % Progression.speed_level(run.metres(), run.speed_data)
+	_distance_label.text = tr("%d / %d m") % [int(run.metres()), int(run.stage["length_m"])]
+	_speed.text = tr("Speed %d") % Progression.speed_level(run.metres(), run.speed_data)
 	var xp: int = int(SaveManager.data["xp"]) + run.xp_run
 	var level := Progression.level_for_xp(xp, SaveManager.xp_table())
 	var p := Progression.level_progress(xp, SaveManager.xp_table())
-	_level.text = "LV %d   XP %d" % [level, xp]
+	_level.text = tr("LV %d   XP %d") % [level, xp]
 	_xp.max_value = maxi(1, p.y)
 	_xp.value = p.x if p.y > 0 else 1
 
@@ -261,10 +263,10 @@ func toast(text: String, seconds := 1.5) -> void:
 func _build_pause(root: Control) -> void:
 	_pause_panel = _panel_screen(root)
 	var v: VBoxContainer = _pause_panel.get_meta("box")
-	v.add_child(UiTheme.title("Paused", 56))
-	v.add_child(UiTheme.button("Keep running", resume, 340))
-	v.add_child(UiTheme.button("Start the stage again", func() -> void: Router.go("run", Router.params), 340))
-	v.add_child(UiTheme.button("Back to the worlds", _to_map, 340))
+	v.add_child(UiTheme.title(tr("Paused"), 56))
+	v.add_child(UiTheme.button(tr("Keep running"), resume, 340))
+	v.add_child(UiTheme.button(tr("Start the stage again"), func() -> void: Router.go("run", Router.params), 340))
+	v.add_child(UiTheme.button(tr("Back to the worlds"), _to_map, 340))
 	_pause_panel.visible = false
 
 
@@ -281,6 +283,7 @@ func _panel_screen(root: Control) -> Control:
 	var v := VBoxContainer.new()
 	v.add_theme_constant_override("separation", 14)
 	v.alignment = BoxContainer.ALIGNMENT_CENTER
+	v.layout_direction = Control.LAYOUT_DIRECTION_LOCALE  # pause and results read right to left in Arabic
 	panel.add_child(v)
 	dim.set_meta("box", v)
 	return dim
@@ -306,37 +309,39 @@ func _to_map() -> void:
 func show_results(r: Dictionary) -> void:
 	_results = _panel_screen(get_child(0))
 	var v: VBoxContainer = _results.get_meta("box")
-	v.add_child(UiTheme.title("Stage clear!" if r["finished"] else "Out of hearts!", 56))
+	v.add_child(UiTheme.title(tr("Stage clear!") if r["finished"] else tr("Out of hearts!"), 56))
 	var lines := [
-		"Distance: %d / %d m" % [r["metres"], r["length"]],
-		"%s: %d / %d%s" % [str(r["gas_name"]).capitalize(), r["gas"], r["gas_total"], "   ★ all of it!" if r["gas"] >= r["gas_total"] and r["gas_total"] > 0 else ""],
-		"Enemies beaten: %d" % r["enemies"],
-		"XP: %d (distance %d, pickups and enemies %d%s)" % [r["xp"], r["xp_distance"], r["xp_items"], (", finish %d" % r["xp_finish"]) if r["finished"] else ""],
+		tr("Distance: %d / %d m") % [r["metres"], r["length"]],
+		tr("%s: %d / %d") % [tr(str(r["gas_name"])).capitalize(), r["gas"], r["gas_total"]]
+			+ ("   ★ " + tr("all of it!") if r["gas"] >= r["gas_total"] and r["gas_total"] > 0 else ""),
+		tr("Enemies beaten: %d") % r["enemies"],
+		(tr("XP: %d (distance %d, pickups and enemies %d, finish %d)") % [r["xp"], r["xp_distance"], r["xp_items"], r["xp_finish"]]) if r["finished"]
+			else tr("XP: %d (distance %d, pickups and enemies %d)") % [r["xp"], r["xp_distance"], r["xp_items"]],
 	]
 	if r["no_hit"]:
-		lines.append("Not a scratch!")
+		lines.append(tr("Not a scratch!"))
 	for line in lines:
 		v.add_child(UiTheme.label(line, 24, UiTheme.INK))
 	if r["levels"] > 0:
-		var lv := UiTheme.label("Level up! Level %d · spend your points in Character" % r["level"], 26, UiTheme.ORANGE, true)
+		var lv := UiTheme.label(tr("Level up! Level %d · spend your points in Character") % r["level"], 26, UiTheme.ORANGE, true)
 		v.add_child(lv)
 		Audio.play("level_up")
 	elif not r["finished"]:
-		v.add_child(UiTheme.label("Your XP is kept. Level up, raise your stats, try again!", 22, Color(0.35, 0.25, 0.15)))
+		v.add_child(UiTheme.label(tr("Your XP is kept. Level up, raise your stats, try again!"), 22, Color(0.35, 0.25, 0.15)))
 	for a in r["achievements"]:
-		v.add_child(UiTheme.label("Achievement: " + a, 22, Color(0.15, 0.45, 0.6), true))
+		v.add_child(UiTheme.label(tr("Achievement: %s") % tr(a), 22, Color(0.15, 0.45, 0.6), true))
 	var row := HBoxContainer.new()
 	row.add_theme_constant_override("separation", 14)
 	row.alignment = BoxContainer.ALIGNMENT_CENTER
 	var next: String = run.next_stage_id()
 	if r["finished"] and next != "" and SaveManager.is_stage_open(next):
-		var nb := UiTheme.button("Next stage", func() -> void:
+		var nb := UiTheme.button(tr("Next stage"), func() -> void:
 			Router.go("run", {"stage": next, "world_index": GameData.world_list().find(GameData.world_of_stage(next))}), 220)
 		row.add_child(nb)
-	row.add_child(UiTheme.button("Again", func() -> void: Router.go("run", Router.params), 180))
+	row.add_child(UiTheme.button(tr("Again"), func() -> void: Router.go("run", Router.params), 180))
 	if r["levels"] > 0 or SaveManager.free_points() > 0:
-		row.add_child(UiTheme.button("Character", func() -> void: Router.go("character"), 220))
-	row.add_child(UiTheme.button("Worlds", _to_map, 180))
+		row.add_child(UiTheme.button(tr("Character"), func() -> void: Router.go("character"), 220))
+	row.add_child(UiTheme.button(tr("Worlds"), _to_map, 180))
 	v.add_child(row)
 	row.get_child(0).grab_focus.call_deferred()
 	for b in get_children():

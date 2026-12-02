@@ -9,7 +9,7 @@ signal achievement_unlocked(id: String)
 signal leveled_up(level: int)
 
 const FORMAT := "gassy-donkey-save"
-const VERSION := 1
+const VERSION := 2
 const COUNTERS := ["farts", "super_farts", "mosquitoes", "tigers", "bears", "cowboys", "enemies", "corn", "distance_m", "runs", "stages_finished"]
 
 var save_path := "user://save.json"
@@ -39,7 +39,8 @@ static func default_data() -> Dictionary:
 		# Per achievement id: the date it was unlocked (YYYY-MM-DD).
 		"achievements": {},
 		"counters": counters,
-		"settings": {"music": 0.7, "sfx": 1.0, "touch_buttons": true},
+		# language: "auto" (the website's or the device's language) or a code from res://i18n/ (Lang, #10).
+		"settings": {"music": 0.7, "sfx": 1.0, "touch_buttons": true, "language": "auto"},
 	}
 
 
@@ -77,9 +78,15 @@ func apply(parsed: Dictionary) -> bool:
 	return true
 
 
-## Upgrades older saves one version at a time. (Version 1 is the first; nothing to do yet.)
-func _migrate(save: Dictionary, _from_version: int) -> Dictionary:
-	return save.duplicate(true)
+## Upgrades older saves one version at a time.
+func _migrate(save: Dictionary, from_version: int) -> Dictionary:
+	var out := save.duplicate(true)
+	if from_version < 2:
+		# 1 -> 2 (#10): the game can be translated; a save from before follows the website's or device's language.
+		var settings: Dictionary = out.get("settings", {}) if typeof(out.get("settings")) == TYPE_DICTIONARY else {}
+		settings["language"] = "auto"
+		out["settings"] = settings
+	return out
 
 
 static func _merge_defaults(save: Dictionary, defaults: Dictionary) -> Dictionary:

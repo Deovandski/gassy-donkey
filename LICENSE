@@ -18,6 +18,9 @@ Not covered by this license
 - The fonts in game/fonts/: Comic Relief (Copyright 2013 The Comic Relief Project Authors) and Liberation Sans
   (Copyright (c) 2012 Red Hat, Inc.; digitized data copyright (c) 2010 Google Corporation), each included unaltered
   under the SIL Open Font License 1.1 (game/fonts/*-OFL.txt).
+- The Noto fonts in game/fonts/i18n/ (Noto Sans CJK: Copyright 2014-2021 Adobe; Noto Sans, Arabic, Thai, Devanagari,
+  Symbols 2: Copyright 2022 The Noto Project Authors), cut down to the letters the game uses, under the SIL Open Font
+  License 1.1 (game/fonts/i18n/NotoSans-OFL.txt).
 - The Godot Engine, which the web and Android builds contain, under its own MIT license (https://godotengine.org/license).
 - The planet pictures in legacy/2016-unity/Assets/Sprites/Menu Scene/Stars.png and their copies came with the 2016
   project. Their source isn't recorded; they are most likely NASA images, which are generally not copyrighted in the
