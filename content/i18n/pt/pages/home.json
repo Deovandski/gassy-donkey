@@ -83,10 +83,6 @@
   "en": "The Stats for nerds page (Settings › DEBUG) shows what your browser tells the page about itself, such as your browser, screen, connection and page timings. It only shows this to you: nothing is saved and nothing is sent anywhere.",
   "t": "A página Estatísticas para nerds (Configurações › DEBUG) mostra o que o seu navegador conta à página sobre si mesmo, como o navegador, a tela, a conexão e os tempos da página. Ela só mostra isso para você: nada é salvo e nada é enviado a lugar nenhum."
  },
- "7479e1a1ae3f": {
-  "en": "Each stage is a run to the finish flag. The donkey speeds up every 200 metres. Hearts go when you bump into things, get bitten or fall in a pit; run out and the run ends, but the XP you earned is kept, so you come back stronger.",
-  "t": "Cada fase é uma corrida até a bandeira de chegada. O burro acelera a cada 200 metros. Você perde corações quando bate em algo, é mordido ou cai num buraco; se acabarem, a corrida termina, mas o XP ganho fica, e você volta mais forte."
- },
  "78bd47823cb7": {
   "en": "<kbd data-astro-cid-lcdefpme=\"\">A</kbd>, <kbd data-astro-cid-lcdefpme=\"\">←</kbd> or <kbd data-astro-cid-lcdefpme=\"\">Z</kbd> fart; <kbd data-astro-cid-lcdefpme=\"\">D</kbd>, <kbd data-astro-cid-lcdefpme=\"\">→</kbd> or <kbd data-astro-cid-lcdefpme=\"\">X</kbd> headbutt.",
   "t": "<kbd data-astro-cid-lcdefpme=\"\">A</kbd>, <kbd data-astro-cid-lcdefpme=\"\">←</kbd> ou <kbd data-astro-cid-lcdefpme=\"\">Z</kbd> solta peido; <kbd data-astro-cid-lcdefpme=\"\">D</kbd>, <kbd data-astro-cid-lcdefpme=\"\">→</kbd> ou <kbd data-astro-cid-lcdefpme=\"\">X</kbd> dá cabeçada."
@@ -102,6 +98,10 @@
  "870a742c6a78": {
   "en": "Swipe down on the right side to drop down a level.",
   "t": "Deslize para baixo no lado direito para descer um nível."
+ },
+ "897636daed6b": {
+  "en": "Each stage is a run to the finish flag. The donkey speeds up every 200 metres. Hearts go when you bump into things or get bitten. Run out, or fall in a pit, and the run ends, but the XP you earned is kept, so you come back stronger.",
+  "t": "Cada fase é uma corrida até a bandeira de chegada. O burro acelera a cada 200 metros. Você perde corações quando bate em algo ou é mordido. Se acabarem, ou se você cair num buraco, a corrida termina, mas o XP ganho fica, e você volta mais forte."
  },
  "935edbe91f7d": {
   "en": "Pictures",

@@ -65,6 +65,7 @@ var _mosquitoes_left: Array = []
 var gas_got := 0
 var enemies := 0
 var was_hit := false
+var fell := false
 var xp_run := 0
 var over := false
 var finished := false
@@ -503,30 +504,16 @@ func _hurt() -> void:
 		_end(false)
 
 
-## Fell in a pit: it costs a heart, and the donkey comes back on the floor just past the pit.
+## Fell in a pit: the run ends there (Deo, #13), keeping the XP earned so far, like running out of hearts.
 func _fell_in_pit() -> void:
 	if over:
 		return
-	var pit := StageGenerator.pit_behind(layout, x)
-	hearts -= 1
 	was_hit = true
 	if autoplay:
 		print("  fell in a pit at %d m" % metres())
-	Audio.play("hurt")
+	fell = true
 	hud.shake()
-	if hearts <= 0:
-		_end(false)
-		return
-	if not pit.is_empty():
-		x = float(pit["x1"]) + 70.0
-	y = StageGenerator.FLOOR_Y
-	vy = 0
-	surface = 0
-	jumps = 0
-	drop_tier = -1
-	in_water = false
-	invulnerable = INVULNERABLE
-	hud.float_text(tr("Oops! Fell in a pit"), Vector2(x, y - 140), Color(1, 0.6, 0.6))
+	_end(false)
 
 
 func _on_bite(c: Chaser) -> void:
@@ -592,7 +579,7 @@ func _end(done: bool) -> void:
 		"finished": done, "metres": m, "length": int(stage["length_m"]),
 		"gas": gas_got, "gas_total": layout["gas"].size(), "gas_name": world_data["gas_item_name"],
 		"enemies": enemies, "xp_items": xp_run, "xp_distance": distance_xp, "xp_finish": finish_xp, "xp": total,
-		"levels": levels, "level": level_before + levels, "achievements": new_achievements, "no_hit": done and not was_hit,
+		"levels": levels, "level": level_before + levels, "achievements": new_achievements, "no_hit": done and not was_hit, "fell": fell,
 	})
 
 

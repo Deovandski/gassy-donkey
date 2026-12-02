@@ -85,7 +85,7 @@ func test_everything_can_be_passed_at_rank_1() -> void:
 
 
 ## Pits (#8): every stage with a pit_chance has some, and each one is fair: a rank-1 single jump at the
-## speed there clears it, with a clear run-up, room to come back after, and no water, tiger or platform
+## speed there clears it, with a clear run-up, room to land after, and no water, tiger or platform
 ## end that would push the donkey in.
 func test_pits_are_fair() -> void:
 	var speed: Dictionary = GameData.worlds["speed"]
@@ -123,4 +123,3 @@ func test_footing_at_a_pit_edge() -> void:
 	check(not StageGenerator.footing(l, 1000.0 + StageGenerator.FOOT - 1)["pit"], "one foot on the near edge")
 	check(StageGenerator.footing(l, 1100.0)["pit"], "nothing under the middle")
 	check(not StageGenerator.footing(l, 1200.0 - StageGenerator.FOOT + 1)["pit"], "one foot on the far edge")
-	check_eq(StageGenerator.pit_behind(l, 1250.0)["x1"], 1200.0, "the pit just passed")

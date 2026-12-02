@@ -83,10 +83,6 @@
   "en": "The Stats for nerds page (Settings › DEBUG) shows what your browser tells the page about itself, such as your browser, screen, connection and page timings. It only shows this to you: nothing is saved and nothing is sent anywhere.",
   "t": "Stats for nerds のページ（設定 › DEBUG）には、ブラウザがページに伝える自分自身の情報（ブラウザ、画面、接続、ページの読み込み時間など）が表示されます。あなたに見せるだけで、何も保存されず、どこにも送られません。"
  },
- "7479e1a1ae3f": {
-  "en": "Each stage is a run to the finish flag. The donkey speeds up every 200 metres. Hearts go when you bump into things, get bitten or fall in a pit; run out and the run ends, but the XP you earned is kept, so you come back stronger.",
-  "t": "各ステージはゴールの旗までのラン。ロバは 200 メートルごとに速くなります。ぶつかったり、噛まれたり、穴に落ちたりするとハートが減り、なくなるとランは終わりますが、得た XP は残るので、強くなって戻ってこられます。"
- },
  "78bd47823cb7": {
   "en": "<kbd data-astro-cid-lcdefpme=\"\">A</kbd>, <kbd data-astro-cid-lcdefpme=\"\">←</kbd> or <kbd data-astro-cid-lcdefpme=\"\">Z</kbd> fart; <kbd data-astro-cid-lcdefpme=\"\">D</kbd>, <kbd data-astro-cid-lcdefpme=\"\">→</kbd> or <kbd data-astro-cid-lcdefpme=\"\">X</kbd> headbutt.",
   "t": "<kbd data-astro-cid-lcdefpme=\"\">A</kbd>、<kbd data-astro-cid-lcdefpme=\"\">←</kbd> または <kbd data-astro-cid-lcdefpme=\"\">Z</kbd> でおなら、<kbd data-astro-cid-lcdefpme=\"\">D</kbd>、<kbd data-astro-cid-lcdefpme=\"\">→</kbd> または <kbd data-astro-cid-lcdefpme=\"\">X</kbd> で頭突き。"
@@ -102,6 +98,10 @@
  "870a742c6a78": {
   "en": "Swipe down on the right side to drop down a level.",
   "t": "右側で下にスワイプすると一段下へ。"
+ },
+ "897636daed6b": {
+  "en": "Each stage is a run to the finish flag. The donkey speeds up every 200 metres. Hearts go when you bump into things or get bitten. Run out, or fall in a pit, and the run ends, but the XP you earned is kept, so you come back stronger.",
+  "t": "各ステージはゴールの旗までのラン。ロバは 200 メートルごとに速くなります。ぶつかったり噛まれたりするとハートが減ります。ハートがなくなるか穴に落ちるとランは終わりますが、得た XP は残るので、強くなって戻ってこられます。"
  },
  "935edbe91f7d": {
   "en": "Pictures",

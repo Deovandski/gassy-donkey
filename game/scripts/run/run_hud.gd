@@ -309,7 +309,7 @@ func _to_map() -> void:
 func show_results(r: Dictionary) -> void:
 	_results = _panel_screen(get_child(0))
 	var v: VBoxContainer = _results.get_meta("box")
-	v.add_child(UiTheme.title(tr("Stage clear!") if r["finished"] else tr("Out of hearts!"), 56))
+	v.add_child(UiTheme.title(tr("Stage clear!") if r["finished"] else (tr("Fell in a pit!") if r.get("fell", false) else tr("Out of hearts!")), 56))
 	var lines := [
 		tr("Distance: %d / %d m") % [r["metres"], r["length"]],
 		tr("%s: %d / %d") % [tr(str(r["gas_name"])).capitalize(), r["gas"], r["gas_total"]]

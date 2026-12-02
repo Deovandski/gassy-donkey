@@ -83,10 +83,6 @@
   "en": "The Stats for nerds page (Settings › DEBUG) shows what your browser tells the page about itself, such as your browser, screen, connection and page timings. It only shows this to you: nothing is saved and nothing is sent anywhere.",
   "t": "หน้าสถิติสำหรับคนเนิร์ด (การตั้งค่า › DEBUG) แสดงสิ่งที่เบราว์เซอร์ของคุณบอกหน้าเว็บเกี่ยวกับตัวมันเอง เช่น เบราว์เซอร์ หน้าจอ การเชื่อมต่อ และเวลาโหลดหน้า โดยแสดงให้คุณเห็นเท่านั้น ไม่มีการบันทึกและไม่มีการส่งข้อมูลไปที่ใด"
  },
- "7479e1a1ae3f": {
-  "en": "Each stage is a run to the finish flag. The donkey speeds up every 200 metres. Hearts go when you bump into things, get bitten or fall in a pit; run out and the run ends, but the XP you earned is kept, so you come back stronger.",
-  "t": "แต่ละด่านคือการวิ่งไปถึงธงเส้นชัย ลาจะเร็วขึ้นทุก 200 เมตร หัวใจจะหายเมื่อชนสิ่งของ ถูกกัด หรือตกหลุม ถ้าหมด การวิ่งรอบนั้นจะจบ แต่ XP ที่ได้ยังอยู่ คุณจึงกลับมาได้อย่างแข็งแกร่งขึ้น"
- },
  "78bd47823cb7": {
   "en": "<kbd data-astro-cid-lcdefpme=\"\">A</kbd>, <kbd data-astro-cid-lcdefpme=\"\">←</kbd> or <kbd data-astro-cid-lcdefpme=\"\">Z</kbd> fart; <kbd data-astro-cid-lcdefpme=\"\">D</kbd>, <kbd data-astro-cid-lcdefpme=\"\">→</kbd> or <kbd data-astro-cid-lcdefpme=\"\">X</kbd> headbutt.",
   "t": "<kbd data-astro-cid-lcdefpme=\"\">A</kbd>, <kbd data-astro-cid-lcdefpme=\"\">←</kbd> หรือ <kbd data-astro-cid-lcdefpme=\"\">Z</kbd> ตด; <kbd data-astro-cid-lcdefpme=\"\">D</kbd>, <kbd data-astro-cid-lcdefpme=\"\">→</kbd> หรือ <kbd data-astro-cid-lcdefpme=\"\">X</kbd> โขกหัว"
@@ -102,6 +98,10 @@
  "870a742c6a78": {
   "en": "Swipe down on the right side to drop down a level.",
   "t": "ปัดลงทางด้านขวาเพื่อลงหนึ่งชั้น"
+ },
+ "897636daed6b": {
+  "en": "Each stage is a run to the finish flag. The donkey speeds up every 200 metres. Hearts go when you bump into things or get bitten. Run out, or fall in a pit, and the run ends, but the XP you earned is kept, so you come back stronger.",
+  "t": "แต่ละด่านคือการวิ่งไปถึงธงเส้นชัย ลาจะเร็วขึ้นทุก 200 เมตร หัวใจจะหายเมื่อชนสิ่งของหรือถูกกัด ถ้าหัวใจหมด หรือตกหลุม การวิ่งรอบนั้นจะจบ แต่ XP ที่ได้ยังอยู่ คุณจึงกลับมาได้อย่างแข็งแกร่งขึ้น"
  },
  "935edbe91f7d": {
   "en": "Pictures",

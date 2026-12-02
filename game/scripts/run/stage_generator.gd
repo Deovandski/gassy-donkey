@@ -28,7 +28,7 @@ const JUMP_HEIGHT := 165.0
 const FOOT := 25.0
 ## Pits: their width a donkey must jump, as a share of a rank-1 single jump at the speed there.
 const PIT_SHARE := [0.4, 0.65]
-## Room kept clear around a pit: before it (a run-up), after it (where a fallen donkey comes back).
+## Room kept clear around a pit: before it (a run-up) and after it (room to land).
 const PIT_BEFORE := 500.0
 const PIT_AFTER := 400.0
 
@@ -212,21 +212,13 @@ static func _in_pit(layout: Dictionary, x: float, margin: float) -> bool:
 	return false
 
 
-## Too close to a pit for a thing: it needs a clear run-up before and room to come back after.
+## Too close to a pit for a thing: it needs a clear run-up before and room to land after.
 static func _near_pit(layout: Dictionary, x: float) -> bool:
 	for g in layout["ground"]:
 		if g["pit"] and x > g["x0"] - PIT_BEFORE and x < g["x1"] + PIT_AFTER:
 			return true
 	return false
 
-
-## The pit at or just behind x (a donkey that fell may have drifted past its far edge).
-static func pit_behind(layout: Dictionary, x: float) -> Dictionary:
-	var best := {}
-	for g in layout["ground"]:
-		if g["pit"] and g["x0"] <= x + FOOT and (best.is_empty() or g["x0"] > best["x0"]):
-			best = g
-	return best
 
 
 static func _shuffle(arr: Array, rng: RandomNumberGenerator) -> void:
