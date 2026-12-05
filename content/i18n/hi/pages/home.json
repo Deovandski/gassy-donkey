@@ -59,6 +59,10 @@
   "en": "The game saves your progress (level, stats, stages, achievements, sound and language settings) in this browser's storage, so you can carry on next time. It never leaves your device; clearing the site's data wipes it, and so does Settings › Reset all progress in the game. To pick its language, the game reads this site's Language setting and your browser's languages; it sends nothing.",
   "t": "गेम आपकी प्रगति (लेवल, क्षमताएँ, लेवल पार, उपलब्धियाँ, आवाज़ और भाषा की सेटिंग) इस ब्राउज़र के स्टोरेज में सहेजता है, ताकि आप अगली बार वहीं से खेल सकें। यह कभी आपके डिवाइस से बाहर नहीं जाती; साइट का डेटा मिटाने से यह मिट जाती है, और गेम में सेटिंग्स › सारी प्रगति रीसेट करें से भी। भाषा चुनने के लिए गेम इस साइट की भाषा सेटिंग और आपके ब्राउज़र की भाषाएँ पढ़ता है; वह कुछ भी नहीं भेजता।"
  },
+ "65a6672d9df9": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets show \"-----\": the project is wrapping up, so no more worlds are coming.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">दो दुनियाएँ, हर एक में तीन लेवल:</strong> पृथ्वी – अमेज़न और पृथ्वी – रेगिस्तान, 2016 की योजना का पहला चरण। बाकी ग्रहों पर \"-----\" दिखता है: प्रोजेक्ट समाप्ति की ओर है, इसलिए अब और दुनियाएँ नहीं आएँगी।"
+ },
  "660251a2f72c": {
   "en": "Gassy Donkey",
   "t": "Gassy Donkey"
@@ -122,10 +126,6 @@
  "b4eabb4d8952": {
   "en": "The Character menu: one point per level for health, farting power, jump power and headbutt power.",
   "t": "किरदार मेनू: हर लेवल पर सेहत, पाद की ताकत, छलाँग की ताकत और सिर की टक्कर की ताकत के लिए एक पॉइंट।"
- },
- "b7ae1d8072ff": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets say \"Coming soon!\", as they did in 2016.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">दो दुनियाएँ, हर एक में तीन लेवल:</strong> पृथ्वी – अमेज़न और पृथ्वी – रेगिस्तान, 2016 की योजना का पहला चरण। बाकी ग्रहों पर 2016 की तरह \"जल्द आ रहा है!\" लिखा है।"
  },
  "ba409f8fe9b0": {
   "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",

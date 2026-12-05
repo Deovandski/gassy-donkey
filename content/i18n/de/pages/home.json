@@ -59,6 +59,10 @@
   "en": "The game saves your progress (level, stats, stages, achievements, sound and language settings) in this browser's storage, so you can carry on next time. It never leaves your device; clearing the site's data wipes it, and so does Settings › Reset all progress in the game. To pick its language, the game reads this site's Language setting and your browser's languages; it sends nothing.",
   "t": "Das Spiel speichert deinen Fortschritt (Stufe, Werte, Levels, Erfolge, Ton- und Spracheinstellungen) im Speicher dieses Browsers, damit du nächstes Mal weitermachen kannst. Er verlässt nie dein Gerät; wenn du die Daten der Seite löschst, ist er weg, und Einstellungen › Ganzen Fortschritt löschen im Spiel löscht ihn auch. Um seine Sprache zu wählen, liest das Spiel die Spracheinstellung dieser Seite und die Sprachen deines Browsers; es sendet nichts."
  },
+ "65a6672d9df9": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets show \"-----\": the project is wrapping up, so no more worlds are coming.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">Zwei Welten mit je drei Levels:</strong> Erde – Amazonas und Erde – Wüste, die erste Phase des Plans von 2016. Die anderen Planeten zeigen „-----“: Das Projekt wird abgeschlossen, es kommen keine weiteren Welten."
+ },
  "660251a2f72c": {
   "en": "Gassy Donkey",
   "t": "Gassy Donkey"
@@ -122,10 +126,6 @@
  "b4eabb4d8952": {
   "en": "The Character menu: one point per level for health, farting power, jump power and headbutt power.",
   "t": "Das Charaktermenü: ein Punkt pro Stufe für Gesundheit, Furzkraft, Sprungkraft und Kopfstoßkraft."
- },
- "b7ae1d8072ff": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets say \"Coming soon!\", as they did in 2016.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">Zwei Welten mit je drei Levels:</strong> Erde – Amazonas und Erde – Wüste, die erste Phase des Plans von 2016. Die anderen Planeten zeigen „Bald verfügbar!“, wie schon 2016."
  },
  "ba409f8fe9b0": {
   "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",

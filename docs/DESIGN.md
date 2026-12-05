@@ -24,7 +24,7 @@ Where every part of the finished game comes from: the 2014 BIDU sketch (`legacy/
 | A dynamic leveling wall instead of wait times or money walls | 2016 notes p.2 | XP is kept even when a run fails; recommended levels never lock |
 | Control overlay: speed, ×1.2 every 200 m; HP and gas left; XP and LV right; big jump area | 2016 notes p.3 | HUD; speed ×1.2 every 200 m (capped at ×2) |
 | Character menu: one point per level for health, farting power, jump power (for higher gravity), head attack power; boxes per stat | 2016 notes p.4 | Character screen, 5 boxes per stat, stats start at 1 |
-| Release a few worlds first, the rest later ("World 3: Coming soon!") | 2016 notes p.5 | Phase I worlds playable, other planets "Coming soon!" |
+| Release a few worlds first, the rest later ("World 3: Coming soon!") | 2016 notes p.5 | Phase I worlds playable, other planets show "-----" (Deo, #18; was "Coming soon!") |
 | Planet carousel with swipes, planet names, rotating Sun, flying vessel | 2016 Unity project | world select and menu backgrounds reuse the ported scripts |
 | Donkey run frames 1–4, frame 5 head down | 2016 sprites | run animation; frame 5 for the headbutt; frame 3 in the air |
 | Space donkey (helmet) frames | 2016 sprites | floats beside the planets on the world select |
@@ -74,3 +74,4 @@ Where every part of the finished game comes from: the 2014 BIDU sketch (`legacy/
 | 2026-12 | A fall costs a heart and the donkey comes back just past the pit | Claude | changed | Proposed in #13 to work like any other hit; Deo chose "have it fail the run" | `run.gd` `_fell_in_pit()` |
 | 2026-12 | Falling in a pit ends the run (the XP earned so far is kept, like running out of hearts) | Deo (#13) | kept | Deo: "Have it fail the run" | `run.gd` `_fell_in_pit()` |
 | 2026-12 | An "Experimental stuff!" banner on the main menu, the 2016 port's menu (a Port extra) and the README: Deo is archiving his game dev learning in public | Deo (#16) | kept | Deo asked for it, on both versions; players see up front that this is a learning project kept in public, not a polished product. *(inferred)* | `UiTheme.experimental_banner()`, `main_menu.gd`, `original_2016.gd`, `README.md` |
+| 2026-12 | The planets that aren't open yet show "-----" instead of "Coming soon!" | Deo (#18) | changed | Deo: it's part of the project's wrap-up and closure. "Coming soon!" promised worlds that aren't coming | `world_select.gd` |

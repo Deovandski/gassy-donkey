@@ -59,6 +59,10 @@
   "en": "The game saves your progress (level, stats, stages, achievements, sound and language settings) in this browser's storage, so you can carry on next time. It never leaves your device; clearing the site's data wipes it, and so does Settings › Reset all progress in the game. To pick its language, the game reads this site's Language setting and your browser's languages; it sends nothing.",
   "t": "تحفظ اللعبة تقدّمك (المستوى والقدرات والمراحل والإنجازات وإعدادات الصوت واللغة) في تخزين هذا المتصفح، لتكمل في المرة القادمة. لا يغادر جهازك أبدًا؛ ومسح بيانات الموقع يمحوه، وكذلك الإعدادات › إعادة ضبط كل التقدم داخل اللعبة. ولاختيار لغتها، تقرأ اللعبة إعداد اللغة في هذا الموقع ولغات متصفحك؛ ولا ترسل شيئًا."
  },
+ "65a6672d9df9": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets show \"-----\": the project is wrapping up, so no more worlds are coming.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">عالمان، في كل منهما ثلاث مراحل:</strong> الأرض – الأمازون والأرض – الصحراء، المرحلة الأولى من خطة 2016. أما الكواكب الأخرى فتعرض «-----»: المشروع يقترب من نهايته، فلن تأتي عوالم أخرى."
+ },
  "660251a2f72c": {
   "en": "Gassy Donkey",
   "t": "Gassy Donkey"
@@ -122,10 +126,6 @@
  "b4eabb4d8952": {
   "en": "The Character menu: one point per level for health, farting power, jump power and headbutt power.",
   "t": "قائمة الشخصية: نقطة لكل مستوى للصحة وقوة إطلاق الريح وقوة القفز وقوة النطح."
- },
- "b7ae1d8072ff": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets say \"Coming soon!\", as they did in 2016.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">عالمان، في كل منهما ثلاث مراحل:</strong> الأرض – الأمازون والأرض – الصحراء، المرحلة الأولى من خطة 2016. أما الكواكب الأخرى فتقول «قريبًا!» كما في 2016."
  },
  "ba409f8fe9b0": {
   "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",

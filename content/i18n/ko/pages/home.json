@@ -59,6 +59,10 @@
   "en": "The game saves your progress (level, stats, stages, achievements, sound and language settings) in this browser's storage, so you can carry on next time. It never leaves your device; clearing the site's data wipes it, and so does Settings › Reset all progress in the game. To pick its language, the game reads this site's Language setting and your browser's languages; it sends nothing.",
   "t": "게임은 진행 상황(레벨, 능력, 스테이지, 업적, 소리와 언어 설정)을 이 브라우저의 저장소에 저장해 다음에 이어서 할 수 있게 합니다. 기기 밖으로 나가지 않으며, 사이트 데이터를 지우면 사라지고, 게임 안의 설정 › 모든 진행 상황 초기화로도 지워집니다. 언어를 고르기 위해 게임은 이 사이트의 언어 설정과 브라우저의 언어를 읽습니다. 아무것도 보내지 않습니다."
  },
+ "65a6672d9df9": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets show \"-----\": the project is wrapping up, so no more worlds are coming.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">월드 둘, 각각 스테이지 셋:</strong> 지구 – 아마존과 지구 – 사막, 2016년 계획의 첫 단계. 나머지 행성은 \"-----\"로 나옵니다. 프로젝트를 마무리하는 중이라 새 월드는 더 이상 나오지 않습니다."
+ },
  "660251a2f72c": {
   "en": "Gassy Donkey",
   "t": "Gassy Donkey"
@@ -122,10 +126,6 @@
  "b4eabb4d8952": {
   "en": "The Character menu: one point per level for health, farting power, jump power and headbutt power.",
   "t": "캐릭터 메뉴: 레벨마다 1포인트를 체력, 방귀 파워, 점프력, 박치기 파워에."
- },
- "b7ae1d8072ff": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets say \"Coming soon!\", as they did in 2016.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">월드 둘, 각각 스테이지 셋:</strong> 지구 – 아마존과 지구 – 사막, 2016년 계획의 첫 단계. 나머지 행성은 2016년처럼 \"곧 공개!\"라고 나옵니다."
  },
  "ba409f8fe9b0": {
   "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",

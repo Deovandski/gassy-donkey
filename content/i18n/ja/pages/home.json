@@ -59,6 +59,10 @@
   "en": "The game saves your progress (level, stats, stages, achievements, sound and language settings) in this browser's storage, so you can carry on next time. It never leaves your device; clearing the site's data wipes it, and so does Settings › Reset all progress in the game. To pick its language, the game reads this site's Language setting and your browser's languages; it sends nothing.",
   "t": "ゲームは進行状況（レベル、能力、ステージ、実績、サウンドと言語の設定）をこのブラウザのストレージに保存し、次回の続きに使います。端末の外に出ることはありません。サイトのデータを消すと消え、ゲーム内の 設定 › 進行状況をすべてリセット でも消えます。言語を選ぶために、ゲームはこのサイトの言語設定とブラウザの言語を読み取ります。何も送信しません。"
  },
+ "65a6672d9df9": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets show \"-----\": the project is wrapping up, so no more worlds are coming.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">2 つのワールド、各 3 ステージ：</strong>地球 – アマゾン と 地球 – 砂漠。2016 年の計画の第 1 フェーズです。ほかの惑星は「-----」と表示されます。プロジェクトは締めくくりに入っていて、新しいワールドはもう来ません。"
+ },
  "660251a2f72c": {
   "en": "Gassy Donkey",
   "t": "Gassy Donkey"
@@ -122,10 +126,6 @@
  "b4eabb4d8952": {
   "en": "The Character menu: one point per level for health, farting power, jump power and headbutt power.",
   "t": "キャラクターメニュー：レベルごとに 1 ポイントを、体力、おならパワー、ジャンプ力、頭突きパワーに。"
- },
- "b7ae1d8072ff": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets say \"Coming soon!\", as they did in 2016.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">2 つのワールド、各 3 ステージ：</strong>地球 – アマゾン と 地球 – 砂漠。2016 年の計画の第 1 フェーズです。ほかの惑星は 2016 年と同じく「近日公開！」と表示されます。"
  },
  "ba409f8fe9b0": {
   "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",

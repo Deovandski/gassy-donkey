@@ -59,6 +59,10 @@
   "en": "The game saves your progress (level, stats, stages, achievements, sound and language settings) in this browser's storage, so you can carry on next time. It never leaves your device; clearing the site's data wipes it, and so does Settings › Reset all progress in the game. To pick its language, the game reads this site's Language setting and your browser's languages; it sends nothing.",
   "t": "Gim menyimpan kemajuanmu (level, statistik, level yang selesai, pencapaian, serta pengaturan suara dan bahasa) di penyimpanan peramban ini, supaya kamu bisa melanjutkan lain kali. Data itu tidak pernah keluar dari perangkatmu; menghapus data situs akan menghapusnya, begitu juga Pengaturan › Atur ulang semua kemajuan di dalam gim. Untuk memilih bahasanya, gim membaca pengaturan Bahasa situs ini dan bahasa perambanmu; gim tidak mengirim apa pun."
  },
+ "65a6672d9df9": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets show \"-----\": the project is wrapping up, so no more worlds are coming.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">Dua dunia, masing-masing tiga level:</strong> Bumi – Amazon dan Bumi – Gurun, fase pertama rencana 2016. Planet lain menampilkan \"-----\": proyek ini sedang dirampungkan, jadi tidak ada dunia baru lagi."
+ },
  "660251a2f72c": {
   "en": "Gassy Donkey",
   "t": "Gassy Donkey"
@@ -122,10 +126,6 @@
  "b4eabb4d8952": {
   "en": "The Character menu: one point per level for health, farting power, jump power and headbutt power.",
   "t": "Menu karakter: satu poin per level untuk kesehatan, kekuatan kentut, kekuatan lompat, dan kekuatan seruduk."
- },
- "b7ae1d8072ff": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets say \"Coming soon!\", as they did in 2016.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">Dua dunia, masing-masing tiga level:</strong> Bumi – Amazon dan Bumi – Gurun, fase pertama rencana 2016. Planet lain bertuliskan \"Segera hadir!\", seperti pada 2016."
  },
  "ba409f8fe9b0": {
   "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",

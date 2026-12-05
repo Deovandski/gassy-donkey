@@ -59,6 +59,10 @@
   "en": "The game saves your progress (level, stats, stages, achievements, sound and language settings) in this browser's storage, so you can carry on next time. It never leaves your device; clearing the site's data wipes it, and so does Settings › Reset all progress in the game. To pick its language, the game reads this site's Language setting and your browser's languages; it sends nothing.",
   "t": "O jogo salva o seu progresso (nível, atributos, fases, conquistas e configurações de som e idioma) no armazenamento deste navegador, para você continuar da próxima vez. Ele nunca sai do seu aparelho; limpar os dados do site apaga tudo, e Configurações › Apagar todo o progresso no jogo também. Para escolher o idioma, o jogo lê a configuração de Idioma deste site e os idiomas do seu navegador; ele não envia nada."
  },
+ "65a6672d9df9": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets show \"-----\": the project is wrapping up, so no more worlds are coming.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">Dois mundos, três fases cada:</strong> Terra – Amazônia e Terra – Deserto, a primeira etapa do plano de 2016. Os outros planetas mostram \"-----\": o projeto está sendo encerrado, então não virão mais mundos."
+ },
  "660251a2f72c": {
   "en": "Gassy Donkey",
   "t": "Gassy Donkey"
@@ -122,10 +126,6 @@
  "b4eabb4d8952": {
   "en": "The Character menu: one point per level for health, farting power, jump power and headbutt power.",
   "t": "O menu do personagem: um ponto por nível para vida, poder do peido, força do pulo e poder da cabeçada."
- },
- "b7ae1d8072ff": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets say \"Coming soon!\", as they did in 2016.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">Dois mundos, três fases cada:</strong> Terra – Amazônia e Terra – Deserto, a primeira etapa do plano de 2016. Os outros planetas dizem \"Em breve!\", como em 2016."
  },
  "ba409f8fe9b0": {
   "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",

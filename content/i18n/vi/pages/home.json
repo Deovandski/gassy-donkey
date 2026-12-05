@@ -59,6 +59,10 @@
   "en": "The game saves your progress (level, stats, stages, achievements, sound and language settings) in this browser's storage, so you can carry on next time. It never leaves your device; clearing the site's data wipes it, and so does Settings › Reset all progress in the game. To pick its language, the game reads this site's Language setting and your browser's languages; it sends nothing.",
   "t": "Trò chơi lưu tiến trình của bạn (cấp, chỉ số, các màn, thành tích, cài đặt âm thanh và ngôn ngữ) trong bộ nhớ của trình duyệt này, để lần sau bạn chơi tiếp. Nó không bao giờ rời khỏi thiết bị của bạn; xóa dữ liệu của trang sẽ xóa nó, và Cài đặt › Xóa toàn bộ tiến trình trong trò chơi cũng vậy. Để chọn ngôn ngữ, trò chơi đọc cài đặt Ngôn ngữ của trang này và các ngôn ngữ của trình duyệt; nó không gửi gì đi cả."
  },
+ "65a6672d9df9": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets show \"-----\": the project is wrapping up, so no more worlds are coming.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">Hai thế giới, mỗi thế giới ba màn:</strong> Trái Đất – Amazon và Trái Đất – Sa mạc, giai đoạn đầu của kế hoạch năm 2016. Các hành tinh khác hiện \"-----\": dự án đang khép lại, nên sẽ không có thêm thế giới mới."
+ },
  "660251a2f72c": {
   "en": "Gassy Donkey",
   "t": "Gassy Donkey"
@@ -122,10 +126,6 @@
  "b4eabb4d8952": {
   "en": "The Character menu: one point per level for health, farting power, jump power and headbutt power.",
   "t": "Menu nhân vật: mỗi cấp một điểm cho máu, sức xì hơi, sức nhảy và sức húc đầu."
- },
- "b7ae1d8072ff": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets say \"Coming soon!\", as they did in 2016.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">Hai thế giới, mỗi thế giới ba màn:</strong> Trái Đất – Amazon và Trái Đất – Sa mạc, giai đoạn đầu của kế hoạch năm 2016. Các hành tinh khác hiện \"Sắp ra mắt!\", như năm 2016."
  },
  "ba409f8fe9b0": {
   "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",
