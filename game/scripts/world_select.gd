@@ -1,7 +1,8 @@
 extends Screen
 ## World selection, grown from the 2016 one: swipe (or use the arrows) between planets, the name in the
 ## 2016 cyan above, "Level X recommended" in the 2016 peach below, then pick a stage.
-## Phase I worlds are on Earth; the other planets show "-----" (Deo, #18; the 2016 sketch said "Coming soon!").
+## Phase I worlds are on Earth; the other planets show "-----" (Deo, #18: the project is wrapping up, so no more
+## worlds are coming; the 2016 sketch said "Coming soon!").
 
 const ART := "res://art/legacy/menu/"
 const FakePlanetMotion := preload("res://original_2016/fake_planet_motion.gd")

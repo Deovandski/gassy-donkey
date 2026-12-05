@@ -59,6 +59,10 @@
   "en": "The game saves your progress (level, stats, stages, achievements, sound and language settings) in this browser's storage, so you can carry on next time. It never leaves your device; clearing the site's data wipes it, and so does Settings › Reset all progress in the game. To pick its language, the game reads this site's Language setting and your browser's languages; it sends nothing.",
   "t": "游戏会把你的进度（等级、能力、关卡、成就、声音和语言设置）保存在这个浏览器的存储中，方便你下次接着玩。它永远不会离开你的设备；清除网站数据会把它清掉，游戏里的 设置 › 重置全部进度 也会。为了选择语言，游戏会读取本网站的语言设置和你浏览器的语言；它不会发送任何东西。"
  },
+ "65a6672d9df9": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets show \"-----\": the project is wrapping up, so no more worlds are coming.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">两个世界，各三个关卡：</strong>地球 – 亚马孙 和 地球 – 沙漠，也就是 2016 年计划的第一阶段。其他星球显示“-----”：项目正在收尾，不会再有新的世界了。"
+ },
  "660251a2f72c": {
   "en": "Gassy Donkey",
   "t": "Gassy Donkey"
@@ -166,9 +170,5 @@
  "fe69971aca91": {
   "en": "Play Gassy Donkey",
   "t": "玩 Gassy Donkey"
- },
- "fef0fa482bcb": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets show \"-----\" for now.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">两个世界，各三个关卡：</strong>地球 – 亚马孙 和 地球 – 沙漠，也就是 2016 年计划的第一阶段。其他星球暂时显示“-----”。"
  }
 }
