@@ -430,6 +430,18 @@
    ]
   },
   {
+   "en": "Experimental stuff!",
+   "where": [
+    "scripts/ui/ui_theme.gd"
+   ]
+  },
+  {
+   "en": "Deo is archiving his game dev learning in public: humble, failure-driven, and kept for good.",
+   "where": [
+    "scripts/ui/ui_theme.gd"
+   ]
+  },
+  {
    "en": "Coming soon!",
    "where": [
     "scripts/world_select.gd"

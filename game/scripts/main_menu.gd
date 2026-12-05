@@ -1,6 +1,6 @@
 extends Screen
 ## The finished game's main menu, laid out like the 2016 one (and the 2016 sketch: logo, Select World,
-## Character, Achievements, Credits), over the same sky.
+## Character, Achievements, Credits), over the same sky, with Deo's "experimental stuff" banner at the bottom (#16).
 
 
 func _ready() -> void:
@@ -62,4 +62,15 @@ func _ready() -> void:
 	old.add_theme_font_size_override("font_size", 22)
 	row.add_child(old)
 	v.add_child(row)
+	_add_banner()
 	play.grab_focus.call_deferred()
+
+
+## Deo's "experimental stuff" banner (#16), along the bottom.
+func _add_banner() -> void:
+	var banner := UiTheme.experimental_banner()
+	banner.set_anchors_preset(Control.PRESET_CENTER_BOTTOM)
+	banner.grow_horizontal = Control.GROW_DIRECTION_BOTH
+	banner.grow_vertical = Control.GROW_DIRECTION_BEGIN
+	banner.offset_bottom = -18
+	add_child(banner)

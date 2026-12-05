@@ -5,7 +5,8 @@ extends Node2D
 ## the names match the Unity objects. Unity units are turned into pixels by Unity.pos() and friends.
 ## What the 2016 version did is kept, including what it didn't do yet: only "Select World" and Escape
 ## do anything; Character, Achievements, Credits and Play have no action, as in 2016.
-## The only additions (marked "Port extra") are a way back to the finished game and a caption.
+## The only additions (marked "Port extra") are a way back to the finished game, a caption and Deo's
+## "Experimental stuff!" banner (#16).
 
 const ART := "res://art/legacy/menu/"
 const FONT := preload("res://fonts/LiberationSans-Regular.ttf")
@@ -61,6 +62,7 @@ func _ready() -> void:
 	_button(menu_canvas, "Achievements", Vector2(-17, -23), Vector2(160, 50))
 	_button(menu_canvas, "Credits", Vector2(15, -23), Vector2(160, 50))
 	_vessel(main_menu)
+	_port_extra_banner(main_menu)
 
 	# Select World (y 500)
 	var world := Node2D.new()
@@ -210,6 +212,24 @@ func _vessel(parent: Node2D) -> void:
 	vessel.max_travel_distance = 500.0
 	parent.add_child(vessel)
 	vessel.play("default")
+
+
+## Port extra (#16, not in 2016): Deo's "Experimental stuff!" banner, in the empty space between the title and
+## the buttons. It's part of the Main Menu, so it moves away with the menu when the camera goes to Select World.
+## It follows the game's language and uses the port extras' font (Liberation Sans, with the other scripts after it).
+func _port_extra_banner(main_menu: Node2D) -> void:
+	var font: FontFile = FONT.duplicate()
+	font.fallbacks = UiTheme.FONT.fallbacks
+	var holder := CenterContainer.new()
+	holder.name = "Experimental banner (Port extra)"
+	holder.auto_translate_mode = Node.AUTO_TRANSLATE_MODE_ALWAYS
+	holder.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	holder.z_index = 2
+	# 1280 x 150 pixels, centred on screen y 270 when the camera starts (Unity y 4.78).
+	holder.size = Vector2(1280, 150)
+	holder.position = Unity.pos(0, 4.78) + Vector2(-640, 270 - 360 - 75)
+	holder.add_child(UiTheme.experimental_banner(font))
+	main_menu.add_child(holder)
 
 
 ## Port extra (not in 2016): a way back to the finished game, and a caption saying what this is.

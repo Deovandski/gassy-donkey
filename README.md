@@ -1,5 +1,8 @@
 # Gassy Donkey
 
+> [!WARNING]
+> **Experimental stuff!** Deo is archiving his game dev learning in public: humble, failure-driven, and kept for good.
+
 ![The Gassy Donkey logo](legacy/2016-unity/docs/logo.png)
 
 A farting donkey runs, jumps, headbutts and farts through the Amazon and the desert. Sketched in 2014 as *BIDU, the farting donkey*, started in Unity 5.3.5 in 2016, and ported to and finished in Godot in 2026. Free, no ads, no in-app purchases, open source.
