@@ -118,6 +118,18 @@
    ]
   },
   {
+   "en": "Experimental stuff!",
+   "where": [
+    "scripts/main_menu.gd"
+   ]
+  },
+  {
+   "en": "Deo is archiving his game dev learning in public: humble, failure-driven, and kept for good.",
+   "where": [
+    "scripts/main_menu.gd"
+   ]
+  },
+  {
    "en": "Splash! Slow going",
    "where": [
     "scripts/run/run.gd"
