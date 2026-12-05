@@ -189,6 +189,39 @@ static func icon_button(texture: Texture2D, on_press: Callable, size := 72) -> T
 	return b
 
 
+## Deo's warning banner (#16): "Experimental stuff!", his game dev learning archived in public. One source for
+## the finished game's main menu and the 2016 port's (a Port extra there). The caller places it. The words go
+## through TranslationServer, since a static function has no tr() of its own.
+static func experimental_banner(font: Font = null) -> PanelContainer:
+	var box := StyleBoxFlat.new()
+	box.bg_color = Color(0, 0, 0, 0.78)
+	box.border_color = ORANGE
+	box.set_border_width_all(3)
+	box.set_corner_radius_all(14)
+	box.set_content_margin_all(12)
+	box.content_margin_left = 22
+	box.content_margin_right = 22
+	var panel := PanelContainer.new()
+	panel.name = "Experimental banner"
+	panel.add_theme_stylebox_override("panel", box)
+	panel.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	var words := VBoxContainer.new()
+	words.add_theme_constant_override("separation", 2)
+	var head := label(TranslationServer.tr("Experimental stuff!"), 26, ORANGE, true)
+	head.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	words.add_child(head)
+	var line := label(TranslationServer.tr("Deo is archiving his game dev learning in public: humble, failure-driven, and kept for good."), 20, CREAM)
+	line.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	line.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	line.custom_minimum_size = Vector2(900, 0)
+	words.add_child(line)
+	if font != null:
+		head.add_theme_font_override("font", font)
+		line.add_theme_font_override("font", font)
+	panel.add_child(words)
+	return panel
+
+
 ## A screen title in the 2016 orange.
 static func title(text: String, size := 64) -> Label:
 	var l := label(text, size, ORANGE, true)

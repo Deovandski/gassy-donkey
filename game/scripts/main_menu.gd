@@ -66,32 +66,11 @@ func _ready() -> void:
 	play.grab_focus.call_deferred()
 
 
-## A warning banner along the bottom (#16): this is Deo's game dev learning, archived in public.
+## Deo's "experimental stuff" banner (#16), along the bottom.
 func _add_banner() -> void:
-	var box := StyleBoxFlat.new()
-	box.bg_color = Color(0, 0, 0, 0.78)
-	box.border_color = UiTheme.ORANGE
-	box.set_border_width_all(3)
-	box.set_corner_radius_all(14)
-	box.set_content_margin_all(12)
-	box.content_margin_left = 22
-	box.content_margin_right = 22
-	var panel := PanelContainer.new()
-	panel.add_theme_stylebox_override("panel", box)
-	panel.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	panel.set_anchors_preset(Control.PRESET_CENTER_BOTTOM)
-	panel.grow_horizontal = Control.GROW_DIRECTION_BOTH
-	panel.grow_vertical = Control.GROW_DIRECTION_BEGIN
-	panel.offset_bottom = -18
-	var words := VBoxContainer.new()
-	words.add_theme_constant_override("separation", 2)
-	var head := UiTheme.label(tr("Experimental stuff!"), 26, UiTheme.ORANGE, true)
-	head.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	words.add_child(head)
-	var line := UiTheme.label(tr("Deo is archiving his game dev learning in public: humble, failure-driven, and kept for good."), 20, UiTheme.CREAM)
-	line.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	line.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	line.custom_minimum_size = Vector2(900, 0)
-	words.add_child(line)
-	panel.add_child(words)
-	add_child(panel)
+	var banner := UiTheme.experimental_banner()
+	banner.set_anchors_preset(Control.PRESET_CENTER_BOTTOM)
+	banner.grow_horizontal = Control.GROW_DIRECTION_BOTH
+	banner.grow_vertical = Control.GROW_DIRECTION_BEGIN
+	banner.offset_bottom = -18
+	add_child(banner)

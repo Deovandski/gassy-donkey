@@ -49,7 +49,7 @@ The finished game speaks the website's 14 languages (#10). English is written in
 - **Fonts:** Comic Relief has only Latin letters. `tools/make_game_fonts.py` cuts Noto Sans CJK (SC/JP/KR), Arabic, Thai, Devanagari, Noto Sans (Vietnamese) and Symbols 2 down to the letters the translations use and writes `game/fonts/i18n/`; `UiTheme.set_language()` hangs them behind Comic Relief, the player's own Chinese/Japanese/Korean font first. Vietnamese uses Noto Sans for whole words. The test fails if any letter has no font.
 - **Right to left (Arabic):** the game is laid out left to right (`project.godot`), so things placed at fixed spots stay put; `UiTheme.mirror_contents()` mirrors what's inside each panel and column on a `Screen`. Labels and buttons made by `UiTheme` read their text's own direction. The run itself stays left to right.
 - **Line breaks:** the web build leaves out Godot's line-breaking data (about 4.8 MB), so `Lang.breakable()` adds invisible break points between Chinese and Japanese characters. Thai breaks only at spaces: keep spaces between Thai phrases.
-- **The 2016 port** keeps its 2016 English (`auto_translate_mode` off, a Port extra); its two 2026 help lines are translated.
+- **The 2016 port** keeps its 2016 English (`auto_translate_mode` off, a Port extra); its 2026 additions (the two help lines and the "Experimental stuff!" banner, #16) are translated.
 
 ## Game style
 GDScript with tabs, typed variables where practical, `snake_case` files and functions, one responsibility per script. Plain, short docs.
