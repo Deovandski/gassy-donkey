@@ -1,7 +1,7 @@
 extends Screen
 ## World selection, grown from the 2016 one: swipe (or use the arrows) between planets, the name in the
 ## 2016 cyan above, "Level X recommended" in the 2016 peach below, then pick a stage.
-## Phase I worlds are on Earth; the other planets say "Coming soon!" (2016 sketch).
+## Phase I worlds are on Earth; the other planets show "-----" (Deo, #18; the 2016 sketch said "Coming soon!").
 
 const ART := "res://art/legacy/menu/"
 const FakePlanetMotion := preload("res://original_2016/fake_planet_motion.gd")
@@ -103,7 +103,7 @@ func show_entry() -> void:
 	for c in _stages.get_children():
 		c.queue_free()
 	if e["kind"] == "soon":
-		_note.text = tr("Coming soon!")
+		_note.text = "-----"  # no words, so nothing to translate
 		_planet.modulate = Color(0.6, 0.6, 0.7)
 		return
 	_planet.modulate = Color.WHITE

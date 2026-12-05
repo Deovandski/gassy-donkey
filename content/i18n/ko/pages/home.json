@@ -123,10 +123,6 @@
   "en": "The Character menu: one point per level for health, farting power, jump power and headbutt power.",
   "t": "캐릭터 메뉴: 레벨마다 1포인트를 체력, 방귀 파워, 점프력, 박치기 파워에."
  },
- "b7ae1d8072ff": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets say \"Coming soon!\", as they did in 2016.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">월드 둘, 각각 스테이지 셋:</strong> 지구 – 아마존과 지구 – 사막, 2016년 계획의 첫 단계. 나머지 행성은 2016년처럼 \"곧 공개!\"라고 나옵니다."
- },
  "ba409f8fe9b0": {
   "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",
   "t": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> 또는 <kbd data-astro-cid-lcdefpme=\"\">↑</kbd>로 점프(두 번이면 2단 점프)."
@@ -170,5 +166,9 @@
  "fe69971aca91": {
   "en": "Play Gassy Donkey",
   "t": "Gassy Donkey 플레이"
+ },
+ "fef0fa482bcb": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets show \"-----\" for now.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">월드 둘, 각각 스테이지 셋:</strong> 지구 – 아마존과 지구 – 사막, 2016년 계획의 첫 단계. 나머지 행성은 지금은 \"-----\"로 나옵니다."
  }
 }

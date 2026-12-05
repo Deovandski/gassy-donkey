@@ -123,10 +123,6 @@
   "en": "The Character menu: one point per level for health, farting power, jump power and headbutt power.",
   "t": "Il menu del personaggio: un punto per livello per salute, potenza della scoreggia, forza del salto e potenza della testata."
  },
- "b7ae1d8072ff": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets say \"Coming soon!\", as they did in 2016.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">Due mondi, tre livelli ciascuno:</strong> Terra – Amazzonia e Terra – Deserto, la prima fase del piano del 2016. Gli altri pianeti dicono \"Prossimamente!\", come nel 2016."
- },
  "ba409f8fe9b0": {
   "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",
   "t": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> o <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> per saltare (due volte per il doppio salto)."
@@ -170,5 +166,9 @@
  "fe69971aca91": {
   "en": "Play Gassy Donkey",
   "t": "Gioca a Gassy Donkey"
+ },
+ "fef0fa482bcb": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets show \"-----\" for now.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">Due mondi, tre livelli ciascuno:</strong> Terra – Amazzonia e Terra – Deserto, la prima fase del piano del 2016. Gli altri pianeti mostrano \"-----\" per ora."
  }
 }

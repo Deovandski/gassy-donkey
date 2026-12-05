@@ -123,10 +123,6 @@
   "en": "The Character menu: one point per level for health, farting power, jump power and headbutt power.",
   "t": "Menu watak: satu mata setiap tahap untuk kesihatan, kuasa kentut, kuasa lompat dan kuasa tandukan."
  },
- "b7ae1d8072ff": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets say \"Coming soon!\", as they did in 2016.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">Dua dunia, tiga peringkat setiap satu:</strong> Bumi – Amazon dan Bumi – Gurun, fasa pertama rancangan 2016. Planet lain memaparkan \"Akan datang!\", seperti pada 2016."
- },
  "ba409f8fe9b0": {
   "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",
   "t": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> atau <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> untuk melompat (dua kali untuk lompatan berganda)."
@@ -170,5 +166,9 @@
  "fe69971aca91": {
   "en": "Play Gassy Donkey",
   "t": "Main Gassy Donkey"
+ },
+ "fef0fa482bcb": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets show \"-----\" for now.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">Dua dunia, tiga peringkat setiap satu:</strong> Bumi – Amazon dan Bumi – Gurun, fasa pertama rancangan 2016. Planet lain memaparkan \"-----\" buat masa ini."
  }
 }

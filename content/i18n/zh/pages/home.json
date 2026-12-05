@@ -123,10 +123,6 @@
   "en": "The Character menu: one point per level for health, farting power, jump power and headbutt power.",
   "t": "角色菜单：每级一点，可加到生命、放屁威力、跳跃力和头撞威力。"
  },
- "b7ae1d8072ff": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets say \"Coming soon!\", as they did in 2016.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">两个世界，各三个关卡：</strong>地球 – 亚马孙 和 地球 – 沙漠，也就是 2016 年计划的第一阶段。其他星球和 2016 年一样显示“敬请期待！”。"
- },
  "ba409f8fe9b0": {
   "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",
   "t": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>、<kbd data-astro-cid-lcdefpme=\"\">W</kbd> 或 <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> 跳跃（按两次二段跳）。"
@@ -170,5 +166,9 @@
  "fe69971aca91": {
   "en": "Play Gassy Donkey",
   "t": "玩 Gassy Donkey"
+ },
+ "fef0fa482bcb": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets show \"-----\" for now.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">两个世界，各三个关卡：</strong>地球 – 亚马孙 和 地球 – 沙漠，也就是 2016 年计划的第一阶段。其他星球暂时显示“-----”。"
  }
 }

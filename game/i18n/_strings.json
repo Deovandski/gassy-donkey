@@ -442,12 +442,6 @@
    ]
   },
   {
-   "en": "Coming soon!",
-   "where": [
-    "scripts/world_select.gd"
-   ]
-  },
-  {
    "en": "Finish World %d to open this world",
    "where": [
     "scripts/world_select.gd"
