@@ -45,4 +45,6 @@ Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.
 ## Contributing
 PRs are welcome, with or without AI help. If you used AI for a contribution, say so in the PR description and add a line to the table above.
 
+What happens to your issue or pull request is in [CONTRIBUTING.md](CONTRIBUTING.md#what-happens-to-your-issue-or-pull-request).
+
 © Deovandski Skibinski Junior.
