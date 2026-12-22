@@ -32,6 +32,10 @@ What opens in it, with no extra markup:
 - **links straight to an image file** (they open in the viewer instead of leaving the page);
 - **gallery buttons**: `<button data-gallery="name" data-full="big.webp" data-alt="…" data-date="YYYY-MM-DD">`; ‹ › step through the same gallery.
 
+**Pictures added after the page loads** (a tab's content, a gallery, search results) need nothing extra: the viewer
+watches for new pictures and links and gives them the same tab stop, "Enlarge" name and zoom cursor. Give a picture its
+`alt`, and its `width` when it's small, before adding it to the page; a change to those afterwards isn't noticed.
+
 It skips decorative pictures (`alt=""`), pictures inside links or buttons, the header and nav, maps,
 pictures under 64px, and anything in `[data-no-zoom]`. `data-zoom` forces a picture on.
 
