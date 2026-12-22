@@ -15,10 +15,15 @@ function save(patch: Saved): void {
   try { localStorage.setItem(KEY, JSON.stringify({ ...load(), ...patch })); } catch { /* private mode: lasts for this page only */ }
 }
 
+const dialog = document.querySelector<HTMLDialogElement>('#site-settings');
+const langSelect = dialog?.querySelector<HTMLSelectElement>('[data-setting="lang"]');
+
 /** The same page in another language: /gassy-donkey/ja/notes/ <-> /gassy-donkey/notes/. */
 function langHref(code: string): string {
   let path = location.pathname.slice(BASE.length);
-  if (LANG && path.startsWith(`/${LANG}/`)) path = path.slice(LANG.length + 1);
+  // An English page can answer at a translated address (offline with no translated copy, #21), so go by the address.
+  const first = path.split('/')[1];
+  if (first && langSelect?.querySelector(`option[value="${CSS.escape(first)}"]`)) path = path.slice(first.length + 1);
   return BASE + (code === 'en' ? '' : `/${code}`) + path + location.hash;
 }
 function goLang(code: string): void {
@@ -26,7 +31,6 @@ function goLang(code: string): void {
   location.href = langHref(code);
 }
 
-const dialog = document.querySelector<HTMLDialogElement>('#site-settings');
 document.querySelector('#gear')?.addEventListener('click', () => dialog?.showModal());
 
 // The banner's "English" link (and anything with data-lang-switch) remembers the choice too.
@@ -35,7 +39,6 @@ document.addEventListener('click', (e) => {
   if (a?.dataset.langSwitch) { e.preventDefault(); goLang(a.dataset.langSwitch); }
 });
 
-const langSelect = dialog?.querySelector<HTMLSelectElement>('[data-setting="lang"]');
 if (langSelect) {
   langSelect.value = LANG || 'en';
   langSelect.addEventListener('change', () => goLang(langSelect.value));

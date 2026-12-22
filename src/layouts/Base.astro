@@ -77,7 +77,9 @@ const markdownTwin = Astro.url.pathname.endsWith('/') && !/\/404\/?$/.test(Astro
         var ok = (d.dataset.langs || "").split(" "), w = s.lang, n = navigator.languages || [navigator.language || ""];
         for (var i = 0; i < n.length && !w; i++) { var c = String(n[i]).toLowerCase().split("-")[0]; if (c === "en" || ok.indexOf(c) >= 0) w = c; }
         var b = d.dataset.base || "";
-        if (w && w !== "en" && ok.indexOf(w) >= 0) location.replace(b + "/" + w + location.pathname.slice(b.length) + location.search + location.hash);
+        // The 404 page is English at any address, /ja/nope/ included: don't add the language twice.
+        var there = location.pathname.indexOf(b + "/" + w + "/") === 0;
+        if (w && w !== "en" && !there && ok.indexOf(w) >= 0) location.replace(b + "/" + w + location.pathname.slice(b.length) + location.search + location.hash);
       }
     } catch (e) { /* private mode: no saved settings */ }
   </script>
