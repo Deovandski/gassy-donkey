@@ -1,4 +1,8 @@
 {
+ "069153dd9f36": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Music:</strong> the five BIDU songs Deovandski's father made for the game's first sketch in 2014, each looping after its opening.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">الموسيقى:</strong> أغاني بيدو الخمس التي صنعها والد Deovandski لأول رسم للعبة في 2014، كل منها تتكرر بعد بدايتها."
+ },
  "080f4ecabe7d": {
   "en": "Tap the right side of the screen to jump. Tap again in the air to double jump up to the next level.",
   "t": "انقر الجانب الأيمن من الشاشة لتقفز. انقر مرة أخرى في الهواء لقفزة مزدوجة إلى المستوى التالي."
@@ -7,25 +11,17 @@
   "en": "Skip to content",
   "t": "انتقل إلى المحتوى"
  },
- "119390f29a12": {
-  "en": "<kbd data-astro-cid-lcdefpme=\"\">P</kbd> or <kbd data-astro-cid-lcdefpme=\"\">Esc</kbd> pause. A game controller works too.",
-  "t": "<kbd data-astro-cid-lcdefpme=\"\">P</kbd> أو <kbd data-astro-cid-lcdefpme=\"\">Esc</kbd> للإيقاف المؤقت. ويد التحكم تعمل أيضًا."
+ "1257ff76e6c6": {
+  "en": "Brought to you by Deovandski, author of the #HusbandOutWorld series and CEO/Founder of Wizard Deo Solutions. Have fun! If you want to support me, buy the eBooks on Amazon. <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" data-astro-cid-lcdefpme=\"\">The eBooks on Amazon</a> · <a href=\"https://husbandoutworld.com/\" data-astro-cid-lcdefpme=\"\">#HusbandOutWorld</a>",
+  "t": "يقدّمها لك Deovandski، مؤلف سلسلة #HusbandOutWorld والرئيس التنفيذي ومؤسس Wizard Deo Solutions. استمتع! وإن أردت دعمي فاشترِ الكتب الإلكترونية على Amazon. <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" data-astro-cid-lcdefpme=\"\">الكتب الإلكترونية على Amazon</a> · <a href=\"https://husbandoutworld.com/\" data-astro-cid-lcdefpme=\"\">#HusbandOutWorld</a>"
  },
  "144b1ac7fafc": {
   "en": "Read the history, with the 2014 sketch and the 2016 notes",
   "t": "اقرأ التاريخ، مع رسم 2014 وملاحظات 2016"
  },
- "29ae52b4b9ca": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Things in the way:</strong> rocks, snakes, honey hives, bears, cactus and cowboys with guns. Jump over them or headbutt them, if your headbutt is strong enough.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">أشياء في الطريق:</strong> صخور وأفاعٍ وخلايا نحل ودببة وصبار ورعاة بقر مسلحون. اقفز فوقها أو انطحها إن كانت نطحتك قوية بما يكفي."
- },
- "2fe91bcefb76": {
-  "en": "BIDU, the farting donkey, started as a sketch in 2014. In 2016 it became Gassy Donkey, a Unity 5.3.5 project that got as far as its main menu. In 2026 it was ported to Godot and finished. The original files are kept unchanged in the repository's <a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-lcdefpme=\"\">legacy folder</a>, and the 2016 version can still be played, ported as it was.",
-  "t": "بدأ «بيدو، الحمار الذي يطلق الريح» رسمًا في عام 2014. وفي عام 2016 صار Gassy Donkey، مشروع Unity 5.3.5 وصل إلى قائمته الرئيسية. وفي عام 2026 نُقل إلى Godot واكتمل. الملفات الأصلية محفوظة دون تغيير في <a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-lcdefpme=\"\">مجلد legacy</a> في المستودع، ونسخة 2016 ما زالت قابلة للعب، منقولة كما كانت."
- },
- "367d87ef3bd4": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Things behind you:</strong> mosquitoes catch up whenever you slow down. Tigers wait on the floor: jump over one and it chases you, and only a farting power of 2 or more scares it away. Or take the high road on the ledges.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">أشياء خلفك:</strong> البعوض يلحق بك كلما أبطأت. والنمور تنتظر على الأرض: اقفز فوق أحدها فيلاحقك، ولا يطرده إلا قوة إطلاق ريح 2 أو أكثر. أو اسلك الطريق العالي على المنصات."
+ "3d838cd0e3a1": {
+  "en": "<kbd data-astro-cid-lcdefpme=\"\">S</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↓</kbd> drop down a level.",
+  "t": "<kbd data-astro-cid-lcdefpme=\"\">S</kbd> أو <kbd data-astro-cid-lcdefpme=\"\">↓</kbd> للنزول مستوى."
  },
  "46c03227c103": {
   "en": "From 2014 to now",
@@ -35,10 +31,6 @@
   "en": "World 2, Earth – Desert: the donkey on a sandstone ledge above the cactus.",
   "t": "العالم 2، الأرض – الصحراء: الحمار على منصة من الحجر الرملي فوق الصبار."
  },
- "496b7f0af277": {
-  "en": "This website and the game have no cookies, no analytics, no ads and no accounts. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\" data-astro-cid-lcdefpme=\"\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/gassy-donkey/issues\" data-astro-cid-lcdefpme=\"\">GitHub issues</a>.",
-  "t": "ليس في هذا الموقع ولا في اللعبة ملفات تعريف ارتباط ولا تحليلات ولا إعلانات ولا حسابات. الموقع مستضاف على GitHub Pages، لذا يرى <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\" data-astro-cid-lcdefpme=\"\">GitHub</a> عنوان IP الخاص بك حين يرسل إليك الصفحة. الأسئلة تُطرح في <a href=\"https://github.com/Deovandski/gassy-donkey/issues\" data-astro-cid-lcdefpme=\"\">مسائل GitHub</a>."
- },
  "4da8d20c25cb": {
   "en": "Play the 2016 original",
   "t": "العب النسخة الأصلية لعام 2016"
@@ -47,21 +39,13 @@
   "en": "How to play",
   "t": "طريقة اللعب"
  },
- "52a659382dd5": {
-  "en": "Brought to you by Deovandski, author of the #HusbandOutWorld series and CEO/Founder of Wizard Deo Solutions. Have fun! If you want to support me, buy the eBooks on Amazon. <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" data-astro-cid-lcdefpme=\"\">The eBooks on Amazon</a> · <a href=\"https://husbandoutworld.com/\" data-astro-cid-lcdefpme=\"\">#HusbandOutWorld</a>",
-  "t": "يقدّمها لك Deovandski، مؤلف سلسلة #HusbandOutWorld والرئيس التنفيذي ومؤسس Wizard Deo Solutions. استمتع! وإن أردت دعمي فاشترِ الكتب الإلكترونية على Amazon. <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" data-astro-cid-lcdefpme=\"\">الكتب الإلكترونية على Amazon</a> · <a href=\"https://husbandoutworld.com/\" data-astro-cid-lcdefpme=\"\">#HusbandOutWorld</a>"
+ "51ae44d6b32c": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Things behind you:</strong> mosquitoes catch up whenever you slow down. Tigers wait on the floor: jump over one and it chases you, and only a farting power of 2 or more scares it away. Or take the high road on the ledges.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">أشياء خلفك:</strong> البعوض يلحق بك كلما أبطأت. والنمور تنتظر على الأرض: اقفز فوق أحدها فيلاحقك، ولا يطرده إلا قوة إطلاق ريح 2 أو أكثر. أو اسلك الطريق العالي على المنصات."
  },
  "5b8bb36b1ade": {
   "en": "Running through World 1, Earth – Amazon: hearts, gas, distance and level at the top, the fart and headbutt buttons on the left.",
   "t": "الجري في العالم 1، الأرض – الأمازون: القلوب والغاز والمسافة والمستوى في الأعلى، وزرّا إطلاق الريح والنطح على اليسار."
- },
- "5e71dd5f4a71": {
-  "en": "The game saves your progress (level, stats, stages, achievements, sound and language settings) in this browser's storage, so you can carry on next time. It never leaves your device; clearing the site's data wipes it, and so does Settings › Reset all progress in the game. To pick its language, the game reads this site's Language setting and your browser's languages; it sends nothing.",
-  "t": "تحفظ اللعبة تقدّمك (المستوى والقدرات والمراحل والإنجازات وإعدادات الصوت واللغة) في تخزين هذا المتصفح، لتكمل في المرة القادمة. لا يغادر جهازك أبدًا؛ ومسح بيانات الموقع يمحوه، وكذلك الإعدادات › إعادة ضبط كل التقدم داخل اللعبة. ولاختيار لغتها، تقرأ اللعبة إعداد اللغة في هذا الموقع ولغات متصفحك؛ ولا ترسل شيئًا."
- },
- "65a6672d9df9": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets show \"-----\": the project is wrapping up, so no more worlds are coming.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">عالمان، في كل منهما ثلاث مراحل:</strong> الأرض – الأمازون والأرض – الصحراء، المرحلة الأولى من خطة 2016. أما الكواكب الأخرى فتعرض «-----»: المشروع يقترب من نهايته، فلن تأتي عوالم أخرى."
  },
  "660251a2f72c": {
   "en": "Gassy Donkey",
@@ -79,25 +63,17 @@
   "en": "What's in the game",
   "t": "ما في اللعبة"
  },
- "6b6d85ffea8b": {
-  "en": "<kbd data-astro-cid-lcdefpme=\"\">S</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↓</kbd> drop down a level.",
-  "t": "<kbd data-astro-cid-lcdefpme=\"\">S</kbd> أو <kbd data-astro-cid-lcdefpme=\"\">↓</kbd> للنزول مستوى."
+ "726b2fa3eec6": {
+  "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",
+  "t": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd> أو <kbd data-astro-cid-lcdefpme=\"\">W</kbd> أو <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> للقفز (مرتين للقفزة المزدوجة)."
  },
- "6bbc6327f335": {
-  "en": "The Stats for nerds page (Settings › DEBUG) shows what your browser tells the page about itself, such as your browser, screen, connection and page timings. It only shows this to you: nothing is saved and nothing is sent anywhere.",
-  "t": "تعرض صفحة «إحصاءات للمهووسين» (الإعدادات › DEBUG) ما يخبر به متصفحك الصفحة عن نفسه، مثل المتصفح والشاشة والاتصال وأوقات تحميل الصفحة. وهي تعرض ذلك لك فقط: لا يُحفظ شيء ولا يُرسل شيء إلى أي مكان."
- },
- "78bd47823cb7": {
-  "en": "<kbd data-astro-cid-lcdefpme=\"\">A</kbd>, <kbd data-astro-cid-lcdefpme=\"\">←</kbd> or <kbd data-astro-cid-lcdefpme=\"\">Z</kbd> fart; <kbd data-astro-cid-lcdefpme=\"\">D</kbd>, <kbd data-astro-cid-lcdefpme=\"\">→</kbd> or <kbd data-astro-cid-lcdefpme=\"\">X</kbd> headbutt.",
-  "t": "<kbd data-astro-cid-lcdefpme=\"\">A</kbd> أو <kbd data-astro-cid-lcdefpme=\"\">←</kbd> أو <kbd data-astro-cid-lcdefpme=\"\">Z</kbd> لإطلاق الريح؛ <kbd data-astro-cid-lcdefpme=\"\">D</kbd> أو <kbd data-astro-cid-lcdefpme=\"\">→</kbd> أو <kbd data-astro-cid-lcdefpme=\"\">X</kbd> للنطح."
+ "738d9fd4f454": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets show \"-----\": the project is wrapping up, so no more worlds are coming.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">عالمان، في كل منهما ثلاث مراحل:</strong> الأرض – الأمازون والأرض – الصحراء، المرحلة الأولى من خطة 2016. أما الكواكب الأخرى فتعرض «-----»: المشروع يقترب من نهايته، فلن تأتي عوالم أخرى."
  },
  "7cb18874958e": {
   "en": "Started in 2016 · finished in 2026",
   "t": "بدأت في 2016 · اكتملت في 2026"
- },
- "858751a3253a": {
-  "en": "Your Language and Text size choices on this website are saved in this browser only. To open without a connection, the site and the game save copies of their pages and files in your browser's storage. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
-  "t": "اختياراتك للغة وحجم النص في هذا الموقع محفوظة في هذا المتصفح فقط. ولكي يفتح الموقع واللعبة دون اتصال، يحفظان نسخًا من صفحاتهما وملفاتهما في تخزين متصفحك. تبقى النسخ على جهازك ولا تُرسل إلى أي مكان؛ ومسح بيانات الموقع يزيلها."
  },
  "870a742c6a78": {
   "en": "Swipe down on the right side to drop down a level.",
@@ -107,13 +83,25 @@
   "en": "Each stage is a run to the finish flag. The donkey speeds up every 200 metres. Hearts go when you bump into things or get bitten. Run out, or fall in a pit, and the run ends, but the XP you earned is kept, so you come back stronger.",
   "t": "كل مرحلة جري حتى علم النهاية. يزداد الحمار سرعة كل 200 متر. تفقد القلوب حين تصطدم بشيء أو تتعرض للعض. إذا نفدت، أو سقطت في حفرة، انتهت الجولة، لكن نقاط الخبرة التي كسبتها تبقى، فتعود أقوى."
  },
+ "8e8060d92c07": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Levels instead of waiting:</strong> every level gives a point for health, farting power, jump power or headbutt power. Later stages pull harder, so jumps get lower. Each stage shows the level it recommends, but nothing is locked behind a level.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">مستويات بدل الانتظار:</strong> كل مستوى يمنح نقطة للصحة أو قوة إطلاق الريح أو قوة القفز أو قوة النطح. المراحل المتأخرة جاذبيتها أقوى، فتصير القفزات أقل ارتفاعًا. تعرض كل مرحلة المستوى الذي توصي به، لكن لا شيء مقفل خلف مستوى."
+ },
  "935edbe91f7d": {
   "en": "Pictures",
   "t": "صور"
  },
- "a4e513a8f990": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Gas:</strong> eat corn in the Amazon and beans in the desert to fill the gas tank. A fart pushes the donkey forward and scares off whatever is behind it; with a full tank you get a super fart. Collect every one in a stage for a little fanfare.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">الغاز:</strong> كُل الذرة في الأمازون والفول في الصحراء لتملأ خزان الغاز. إطلاق الريح يدفع الحمار إلى الأمام ويطرد ما خلفه؛ ومع خزان ممتلئ تحصل على ريح خارقة. اجمعها كلها في المرحلة لتسمع لحنًا احتفاليًا صغيرًا."
+ "97ba33d190ef": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Things in the way:</strong> rocks, snakes, honey hives, bears, cactus and cowboys with guns. Jump over them or headbutt them, if your headbutt is strong enough.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">أشياء في الطريق:</strong> صخور وأفاعٍ وخلايا نحل ودببة وصبار ورعاة بقر مسلحون. اقفز فوقها أو انطحها إن كانت نطحتك قوية بما يكفي."
+ },
+ "9915d448f2b3": {
+  "en": "BIDU, the farting donkey, started as a sketch in 2014. In 2016 it became Gassy Donkey, a Unity 5.3.5 project that got as far as its main menu. In 2026 it was ported to Godot and finished. The original files are kept unchanged in the repository's <a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-lcdefpme=\"\">legacy folder</a>, and the 2016 version can still be played, ported as it was.",
+  "t": "بدأ «بيدو، الحمار الذي يطلق الريح» رسمًا في عام 2014. وفي عام 2016 صار Gassy Donkey، مشروع Unity 5.3.5 وصل إلى قائمته الرئيسية. وفي عام 2026 نُقل إلى Godot واكتمل. الملفات الأصلية محفوظة دون تغيير في <a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-lcdefpme=\"\">مجلد legacy</a> في المستودع، ونسخة 2016 ما زالت قابلة للعب، منقولة كما كانت."
+ },
+ "9e8be9076200": {
+  "en": "<kbd data-astro-cid-lcdefpme=\"\">P</kbd> or <kbd data-astro-cid-lcdefpme=\"\">Esc</kbd> pause. A game controller works too.",
+  "t": "<kbd data-astro-cid-lcdefpme=\"\">P</kbd> أو <kbd data-astro-cid-lcdefpme=\"\">Esc</kbd> للإيقاف المؤقت. ويد التحكم تعمل أيضًا."
  },
  "aa4776245257": {
   "en": "A farting donkey runs, jumps, headbutts and farts through the Amazon and the desert.",
@@ -123,25 +111,21 @@
   "en": "Picking a world and a stage, with \"Level 1 recommended\" under the planet.",
   "t": "اختيار عالم ومرحلة، مع «Level 1 recommended» تحت الكوكب."
  },
+ "aced19e808a5": {
+  "en": "<kbd data-astro-cid-lcdefpme=\"\">A</kbd>, <kbd data-astro-cid-lcdefpme=\"\">←</kbd> or <kbd data-astro-cid-lcdefpme=\"\">Z</kbd> fart; <kbd data-astro-cid-lcdefpme=\"\">D</kbd>, <kbd data-astro-cid-lcdefpme=\"\">→</kbd> or <kbd data-astro-cid-lcdefpme=\"\">X</kbd> headbutt.",
+  "t": "<kbd data-astro-cid-lcdefpme=\"\">A</kbd> أو <kbd data-astro-cid-lcdefpme=\"\">←</kbd> أو <kbd data-astro-cid-lcdefpme=\"\">Z</kbd> لإطلاق الريح؛ <kbd data-astro-cid-lcdefpme=\"\">D</kbd> أو <kbd data-astro-cid-lcdefpme=\"\">→</kbd> أو <kbd data-astro-cid-lcdefpme=\"\">X</kbd> للنطح."
+ },
  "b4eabb4d8952": {
   "en": "The Character menu: one point per level for health, farting power, jump power and headbutt power.",
   "t": "قائمة الشخصية: نقطة لكل مستوى للصحة وقوة إطلاق الريح وقوة القفز وقوة النطح."
  },
- "ba409f8fe9b0": {
-  "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",
-  "t": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd> أو <kbd data-astro-cid-lcdefpme=\"\">W</kbd> أو <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> للقفز (مرتين للقفزة المزدوجة)."
- },
- "c7a2e44a3186": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Levels instead of waiting:</strong> every level gives a point for health, farting power, jump power or headbutt power. Later stages pull harder, so jumps get lower. Each stage shows the level it recommends, but nothing is locked behind a level.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">مستويات بدل الانتظار:</strong> كل مستوى يمنح نقطة للصحة أو قوة إطلاق الريح أو قوة القفز أو قوة النطح. المراحل المتأخرة جاذبيتها أقوى، فتصير القفزات أقل ارتفاعًا. تعرض كل مرحلة المستوى الذي توصي به، لكن لا شيء مقفل خلف مستوى."
+ "c793f8c3301b": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Gas:</strong> eat corn in the Amazon and beans in the desert to fill the gas tank. A fart pushes the donkey forward and scares off whatever is behind it; with a full tank you get a super fart. Collect every one in a stage for a little fanfare.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">الغاز:</strong> كُل الذرة في الأمازون والفول في الصحراء لتملأ خزان الغاز. إطلاق الريح يدفع الحمار إلى الأمام ويطرد ما خلفه؛ ومع خزان ممتلئ تحصل على ريح خارقة. اجمعها كلها في المرحلة لتسمع لحنًا احتفاليًا صغيرًا."
  },
  "cf8e121fb104": {
   "en": "A farting donkey runs, jumps, headbutts and farts through the Amazon and the desert. Started in Unity in 2016, finished in Godot: play it in the browser, or play the 2016 original.",
   "t": "حمار يطلق الريح يجري ويقفز وينطح ويطلق الريح عبر الأمازون والصحراء. بدأت على Unity في 2016 واكتملت على Godot: العبها في المتصفح، أو العب النسخة الأصلية لعام 2016."
- },
- "da69659a07bb": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Music:</strong> the five BIDU songs Deovandski's father made for the game's first sketch in 2014, each looping after its opening.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">الموسيقى:</strong> أغاني بيدو الخمس التي صنعها والد Deovandski لأول رسم للعبة في 2014، كل منها تتكرر بعد بدايتها."
  },
  "dab43aac694b": {
   "en": "The 2016 Unity main menu, ported to Godot.",

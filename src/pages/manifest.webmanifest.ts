@@ -29,8 +29,18 @@ export const GET: APIRoute = () => {
     // Long-press the installed app's icon to see these. Example:
     // { name: 'Notes', short_name: 'Notes', url: url('notes/'), icons: [{ src: url('icons/icon-192.png'), sizes: '192x192', type: 'image/png' }] },
     shortcuts: [
-      { name: 'The 2016 original', short_name: '2016', url: PLAY_2016_URL, icons: [{ src: url('icons/icon-192.png'), sizes: '192x192', type: 'image/png' }] },
-      { name: 'About the game', short_name: 'About', url: base, icons: [{ src: url('icons/icon-192.png'), sizes: '192x192', type: 'image/png' }] },
+      {
+        name: 'The 2016 original',
+        short_name: '2016',
+        url: PLAY_2016_URL,
+        icons: [{ src: url('icons/icon-192.png'), sizes: '192x192', type: 'image/png' }],
+      },
+      {
+        name: 'About the game',
+        short_name: 'About',
+        url: base,
+        icons: [{ src: url('icons/icon-192.png'), sizes: '192x192', type: 'image/png' }],
+      },
     ],
   };
   return new Response(JSON.stringify(manifest, null, 2), { headers: { 'Content-Type': 'application/manifest+json' } });

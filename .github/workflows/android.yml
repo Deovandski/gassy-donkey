@@ -9,45 +9,36 @@ name: Android debug build
 on:
   push:
     branches: [master]
-    paths: ["game/**", ".github/workflows/android.yml"]
+    paths: ["game/**", "tools/godot.*", ".github/workflows/android.yml"]
   pull_request:
-    paths: ["game/**", ".github/workflows/android.yml"]
+    paths: ["game/**", "tools/godot.*", ".github/workflows/android.yml"]
   workflow_dispatch:
 
 permissions:
   contents: read
 
-env:
-  GODOT_VERSION: "4.7.2"
-
 jobs:
   apk:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v7
 
-      - name: Cache Godot and Android templates
+      - uses: actions/setup-node@v7
+        with:
+          node-version: "22"
+
+      - name: Cache Godot and its Android templates (a new checksum file is a new cache)
         id: godot-cache
         uses: actions/cache@v6
         with:
           path: |
             ~/godot
-            ~/.local/share/godot/export_templates/${{ env.GODOT_VERSION }}.stable
-          key: godot-${{ env.GODOT_VERSION }}-android-v1
-
-      - name: Download Godot and Android templates
+            ~/.local/share/godot/export_templates
+          key: godot-android-${{ runner.os }}-${{ hashFiles('tools/godot.sha512') }}-v1
+      - name: Download Godot, checked against tools/godot.sha512
         if: steps.godot-cache.outputs.cache-hit != 'true'
-        run: |
-          set -euo pipefail
-          mkdir -p ~/godot ~/.local/share/godot/export_templates/${GODOT_VERSION}.stable
-          base="https://github.com/godotengine/godot/releases/download/${GODOT_VERSION}-stable"
-          curl -sSL -o /tmp/godot.zip "$base/Godot_v${GODOT_VERSION}-stable_linux.x86_64.zip"
-          unzip -q /tmp/godot.zip -d ~/godot
-          mv ~/godot/Godot_v${GODOT_VERSION}-stable_linux.x86_64 ~/godot/godot
-          curl -sSL -o /tmp/templates.tpz "$base/Godot_v${GODOT_VERSION}-stable_export_templates.tpz"
-          unzip -q /tmp/templates.tpz 'templates/android_*' 'templates/version.txt' -d /tmp/t
-          mv /tmp/t/templates/* ~/.local/share/godot/export_templates/${GODOT_VERSION}.stable/
-          rm -f /tmp/godot.zip /tmp/templates.tpz
+        run: node tools/godot.ts --templates android
 
       - name: Set up Java 17
         uses: actions/setup-java@v6

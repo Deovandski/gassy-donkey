@@ -23,14 +23,6 @@
   "en": "BIDU song 5",
   "t": "ビドゥの歌 5"
  },
- "260198b7e32e": {
-  "en": "BIDU, the farting donkey, started as a sketch in 2014. In 2016 it became Gassy Donkey, a Unity 5.3.5 project that got as far as its main menu. In 2026 it was ported to Godot and finished. Everything below is original work, shown as it was made: Deovandski's sketch, notes and Unity project, and his father's songs; the files are in the repository's <a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-siyyvcrl=\"\">legacy folder</a>.",
-  "t": "おならロバのビドゥは 2014 年にスケッチとして始まりました。2016 年に Gassy Donkey となり、メインメニューまで作られた Unity 5.3.5 のプロジェクトになりました。2026 年に Godot へ移植され、完成しました。以下はすべてオリジナルで、作られたままの姿で載せています。Deovandski のスケッチ、メモ、Unity プロジェクト、そして彼の父の歌です。ファイルはリポジトリの<a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-siyyvcrl=\"\">legacy フォルダ</a>にあります。"
- },
- "2878a76a47c0": {
-  "en": "The finished game follows the 2016 notes: fart and headbutt on the left, jump on the right, double jumps to the higher level, swipe down a level, water for other paths, the tiger that needs farting power 2, gas items in every level, one point per level for the four stats, higher gravity later on, and the world phases (Earth – Amazon and Earth – Desert first, the other planets \"Coming soon!\"). It keeps the 2016 donkey, vessel, planets, platforms and logo, plays the 2014 BIDU songs, and adds what was missing. The repository's <a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/docs/DESIGN.md\" data-astro-cid-siyyvcrl=\"\">design notes</a> list which choices came from the originals and which were made while finishing it. <a href=\"/gassy-donkey/play/\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">Play Gassy Donkey</a>.",
-  "t": "完成したゲームは 2016 年のメモに従っています。おならと頭突きは左、ジャンプは右、二段ジャンプで上の段へ、スワイプで一段下へ、別の道になる水、おならパワー 2 が必要なトラ、どのステージにもあるガスアイテム、レベルごとに 4 つの能力へ 1 ポイント、後半ほど強い重力、そしてワールドのフェーズ（まず 地球 – アマゾン と 地球 – 砂漠、ほかの惑星は「近日公開！」）。2016 年のロバ、宇宙船、惑星、足場、ロゴをそのまま使い、2014 年のビドゥの歌を流し、足りなかったものを加えました。リポジトリの<a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/docs/DESIGN.md\" data-astro-cid-siyyvcrl=\"\">デザインメモ</a>に、どの選択がオリジナル由来で、どれが仕上げのときに決めたものかが書いてあります。<a href=\"/gassy-donkey/play/\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">Gassy Donkey を遊ぶ</a>。"
- },
  "33449d831120": {
   "en": "Character Menu: Each level gives the player one point to spend in health, farting power, jump power (for later levels with higher gravity), and head attack power.",
   "t": "キャラクターメニュー：レベルが上がるたびに 1 ポイントを、体力、おならパワー、ジャンプ力（重力が強い後半のステージ用）、頭突きパワーに振り分けられる。"
@@ -46,6 +38,10 @@
  "43d08e6bca23": {
   "en": "How Gassy Donkey grew from a 2014 sketch called BIDU, the farting donkey, into a 2016 Unity project and then a finished Godot game.",
   "t": "Gassy Donkey が、2014 年の「おならロバのビドゥ」というスケッチから、2016 年の Unity プロジェクトを経て、完成した Godot ゲームになるまで。"
+ },
+ "52ad288eb3a6": {
+  "en": "That menu has been ported to Godot as it was: the same positions, sizes, colours and texts, read out of the Unity scene file, and each of the five C# scripts rewritten line for line. Only Select World does something, as in 2016. <a href=\"/gassy-donkey/play/#original-2016\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">Play the 2016 original</a>.",
+  "t": "そのメニューは当時のまま Godot へ移植されています。位置、大きさ、色、テキストは Unity のシーンファイルから読み取り、5 つの C# スクリプトは一行ずつ書き直しました。2016 年と同じく、動くのは Select World だけです。<a href=\"/gassy-donkey/play/#original-2016\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">2016 年のオリジナルを遊ぶ</a>。"
  },
  "62fc102ffebb": {
   "en": "Five short songs Deovandski's father, Deovandski Skibinski, made for BIDU in July 2014, in Audacity. They are the finished game's music: each one plays its opening once and then loops.",
@@ -70,6 +66,10 @@
  "9539d160234b": {
   "en": "2016: the Unity project",
   "t": "2016 年：Unity プロジェクト"
+ },
+ "9f7dd7cf465d": {
+  "en": "The finished game follows the 2016 notes: fart and headbutt on the left, jump on the right, double jumps to the higher level, swipe down a level, water for other paths, the tiger that needs farting power 2, gas items in every level, one point per level for the four stats, higher gravity later on, and the world phases (Earth – Amazon and Earth – Desert first, the other planets \"Coming soon!\"). It keeps the 2016 donkey, vessel, planets, platforms and logo, plays the 2014 BIDU songs, and adds what was missing. The repository's <a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/docs/DESIGN.md\" data-astro-cid-siyyvcrl=\"\">design notes</a> list which choices came from the originals and which were made while finishing it. <a href=\"/gassy-donkey/play/\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">Play Gassy Donkey</a>.",
+  "t": "完成したゲームは 2016 年のメモに従っています。おならと頭突きは左、ジャンプは右、二段ジャンプで上の段へ、スワイプで一段下へ、別の道になる水、おならパワー 2 が必要なトラ、どのステージにもあるガスアイテム、レベルごとに 4 つの能力へ 1 ポイント、後半ほど強い重力、そしてワールドのフェーズ（まず 地球 – アマゾン と 地球 – 砂漠、ほかの惑星は「近日公開！」）。2016 年のロバ、宇宙船、惑星、足場、ロゴをそのまま使い、2014 年のビドゥの歌を流し、足りなかったものを加えました。リポジトリの<a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/docs/DESIGN.md\" data-astro-cid-siyyvcrl=\"\">デザインメモ</a>に、どの選択がオリジナル由来で、どれが仕上げのときに決めたものかが書いてあります。<a href=\"/gassy-donkey/play/\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">Gassy Donkey を遊ぶ</a>。"
  },
  "ad7e36642e3f": {
   "en": "The 2014 concept sketch for BIDU, the farting donkey: the character, the enemies, Jungle and Desert, and corn power-ups.",
@@ -107,10 +107,6 @@
   "en": "The first sketch already has most of the game: a farting donkey that needs to keep running to score points; a mosquito that follows the donkey when it isn't running; cactus, honey hives and rocks; snakes, bears and cowboys with guns; a Jungle and a Desert; and corn as the power-up, with a noise when you get all the corn.",
   "t": "最初のスケッチに、ゲームのほとんどがすでにあります。点を取るために走り続けるおならロバ、走っていないとロバを追いかける蚊、サボテン、ハチの巣、岩、ヘビ、クマ、銃を持ったカウボーイ、ジャングルと砂漠、そしてパワーアップのトウモロコシ（全部取ると音が鳴る）。"
  },
- "ce4b52988e1a": {
-  "en": "That menu has been ported to Godot as it was: the same positions, sizes, colours and texts, read out of the Unity scene file, and each of the five C# scripts rewritten line for line. Only Select World does something, as in 2016. <a href=\"/gassy-donkey/play/#original-2016\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">Play the 2016 original</a>.",
-  "t": "そのメニューは当時のまま Godot へ移植されています。位置、大きさ、色、テキストは Unity のシーンファイルから読み取り、5 つの C# スクリプトは一行ずつ書き直しました。2016 年と同じく、動くのは Select World だけです。<a href=\"/gassy-donkey/play/#original-2016\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">2016 年のオリジナルを遊ぶ</a>。"
- },
  "d0bc9e9099aa": {
   "en": "BIDU song 2",
   "t": "ビドゥの歌 2"
@@ -126,6 +122,10 @@
  "e35f8295fbb7": {
   "en": "BIDU song 4",
   "t": "ビドゥの歌 4"
+ },
+ "fa4cb0df124c": {
+  "en": "BIDU, the farting donkey, started as a sketch in 2014. In 2016 it became Gassy Donkey, a Unity 5.3.5 project that got as far as its main menu. In 2026 it was ported to Godot and finished. Everything below is original work, shown as it was made: Deovandski's sketch, notes and Unity project, and his father's songs; the files are in the repository's <a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-siyyvcrl=\"\">legacy folder</a>.",
+  "t": "おならロバのビドゥは 2014 年にスケッチとして始まりました。2016 年に Gassy Donkey となり、メインメニューまで作られた Unity 5.3.5 のプロジェクトになりました。2026 年に Godot へ移植され、完成しました。以下はすべてオリジナルで、作られたままの姿で載せています。Deovandski のスケッチ、メモ、Unity プロジェクト、そして彼の父の歌です。ファイルはリポジトリの<a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-siyyvcrl=\"\">legacy フォルダ</a>にあります。"
  },
  "fff6f17aa3bc": {
   "en": "BIDU song 1",

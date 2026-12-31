@@ -1,0 +1,38 @@
+{
+ "2ebc4bba757b": {
+  "en": "<strong>Stats for nerds.</strong> The debug page (Settings › DEBUG, <code>/debug/</code>) shows what your browser tells the page about itself: browser and device, screen, storage use, connection, page timings. It reads this only to show it to you on that page. Nothing is saved and nothing is sent anywhere; the page only asks this website for its build file (<code>stats.json</code>) and times three small requests to it.",
+  "t": "<strong>Thống kê cho dân kỹ thuật.</strong> Trang gỡ lỗi (Cài đặt › DEBUG, <code>/debug/</code>) hiển thị những gì trình duyệt cho trang biết về chính nó: trình duyệt và thiết bị, màn hình, dung lượng lưu trữ đã dùng, kết nối, thời gian tải trang. Trang chỉ đọc những thông tin này để hiển thị cho bạn trên trang đó. Không có gì được lưu và không có gì được gửi đi đâu; trang chỉ xin trang web này tệp bản dựng (<code>stats.json</code>) và đo thời gian ba yêu cầu nhỏ gửi đến nó."
+ },
+ "5886ae7db5f4": {
+  "en": "Copyright (c) 2026, Deovandski Skibinski Junior.",
+  "t": "Copyright (c) 2026, Deovandski Skibinski Junior."
+ },
+ "5bb8d1089879": {
+  "en": "The website is also offered in other languages. Those versions were translated ahead of time by AI (Claude) from the English original and say so in a banner at the top.",
+  "t": "Trang web này cũng có bằng các ngôn ngữ khác. Các phiên bản đó được AI (Claude) dịch sẵn từ bản gốc tiếng Anh và có ghi rõ điều này trong biểu ngữ ở đầu trang."
+ },
+ "62f79bfbd126": {
+  "en": "What this website keeps in your browser, who sees what, and who to ask.",
+  "t": "Trang web này lưu gì trong trình duyệt của bạn, ai thấy những gì, và hỏi ai."
+ },
+ "66964266c55b": {
+  "en": "The website",
+  "t": "Trang web"
+ },
+ "74cbf362c933": {
+  "en": "The website at <a href=\"https://deovandski.github.io/gassy-donkey/\">https://deovandski.github.io/gassy-donkey/</a> has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page.",
+  "t": "Trang web tại <a href=\"https://deovandski.github.io/gassy-donkey/\">https://deovandski.github.io/gassy-donkey/</a> không có cookie, không có phân tích và không có quảng cáo. Mọi thứ trên đó chạy trong trình duyệt của bạn; những gì bạn gõ không được gửi đi đâu cả. Trang được lưu trữ trên GitHub Pages, nên <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> thấy địa chỉ IP của bạn khi gửi trang cho bạn."
+ },
+ "ac19a1422d41": {
+  "en": "Privacy · Gassy Donkey",
+  "t": "Quyền riêng tư · Gassy Donkey"
+ },
+ "b081b9cec617": {
+  "en": "Questions: open an <a href=\"https://github.com/Deovandski/gassy-donkey/issues\">issue</a>.",
+  "t": "Có câu hỏi? Hãy mở một <a href=\"https://github.com/Deovandski/gassy-donkey/issues\">issue</a>."
+ },
+ "c51816649edb": {
+  "en": "The Settings menu (the gear, top right) saves your Language and Text size choices in your browser’s local storage, under the key <code>gassy-donkey-site</code>, so they are remembered next time. They never leave your device; clearing the site’s data removes them.",
+  "t": "Menu Cài đặt (biểu tượng bánh răng, góc trên bên phải) lưu lựa chọn Ngôn ngữ và Cỡ chữ của bạn trong bộ nhớ cục bộ của trình duyệt, dưới khóa <code>gassy-donkey-site</code>, để nhớ cho lần sau. Chúng không bao giờ rời khỏi thiết bị của bạn; xóa dữ liệu của trang web sẽ xóa chúng."
+ }
+}

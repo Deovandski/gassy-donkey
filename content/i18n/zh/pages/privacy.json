@@ -1,0 +1,38 @@
+{
+ "2ebc4bba757b": {
+  "en": "<strong>Stats for nerds.</strong> The debug page (Settings › DEBUG, <code>/debug/</code>) shows what your browser tells the page about itself: browser and device, screen, storage use, connection, page timings. It reads this only to show it to you on that page. Nothing is saved and nothing is sent anywhere; the page only asks this website for its build file (<code>stats.json</code>) and times three small requests to it.",
+  "t": "<strong>详细统计信息。</strong>调试页面（“设置”› DEBUG，<code>/debug/</code>）显示你的浏览器告诉页面的自身信息：浏览器和设备、屏幕、存储用量、连接、页面耗时。它读取这些只是为了在那个页面上显示给你看。什么都不保存，也不向任何地方发送；页面只向本网站请求它的构建文件（<code>stats.json</code>），并为发往本网站的三个小请求计时。"
+ },
+ "5886ae7db5f4": {
+  "en": "Copyright (c) 2026, Deovandski Skibinski Junior.",
+  "t": "Copyright (c) 2026, Deovandski Skibinski Junior."
+ },
+ "5bb8d1089879": {
+  "en": "The website is also offered in other languages. Those versions were translated ahead of time by AI (Claude) from the English original and say so in a banner at the top.",
+  "t": "本网站还提供其他语言版本。那些版本由 AI（Claude）根据英文原文预先翻译，并在页面顶部的横幅中注明。"
+ },
+ "62f79bfbd126": {
+  "en": "What this website keeps in your browser, who sees what, and who to ask.",
+  "t": "本网站在你的浏览器中保留什么、谁能看到什么，以及有问题找谁。"
+ },
+ "66964266c55b": {
+  "en": "The website",
+  "t": "网站"
+ },
+ "74cbf362c933": {
+  "en": "The website at <a href=\"https://deovandski.github.io/gassy-donkey/\">https://deovandski.github.io/gassy-donkey/</a> has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page.",
+  "t": "<a href=\"https://deovandski.github.io/gassy-donkey/\">https://deovandski.github.io/gassy-donkey/</a> 上的网站没有 Cookie、没有统计分析，也没有广告。网站上的一切都在你的浏览器中运行；你输入的内容不会发送到任何地方。网站托管在 GitHub Pages 上，因此 <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> 在向你发送页面时会看到你的 IP 地址。"
+ },
+ "ac19a1422d41": {
+  "en": "Privacy · Gassy Donkey",
+  "t": "隐私 · Gassy Donkey"
+ },
+ "b081b9cec617": {
+  "en": "Questions: open an <a href=\"https://github.com/Deovandski/gassy-donkey/issues\">issue</a>.",
+  "t": "有问题？请提交一个 <a href=\"https://github.com/Deovandski/gassy-donkey/issues\">issue</a>。"
+ },
+ "c51816649edb": {
+  "en": "The Settings menu (the gear, top right) saves your Language and Text size choices in your browser’s local storage, under the key <code>gassy-donkey-site</code>, so they are remembered next time. They never leave your device; clearing the site’s data removes them.",
+  "t": "“设置”菜单（右上角的齿轮）把你在“语言”和“文字大小”中的选择保存在浏览器的本地存储中，键名为 <code>gassy-donkey-site</code>，方便下次记住。它们不会离开你的设备；清除本网站的数据即可删除它们。"
+ }
+}
