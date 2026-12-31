@@ -7,6 +7,10 @@
   "en": "Previous photo",
   "t": "รูปก่อนหน้า"
  },
+ "0ad489992e9d": {
+  "en": "That is your settings and the pages saved for offline.",
+  "t": "นั่นคือการตั้งค่าของคุณและหน้าที่บันทึกไว้ใช้แบบออฟไลน์"
+ },
  "15c61d430df1": {
   "en": "You’re using the installed app.",
   "t": "คุณกำลังใช้แอปที่ติดตั้งแล้ว"
@@ -19,9 +23,17 @@
   "en": "Text size",
   "t": "ขนาดตัวอักษร"
  },
+ "5109a4cb080f": {
+  "en": "This removes everything this website keeps in this browser. It then opens as if for the first time. It can’t be undone.",
+  "t": "การทำเช่นนี้จะลบทุกอย่างที่เว็บไซต์นี้เก็บไว้ในเบราว์เซอร์นี้ จากนั้นเว็บไซต์จะเปิดเหมือนเป็นครั้งแรก และไม่สามารถย้อนกลับได้"
+ },
  "5442e2b64fa0": {
   "en": "GitHub",
   "t": "GitHub"
+ },
+ "554ec65970f7": {
+  "en": "There is no connection, and the website can’t open again without one. Nothing was removed.",
+  "t": "ไม่มีการเชื่อมต่อ และเว็บไซต์จะเปิดใหม่ไม่ได้หากไม่มีการเชื่อมต่อ ยังไม่มีสิ่งใดถูกลบ"
  },
  "57f5f5efbc59": {
   "en": "Menu",
@@ -35,9 +47,17 @@
   "en": "Main",
   "t": "เมนูหลัก"
  },
+ "660251a2f72c": {
+  "en": "Gassy Donkey",
+  "t": "Gassy Donkey"
+ },
  "89b86ab0e66f": {
   "en": "Language",
   "t": "ภาษา"
+ },
+ "89cce8c8a597": {
+  "en": "Reset everything",
+  "t": "รีเซ็ตทุกอย่าง"
  },
  "90ccd6497400": {
   "en": "History",
@@ -55,10 +75,6 @@
   "en": "Enlarge",
   "t": "ขยาย"
  },
- "b7ba2fd50d49": {
-  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/gassy-donkey/#privacy\">Privacy</a>.",
-  "t": "สร้างด้วยความช่วยเหลือของ AI จากผลงานต้นฉบับของผู้สร้าง: <a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/AI-DISCLOSURE.md\">การเปิดเผยการใช้ AI</a> <a href=\"/gassy-donkey/#privacy\">ความเป็นส่วนตัว</a>"
- },
  "bbfa773e5a63": {
   "en": "Close",
   "t": "ปิด"
@@ -75,6 +91,14 @@
   "en": "Settings",
   "t": "การตั้งค่า"
  },
+ "c88a312fc445": {
+  "en": "Start as new",
+  "t": "เริ่มต้นใหม่"
+ },
+ "cbdae75a9fe3": {
+  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/gassy-donkey/privacy/\">Privacy</a>.",
+  "t": "สร้างด้วยความช่วยเหลือของ AI จากผลงานต้นฉบับของผู้สร้าง: <a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/AI-DISCLOSURE.md\">การเปิดเผยการใช้ AI</a> <a href=\"/gassy-donkey/privacy/\">ความเป็นส่วนตัว</a>"
+ },
  "ccd62e5d37a0": {
   "en": "To install it, open this page in Chrome, Edge or Samsung Internet. On iPhone or iPad: Share, then Add to Home Screen.",
   "t": "หากต้องการติดตั้ง ให้เปิดหน้านี้ใน Chrome, Edge หรือ Samsung Internet บน iPhone หรือ iPad: แชร์ → เพิ่มไปยังหน้าจอโฮม"
@@ -83,9 +107,17 @@
   "en": "Privacy",
   "t": "ความเป็นส่วนตัว"
  },
+ "cfcc82e728f4": {
+  "en": "Reset everything?",
+  "t": "รีเซ็ตทุกอย่างหรือไม่"
+ },
  "d01d900383e4": {
   "en": "Photo",
   "t": "รูปภาพ"
+ },
+ "d29f9d420fd0": {
+  "en": "Please wait a sec<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>",
+  "t": "รอสักครู่นะ<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>"
  },
  "d36880a182c5": {
   "en": "Want a language added?",
@@ -102,6 +134,18 @@
  "e5f79aa13bd5": {
   "en": "Install app",
   "t": "ติดตั้งแอป"
+ },
+ "f6f551093606": {
+  "en": "Keep everything",
+  "t": "เก็บทุกอย่างไว้"
+ },
+ "f87f7bf69fdc": {
+  "en": "The browser refused, so some things may still be there. Clearing the site’s data in the browser’s own settings removes them.",
+  "t": "เบราว์เซอร์ปฏิเสธ ดังนั้นบางอย่างอาจยังอยู่ การล้างข้อมูลของเว็บไซต์ในการตั้งค่าของเบราว์เซอร์เองจะลบสิ่งเหล่านั้น"
+ },
+ "fbb688209bea": {
+  "en": "Master reset",
+  "t": "รีเซ็ตทั้งหมด"
  },
  "fc4a695f02a8": {
   "en": "App",

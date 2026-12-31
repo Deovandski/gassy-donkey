@@ -26,7 +26,9 @@
 // v3: hands off play/, the game, which has its own worker.
 // v4: each shared file is fetched once when saving pages, not once per page (#5).
 // v5: a translated page that was never saved opens its English copy (#21).
-const VERSION = 'v5';
+// v6: when an address has moved, the browser follows the move by itself. A page that a worker fetched through a
+//     redirect is refused, so whoever had been here before got an error or an old copy at the old address.
+const VERSION = 'v6';
 const SCOPE = new URL(self.registration.scope);
 const PREFIX = `site${SCOPE.pathname}`;         // "site/gassy-donkey/": one name per site on a shared origin
 const CACHE = `${PREFIX}${VERSION}`;
@@ -62,6 +64,12 @@ function assetsOf(html, pageUrl) {
   return [...found];
 }
 
+/** Save the files not saved yet (best effort). Pages share their CSS and scripts, so each is fetched once, not once per
+ *  page. A file already saved is kept: hashed files never change, and the rest are refreshed when next used. */
+async function saveMissing(cache, hrefs) {
+  await Promise.allSettled(hrefs.map(async (f) => { if (!(await cache.match(f))) await cache.add(fresh(f)); }));
+}
+
 /** Fetch a page, save it and (best effort) the CSS and scripts it needs. */
 async function savePage(pageUrl) {
   const url = new URL(pageUrl);
@@ -71,18 +79,14 @@ async function savePage(pageUrl) {
   if (!res.ok || !(res.headers.get('content-type') || '').includes('text/html')) return;
   const html = await res.clone().text();
   await cache.put(pageKey(url), res);
-  // The pages share most of their CSS and scripts: fetch each file once, not once per page (Deovandski/Deovandski#404).
-  // A saved public/ file can't go stale this way: the fetch handler below refreshes those network first.
-  const files = [];
-  for (const f of assetsOf(html, url.href)) if (!(await cache.match(f))) files.push(f);
-  await Promise.allSettled(files.map((f) => cache.add(fresh(f))));
+  await saveMissing(cache, assetsOf(html, url.href));
 }
 
 self.addEventListener('install', (event) => {
   event.waitUntil((async () => {
     await savePage(HOME).catch(() => {});
     const cache = await caches.open(CACHE);
-    await Promise.allSettled(EXTRA.map((f) => cache.add(fresh(f))));
+    await saveMissing(cache, EXTRA);
     await self.skipWaiting();
   })());
 });
@@ -105,7 +109,8 @@ self.addEventListener('message', (event) => {
  *  so it is fetched again by its address. */
 async function networkFirst(request, key) {
   const cache = await caches.open(CACHE);
-  const network = fetch(request.url, { cache: 'no-cache', credentials: 'same-origin' }).then((res) => {
+  const redirect = request.mode === 'navigate' ? 'manual' : 'follow'; // a page that moved: the browser goes there itself
+  const network = fetch(request.url, { cache: 'no-cache', credentials: 'same-origin', redirect }).then((res) => {
     if (res.ok) cache.put(key, res.clone());
     return res;
   });

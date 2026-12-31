@@ -23,14 +23,6 @@
   "en": "BIDU song 5",
   "t": "Lagu BIDU 5"
  },
- "260198b7e32e": {
-  "en": "BIDU, the farting donkey, started as a sketch in 2014. In 2016 it became Gassy Donkey, a Unity 5.3.5 project that got as far as its main menu. In 2026 it was ported to Godot and finished. Everything below is original work, shown as it was made: Deovandski's sketch, notes and Unity project, and his father's songs; the files are in the repository's <a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-siyyvcrl=\"\">legacy folder</a>.",
-  "t": "BIDU, keldai yang suka kentut, bermula sebagai lakaran pada 2014. Pada 2016 ia menjadi Gassy Donkey, projek Unity 5.3.5 yang sampai ke menu utamanya. Pada 2026 ia dipindahkan ke Godot dan disiapkan. Semua di bawah ialah karya asli, dipaparkan seperti yang dibuat: lakaran, nota dan projek Unity Deovandski, serta lagu-lagu bapanya; fail-failnya ada dalam <a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-siyyvcrl=\"\">folder legacy</a> repositori."
- },
- "2878a76a47c0": {
-  "en": "The finished game follows the 2016 notes: fart and headbutt on the left, jump on the right, double jumps to the higher level, swipe down a level, water for other paths, the tiger that needs farting power 2, gas items in every level, one point per level for the four stats, higher gravity later on, and the world phases (Earth – Amazon and Earth – Desert first, the other planets \"Coming soon!\"). It keeps the 2016 donkey, vessel, planets, platforms and logo, plays the 2014 BIDU songs, and adds what was missing. The repository's <a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/docs/DESIGN.md\" data-astro-cid-siyyvcrl=\"\">design notes</a> list which choices came from the originals and which were made while finishing it. <a href=\"/gassy-donkey/play/\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">Play Gassy Donkey</a>.",
-  "t": "Permainan yang siap mengikut nota 2016: kentut dan tandukan kepala di kiri, lompat di kanan, lompatan berganda ke aras lebih tinggi, leret ke bawah untuk turun satu aras, air untuk laluan lain, harimau yang memerlukan kuasa kentut 2, item gas dalam setiap peringkat, satu mata setiap tahap untuk empat statistik, graviti lebih tinggi kemudian, dan fasa dunia (Bumi – Amazon dan Bumi – Gurun dahulu, planet lain \"Akan datang!\"). Ia mengekalkan keldai, kapal angkasa, planet, pelantar dan logo 2016, memainkan lagu-lagu BIDU 2014, dan menambah apa yang kurang. <a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/docs/DESIGN.md\" data-astro-cid-siyyvcrl=\"\">Nota reka bentuk</a> repositori menyenaraikan pilihan yang datang daripada karya asal dan yang dibuat semasa menyiapkannya. <a href=\"/gassy-donkey/play/\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">Main Gassy Donkey</a>."
- },
  "33449d831120": {
   "en": "Character Menu: Each level gives the player one point to spend in health, farting power, jump power (for later levels with higher gravity), and head attack power.",
   "t": "Menu watak: setiap tahap memberi pemain satu mata untuk dibelanjakan pada kesihatan, kuasa kentut, kuasa lompat (untuk peringkat akhir dengan graviti lebih tinggi) dan kuasa tandukan kepala."
@@ -46,6 +38,10 @@
  "43d08e6bca23": {
   "en": "How Gassy Donkey grew from a 2014 sketch called BIDU, the farting donkey, into a 2016 Unity project and then a finished Godot game.",
   "t": "Bagaimana Gassy Donkey berkembang daripada lakaran 2014 bernama BIDU, keldai yang suka kentut, kepada projek Unity 2016 dan kemudian permainan Godot yang siap."
+ },
+ "52ad288eb3a6": {
+  "en": "That menu has been ported to Godot as it was: the same positions, sizes, colours and texts, read out of the Unity scene file, and each of the five C# scripts rewritten line for line. Only Select World does something, as in 2016. <a href=\"/gassy-donkey/play/#original-2016\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">Play the 2016 original</a>.",
+  "t": "Menu itu dipindahkan ke Godot seperti asalnya: kedudukan, saiz, warna dan teks yang sama, dibaca daripada fail adegan Unity, dan setiap lima skrip C# ditulis semula baris demi baris. Hanya Select World yang berfungsi, seperti pada 2016. <a href=\"/gassy-donkey/play/#original-2016\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">Main versi asal 2016</a>."
  },
  "62fc102ffebb": {
   "en": "Five short songs Deovandski's father, Deovandski Skibinski, made for BIDU in July 2014, in Audacity. They are the finished game's music: each one plays its opening once and then loops.",
@@ -70,6 +66,10 @@
  "9539d160234b": {
   "en": "2016: the Unity project",
   "t": "2016: projek Unity"
+ },
+ "9f7dd7cf465d": {
+  "en": "The finished game follows the 2016 notes: fart and headbutt on the left, jump on the right, double jumps to the higher level, swipe down a level, water for other paths, the tiger that needs farting power 2, gas items in every level, one point per level for the four stats, higher gravity later on, and the world phases (Earth – Amazon and Earth – Desert first, the other planets \"Coming soon!\"). It keeps the 2016 donkey, vessel, planets, platforms and logo, plays the 2014 BIDU songs, and adds what was missing. The repository's <a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/docs/DESIGN.md\" data-astro-cid-siyyvcrl=\"\">design notes</a> list which choices came from the originals and which were made while finishing it. <a href=\"/gassy-donkey/play/\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">Play Gassy Donkey</a>.",
+  "t": "Permainan yang siap mengikut nota 2016: kentut dan tandukan kepala di kiri, lompat di kanan, lompatan berganda ke aras lebih tinggi, leret ke bawah untuk turun satu aras, air untuk laluan lain, harimau yang memerlukan kuasa kentut 2, item gas dalam setiap peringkat, satu mata setiap tahap untuk empat statistik, graviti lebih tinggi kemudian, dan fasa dunia (Bumi – Amazon dan Bumi – Gurun dahulu, planet lain \"Akan datang!\"). Ia mengekalkan keldai, kapal angkasa, planet, pelantar dan logo 2016, memainkan lagu-lagu BIDU 2014, dan menambah apa yang kurang. <a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/docs/DESIGN.md\" data-astro-cid-siyyvcrl=\"\">Nota reka bentuk</a> repositori menyenaraikan pilihan yang datang daripada karya asal dan yang dibuat semasa menyiapkannya. <a href=\"/gassy-donkey/play/\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">Main Gassy Donkey</a>."
  },
  "ad7e36642e3f": {
   "en": "The 2014 concept sketch for BIDU, the farting donkey: the character, the enemies, Jungle and Desert, and corn power-ups.",
@@ -107,10 +107,6 @@
   "en": "The first sketch already has most of the game: a farting donkey that needs to keep running to score points; a mosquito that follows the donkey when it isn't running; cactus, honey hives and rocks; snakes, bears and cowboys with guns; a Jungle and a Desert; and corn as the power-up, with a noise when you get all the corn.",
   "t": "Lakaran pertama sudah ada hampir seluruh permainan: keldai yang suka kentut dan perlu terus berlari untuk mendapat mata; nyamuk yang mengekori keldai apabila ia tidak berlari; kaktus, sarang lebah dan batu; ular, beruang dan koboi bersenjata; Hutan dan Gurun; dan jagung sebagai kuasa tambahan, dengan bunyi apabila anda mengumpul semua jagung."
  },
- "ce4b52988e1a": {
-  "en": "That menu has been ported to Godot as it was: the same positions, sizes, colours and texts, read out of the Unity scene file, and each of the five C# scripts rewritten line for line. Only Select World does something, as in 2016. <a href=\"/gassy-donkey/play/#original-2016\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">Play the 2016 original</a>.",
-  "t": "Menu itu dipindahkan ke Godot seperti asalnya: kedudukan, saiz, warna dan teks yang sama, dibaca daripada fail adegan Unity, dan setiap lima skrip C# ditulis semula baris demi baris. Hanya Select World yang berfungsi, seperti pada 2016. <a href=\"/gassy-donkey/play/#original-2016\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">Main versi asal 2016</a>."
- },
  "d0bc9e9099aa": {
   "en": "BIDU song 2",
   "t": "Lagu BIDU 2"
@@ -126,6 +122,10 @@
  "e35f8295fbb7": {
   "en": "BIDU song 4",
   "t": "Lagu BIDU 4"
+ },
+ "fa4cb0df124c": {
+  "en": "BIDU, the farting donkey, started as a sketch in 2014. In 2016 it became Gassy Donkey, a Unity 5.3.5 project that got as far as its main menu. In 2026 it was ported to Godot and finished. Everything below is original work, shown as it was made: Deovandski's sketch, notes and Unity project, and his father's songs; the files are in the repository's <a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-siyyvcrl=\"\">legacy folder</a>.",
+  "t": "BIDU, keldai yang suka kentut, bermula sebagai lakaran pada 2014. Pada 2016 ia menjadi Gassy Donkey, projek Unity 5.3.5 yang sampai ke menu utamanya. Pada 2026 ia dipindahkan ke Godot dan disiapkan. Semua di bawah ialah karya asli, dipaparkan seperti yang dibuat: lakaran, nota dan projek Unity Deovandski, serta lagu-lagu bapanya; fail-failnya ada dalam <a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-siyyvcrl=\"\">folder legacy</a> repositori."
  },
  "fff6f17aa3bc": {
   "en": "BIDU song 1",

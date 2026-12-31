@@ -1,4 +1,8 @@
 {
+ "069153dd9f36": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Music:</strong> the five BIDU songs Deovandski's father made for the game's first sketch in 2014, each looping after its opening.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">เพลง:</strong> เพลงของบีดูห้าเพลงที่พ่อของ Deovandski ทำให้ภาพร่างแรกของเกมในปี 2014 แต่ละเพลงวนซ้ำหลังท่อนเปิด"
+ },
  "080f4ecabe7d": {
   "en": "Tap the right side of the screen to jump. Tap again in the air to double jump up to the next level.",
   "t": "แตะด้านขวาของหน้าจอเพื่อกระโดด แตะอีกครั้งกลางอากาศเพื่อกระโดดสองครั้งขึ้นไปชั้นถัดไป"
@@ -7,25 +11,17 @@
   "en": "Skip to content",
   "t": "ข้ามไปยังเนื้อหา"
  },
- "119390f29a12": {
-  "en": "<kbd data-astro-cid-lcdefpme=\"\">P</kbd> or <kbd data-astro-cid-lcdefpme=\"\">Esc</kbd> pause. A game controller works too.",
-  "t": "<kbd data-astro-cid-lcdefpme=\"\">P</kbd> หรือ <kbd data-astro-cid-lcdefpme=\"\">Esc</kbd> หยุดชั่วคราว ใช้จอยเกมได้ด้วย"
+ "1257ff76e6c6": {
+  "en": "Brought to you by Deovandski, author of the #HusbandOutWorld series and CEO/Founder of Wizard Deo Solutions. Have fun! If you want to support me, buy the eBooks on Amazon. <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" data-astro-cid-lcdefpme=\"\">The eBooks on Amazon</a> · <a href=\"https://husbandoutworld.com/\" data-astro-cid-lcdefpme=\"\">#HusbandOutWorld</a>",
+  "t": "นำเสนอโดย Deovandski ผู้เขียนซีรีส์ #HusbandOutWorld และ CEO/ผู้ก่อตั้ง Wizard Deo Solutions ขอให้สนุก! ถ้าอยากสนับสนุน ซื้ออีบุ๊กบน Amazon ได้เลย <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" data-astro-cid-lcdefpme=\"\">อีบุ๊กบน Amazon</a> · <a href=\"https://husbandoutworld.com/\" data-astro-cid-lcdefpme=\"\">#HusbandOutWorld</a>"
  },
  "144b1ac7fafc": {
   "en": "Read the history, with the 2014 sketch and the 2016 notes",
   "t": "อ่านประวัติ พร้อมภาพร่างปี 2014 และโน้ตปี 2016"
  },
- "29ae52b4b9ca": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Things in the way:</strong> rocks, snakes, honey hives, bears, cactus and cowboys with guns. Jump over them or headbutt them, if your headbutt is strong enough.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">สิ่งที่ขวางทาง:</strong> ก้อนหิน งู รังผึ้ง หมี กระบองเพชร และคาวบอยถือปืน กระโดดข้ามหรือโขกหัว ถ้าโขกหัวแรงพอ"
- },
- "2fe91bcefb76": {
-  "en": "BIDU, the farting donkey, started as a sketch in 2014. In 2016 it became Gassy Donkey, a Unity 5.3.5 project that got as far as its main menu. In 2026 it was ported to Godot and finished. The original files are kept unchanged in the repository's <a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-lcdefpme=\"\">legacy folder</a>, and the 2016 version can still be played, ported as it was.",
-  "t": "บีดู ลาจอมตด เริ่มต้นจากภาพร่างในปี 2014 ปี 2016 กลายเป็น Gassy Donkey โปรเจกต์ Unity 5.3.5 ที่ทำไปถึงเมนูหลัก ปี 2026 ถูกย้ายมาเป็น Godot และทำจนเสร็จ ไฟล์ต้นฉบับเก็บไว้โดยไม่เปลี่ยนแปลงใน<a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-lcdefpme=\"\">โฟลเดอร์ legacy</a>ของรีโพซิทอรี และเวอร์ชันปี 2016 ยังเล่นได้ โดยย้ายมาตามเดิม"
- },
- "367d87ef3bd4": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Things behind you:</strong> mosquitoes catch up whenever you slow down. Tigers wait on the floor: jump over one and it chases you, and only a farting power of 2 or more scares it away. Or take the high road on the ledges.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">สิ่งที่อยู่ข้างหลัง:</strong> ยุงจะตามทันทุกครั้งที่คุณช้าลง เสือรออยู่บนพื้น กระโดดข้ามมันแล้วมันจะไล่ตาม และมีแค่พลังตด 2 ขึ้นไปที่ไล่มันไปได้ หรือไปทางสูงบนแท่น"
+ "3d838cd0e3a1": {
+  "en": "<kbd data-astro-cid-lcdefpme=\"\">S</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↓</kbd> drop down a level.",
+  "t": "<kbd data-astro-cid-lcdefpme=\"\">S</kbd> หรือ <kbd data-astro-cid-lcdefpme=\"\">↓</kbd> ลงหนึ่งชั้น"
  },
  "46c03227c103": {
   "en": "From 2014 to now",
@@ -35,10 +31,6 @@
   "en": "World 2, Earth – Desert: the donkey on a sandstone ledge above the cactus.",
   "t": "โลก 2 โลก – ทะเลทราย: ลาอยู่บนแท่นหินทรายเหนือกระบองเพชร"
  },
- "496b7f0af277": {
-  "en": "This website and the game have no cookies, no analytics, no ads and no accounts. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\" data-astro-cid-lcdefpme=\"\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/gassy-donkey/issues\" data-astro-cid-lcdefpme=\"\">GitHub issues</a>.",
-  "t": "เว็บไซต์และเกมนี้ไม่มีคุกกี้ ไม่มีการวิเคราะห์ ไม่มีโฆษณา และไม่มีบัญชี เว็บไซต์โฮสต์บน GitHub Pages ดังนั้น <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\" data-astro-cid-lcdefpme=\"\">GitHub</a> จะเห็นที่อยู่ IP ของคุณตอนส่งหน้าเว็บให้ คำถามส่งไปที่ <a href=\"https://github.com/Deovandski/gassy-donkey/issues\" data-astro-cid-lcdefpme=\"\">GitHub issues</a>"
- },
  "4da8d20c25cb": {
   "en": "Play the 2016 original",
   "t": "เล่นต้นฉบับปี 2016"
@@ -47,21 +39,13 @@
   "en": "How to play",
   "t": "วิธีเล่น"
  },
- "52a659382dd5": {
-  "en": "Brought to you by Deovandski, author of the #HusbandOutWorld series and CEO/Founder of Wizard Deo Solutions. Have fun! If you want to support me, buy the eBooks on Amazon. <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" data-astro-cid-lcdefpme=\"\">The eBooks on Amazon</a> · <a href=\"https://husbandoutworld.com/\" data-astro-cid-lcdefpme=\"\">#HusbandOutWorld</a>",
-  "t": "นำเสนอโดย Deovandski ผู้เขียนซีรีส์ #HusbandOutWorld และ CEO/ผู้ก่อตั้ง Wizard Deo Solutions ขอให้สนุก! ถ้าอยากสนับสนุน ซื้ออีบุ๊กบน Amazon ได้เลย <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" data-astro-cid-lcdefpme=\"\">อีบุ๊กบน Amazon</a> · <a href=\"https://husbandoutworld.com/\" data-astro-cid-lcdefpme=\"\">#HusbandOutWorld</a>"
+ "51ae44d6b32c": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Things behind you:</strong> mosquitoes catch up whenever you slow down. Tigers wait on the floor: jump over one and it chases you, and only a farting power of 2 or more scares it away. Or take the high road on the ledges.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">สิ่งที่อยู่ข้างหลัง:</strong> ยุงจะตามทันทุกครั้งที่คุณช้าลง เสือรออยู่บนพื้น กระโดดข้ามมันแล้วมันจะไล่ตาม และมีแค่พลังตด 2 ขึ้นไปที่ไล่มันไปได้ หรือไปทางสูงบนแท่น"
  },
  "5b8bb36b1ade": {
   "en": "Running through World 1, Earth – Amazon: hearts, gas, distance and level at the top, the fart and headbutt buttons on the left.",
   "t": "วิ่งในโลก 1 โลก – แอมะซอน: หัวใจ แก๊ส ระยะทาง และเลเวลอยู่ด้านบน ปุ่มตดและโขกหัวอยู่ทางซ้าย"
- },
- "5e71dd5f4a71": {
-  "en": "The game saves your progress (level, stats, stages, achievements, sound and language settings) in this browser's storage, so you can carry on next time. It never leaves your device; clearing the site's data wipes it, and so does Settings › Reset all progress in the game. To pick its language, the game reads this site's Language setting and your browser's languages; it sends nothing.",
-  "t": "เกมบันทึกความคืบหน้าของคุณ (เลเวล ค่าพลัง ด่าน ความสำเร็จ และการตั้งค่าเสียงและภาษา) ไว้ในพื้นที่เก็บข้อมูลของเบราว์เซอร์นี้ เพื่อให้เล่นต่อได้ครั้งหน้า ข้อมูลไม่เคยออกจากอุปกรณ์ของคุณ การล้างข้อมูลของเว็บไซต์จะลบมัน และ การตั้งค่า › รีเซ็ตความคืบหน้าทั้งหมด ในเกมก็ลบได้เช่นกัน เพื่อเลือกภาษา เกมจะอ่านการตั้งค่าภาษาของเว็บไซต์นี้และภาษาของเบราว์เซอร์ โดยไม่ส่งอะไรออกไปเลย"
- },
- "65a6672d9df9": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets show \"-----\": the project is wrapping up, so no more worlds are coming.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">สองโลก โลกละสามด่าน:</strong> โลก – แอมะซอน และ โลก – ทะเลทราย ช่วงแรกของแผนปี 2016 ดาวเคราะห์อื่นขึ้นว่า \"-----\" เพราะโปรเจกต์กำลังปิดฉาก จะไม่มีโลกใหม่มาอีก"
  },
  "660251a2f72c": {
   "en": "Gassy Donkey",
@@ -79,25 +63,17 @@
   "en": "What's in the game",
   "t": "มีอะไรในเกม"
  },
- "6b6d85ffea8b": {
-  "en": "<kbd data-astro-cid-lcdefpme=\"\">S</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↓</kbd> drop down a level.",
-  "t": "<kbd data-astro-cid-lcdefpme=\"\">S</kbd> หรือ <kbd data-astro-cid-lcdefpme=\"\">↓</kbd> ลงหนึ่งชั้น"
+ "726b2fa3eec6": {
+  "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",
+  "t": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> หรือ <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> กระโดด (กดสองครั้งเพื่อกระโดดสองครั้ง)"
  },
- "6bbc6327f335": {
-  "en": "The Stats for nerds page (Settings › DEBUG) shows what your browser tells the page about itself, such as your browser, screen, connection and page timings. It only shows this to you: nothing is saved and nothing is sent anywhere.",
-  "t": "หน้าสถิติสำหรับคนเนิร์ด (การตั้งค่า › DEBUG) แสดงสิ่งที่เบราว์เซอร์ของคุณบอกหน้าเว็บเกี่ยวกับตัวมันเอง เช่น เบราว์เซอร์ หน้าจอ การเชื่อมต่อ และเวลาโหลดหน้า โดยแสดงให้คุณเห็นเท่านั้น ไม่มีการบันทึกและไม่มีการส่งข้อมูลไปที่ใด"
- },
- "78bd47823cb7": {
-  "en": "<kbd data-astro-cid-lcdefpme=\"\">A</kbd>, <kbd data-astro-cid-lcdefpme=\"\">←</kbd> or <kbd data-astro-cid-lcdefpme=\"\">Z</kbd> fart; <kbd data-astro-cid-lcdefpme=\"\">D</kbd>, <kbd data-astro-cid-lcdefpme=\"\">→</kbd> or <kbd data-astro-cid-lcdefpme=\"\">X</kbd> headbutt.",
-  "t": "<kbd data-astro-cid-lcdefpme=\"\">A</kbd>, <kbd data-astro-cid-lcdefpme=\"\">←</kbd> หรือ <kbd data-astro-cid-lcdefpme=\"\">Z</kbd> ตด; <kbd data-astro-cid-lcdefpme=\"\">D</kbd>, <kbd data-astro-cid-lcdefpme=\"\">→</kbd> หรือ <kbd data-astro-cid-lcdefpme=\"\">X</kbd> โขกหัว"
+ "738d9fd4f454": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets show \"-----\": the project is wrapping up, so no more worlds are coming.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">สองโลก โลกละสามด่าน:</strong> โลก – แอมะซอน และ โลก – ทะเลทราย ช่วงแรกของแผนปี 2016 ดาวเคราะห์อื่นขึ้นว่า \"-----\" เพราะโปรเจกต์กำลังปิดฉาก จะไม่มีโลกใหม่มาอีก"
  },
  "7cb18874958e": {
   "en": "Started in 2016 · finished in 2026",
   "t": "เริ่มในปี 2016 · เสร็จในปี 2026"
- },
- "858751a3253a": {
-  "en": "Your Language and Text size choices on this website are saved in this browser only. To open without a connection, the site and the game save copies of their pages and files in your browser's storage. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
-  "t": "การเลือกภาษาและขนาดตัวอักษรบนเว็บไซต์นี้บันทึกไว้ในเบราว์เซอร์นี้เท่านั้น เพื่อให้เปิดได้โดยไม่ต้องเชื่อมต่อ เว็บไซต์และเกมจะบันทึกสำเนาของหน้าและไฟล์ไว้ในพื้นที่เก็บข้อมูลของเบราว์เซอร์ สำเนาอยู่ในอุปกรณ์ของคุณและไม่ถูกส่งไปที่ไหน การล้างข้อมูลของเว็บไซต์จะลบมัน"
  },
  "870a742c6a78": {
   "en": "Swipe down on the right side to drop down a level.",
@@ -107,13 +83,25 @@
   "en": "Each stage is a run to the finish flag. The donkey speeds up every 200 metres. Hearts go when you bump into things or get bitten. Run out, or fall in a pit, and the run ends, but the XP you earned is kept, so you come back stronger.",
   "t": "แต่ละด่านคือการวิ่งไปถึงธงเส้นชัย ลาจะเร็วขึ้นทุก 200 เมตร หัวใจจะหายเมื่อชนสิ่งของหรือถูกกัด ถ้าหัวใจหมด หรือตกหลุม การวิ่งรอบนั้นจะจบ แต่ XP ที่ได้ยังอยู่ คุณจึงกลับมาได้อย่างแข็งแกร่งขึ้น"
  },
+ "8e8060d92c07": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Levels instead of waiting:</strong> every level gives a point for health, farting power, jump power or headbutt power. Later stages pull harder, so jumps get lower. Each stage shows the level it recommends, but nothing is locked behind a level.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">เลเวลแทนการรอ:</strong> ทุกเลเวลให้หนึ่งแต้มสำหรับพลังชีวิต พลังตด พลังกระโดด หรือพลังโขกหัว ด่านหลัง ๆ ดึงแรงกว่า กระโดดจึงต่ำลง แต่ละด่านแสดงเลเวลที่แนะนำ แต่ไม่มีอะไรถูกล็อกด้วยเลเวล"
+ },
  "935edbe91f7d": {
   "en": "Pictures",
   "t": "ภาพ"
  },
- "a4e513a8f990": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Gas:</strong> eat corn in the Amazon and beans in the desert to fill the gas tank. A fart pushes the donkey forward and scares off whatever is behind it; with a full tank you get a super fart. Collect every one in a stage for a little fanfare.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">แก๊ส:</strong> กินข้าวโพดในแอมะซอนและถั่วในทะเลทรายเพื่อเติมถังแก๊ส การตดดันลาไปข้างหน้าและไล่สิ่งที่อยู่ข้างหลัง ถ้าถังเต็มจะได้ซูเปอร์ตด เก็บให้ครบทั้งด่านเพื่อฟังเสียงแตรสั้น ๆ"
+ "97ba33d190ef": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Things in the way:</strong> rocks, snakes, honey hives, bears, cactus and cowboys with guns. Jump over them or headbutt them, if your headbutt is strong enough.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">สิ่งที่ขวางทาง:</strong> ก้อนหิน งู รังผึ้ง หมี กระบองเพชร และคาวบอยถือปืน กระโดดข้ามหรือโขกหัว ถ้าโขกหัวแรงพอ"
+ },
+ "9915d448f2b3": {
+  "en": "BIDU, the farting donkey, started as a sketch in 2014. In 2016 it became Gassy Donkey, a Unity 5.3.5 project that got as far as its main menu. In 2026 it was ported to Godot and finished. The original files are kept unchanged in the repository's <a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-lcdefpme=\"\">legacy folder</a>, and the 2016 version can still be played, ported as it was.",
+  "t": "บีดู ลาจอมตด เริ่มต้นจากภาพร่างในปี 2014 ปี 2016 กลายเป็น Gassy Donkey โปรเจกต์ Unity 5.3.5 ที่ทำไปถึงเมนูหลัก ปี 2026 ถูกย้ายมาเป็น Godot และทำจนเสร็จ ไฟล์ต้นฉบับเก็บไว้โดยไม่เปลี่ยนแปลงใน<a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-lcdefpme=\"\">โฟลเดอร์ legacy</a>ของรีโพซิทอรี และเวอร์ชันปี 2016 ยังเล่นได้ โดยย้ายมาตามเดิม"
+ },
+ "9e8be9076200": {
+  "en": "<kbd data-astro-cid-lcdefpme=\"\">P</kbd> or <kbd data-astro-cid-lcdefpme=\"\">Esc</kbd> pause. A game controller works too.",
+  "t": "<kbd data-astro-cid-lcdefpme=\"\">P</kbd> หรือ <kbd data-astro-cid-lcdefpme=\"\">Esc</kbd> หยุดชั่วคราว ใช้จอยเกมได้ด้วย"
  },
  "aa4776245257": {
   "en": "A farting donkey runs, jumps, headbutts and farts through the Amazon and the desert.",
@@ -123,25 +111,21 @@
   "en": "Picking a world and a stage, with \"Level 1 recommended\" under the planet.",
   "t": "เลือกโลกและด่าน มีข้อความ \"Level 1 recommended\" ใต้ดาวเคราะห์"
  },
+ "aced19e808a5": {
+  "en": "<kbd data-astro-cid-lcdefpme=\"\">A</kbd>, <kbd data-astro-cid-lcdefpme=\"\">←</kbd> or <kbd data-astro-cid-lcdefpme=\"\">Z</kbd> fart; <kbd data-astro-cid-lcdefpme=\"\">D</kbd>, <kbd data-astro-cid-lcdefpme=\"\">→</kbd> or <kbd data-astro-cid-lcdefpme=\"\">X</kbd> headbutt.",
+  "t": "<kbd data-astro-cid-lcdefpme=\"\">A</kbd>, <kbd data-astro-cid-lcdefpme=\"\">←</kbd> หรือ <kbd data-astro-cid-lcdefpme=\"\">Z</kbd> ตด; <kbd data-astro-cid-lcdefpme=\"\">D</kbd>, <kbd data-astro-cid-lcdefpme=\"\">→</kbd> หรือ <kbd data-astro-cid-lcdefpme=\"\">X</kbd> โขกหัว"
+ },
  "b4eabb4d8952": {
   "en": "The Character menu: one point per level for health, farting power, jump power and headbutt power.",
   "t": "เมนูตัวละคร: หนึ่งแต้มต่อเลเวลสำหรับพลังชีวิต พลังตด พลังกระโดด และพลังโขกหัว"
  },
- "ba409f8fe9b0": {
-  "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",
-  "t": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> หรือ <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> กระโดด (กดสองครั้งเพื่อกระโดดสองครั้ง)"
- },
- "c7a2e44a3186": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Levels instead of waiting:</strong> every level gives a point for health, farting power, jump power or headbutt power. Later stages pull harder, so jumps get lower. Each stage shows the level it recommends, but nothing is locked behind a level.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">เลเวลแทนการรอ:</strong> ทุกเลเวลให้หนึ่งแต้มสำหรับพลังชีวิต พลังตด พลังกระโดด หรือพลังโขกหัว ด่านหลัง ๆ ดึงแรงกว่า กระโดดจึงต่ำลง แต่ละด่านแสดงเลเวลที่แนะนำ แต่ไม่มีอะไรถูกล็อกด้วยเลเวล"
+ "c793f8c3301b": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Gas:</strong> eat corn in the Amazon and beans in the desert to fill the gas tank. A fart pushes the donkey forward and scares off whatever is behind it; with a full tank you get a super fart. Collect every one in a stage for a little fanfare.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">แก๊ส:</strong> กินข้าวโพดในแอมะซอนและถั่วในทะเลทรายเพื่อเติมถังแก๊ส การตดดันลาไปข้างหน้าและไล่สิ่งที่อยู่ข้างหลัง ถ้าถังเต็มจะได้ซูเปอร์ตด เก็บให้ครบทั้งด่านเพื่อฟังเสียงแตรสั้น ๆ"
  },
  "cf8e121fb104": {
   "en": "A farting donkey runs, jumps, headbutts and farts through the Amazon and the desert. Started in Unity in 2016, finished in Godot: play it in the browser, or play the 2016 original.",
   "t": "ลาจอมตดวิ่ง กระโดด โขกหัว และตดไปทั่วแอมะซอนและทะเลทราย เริ่มบน Unity ในปี 2016 ทำเสร็จบน Godot: เล่นในเบราว์เซอร์ หรือเล่นต้นฉบับปี 2016"
- },
- "da69659a07bb": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Music:</strong> the five BIDU songs Deovandski's father made for the game's first sketch in 2014, each looping after its opening.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">เพลง:</strong> เพลงของบีดูห้าเพลงที่พ่อของ Deovandski ทำให้ภาพร่างแรกของเกมในปี 2014 แต่ละเพลงวนซ้ำหลังท่อนเปิด"
  },
  "dab43aac694b": {
   "en": "The 2016 Unity main menu, ported to Godot.",

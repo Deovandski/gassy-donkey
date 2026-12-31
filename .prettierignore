@@ -1,0 +1,5 @@
+# Drawings: rows of characters or coordinates that read as a picture, so they keep the shape they were written in.
+src/components/reusable/pixel-deo/
+src/lib/loader.ts
+# written by tools/make_pixel_donkey.py
+src/lib/pixelPets.ts

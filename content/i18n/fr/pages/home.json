@@ -1,4 +1,8 @@
 {
+ "069153dd9f36": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Music:</strong> the five BIDU songs Deovandski's father made for the game's first sketch in 2014, each looping after its opening.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">Musique :</strong> les cinq chansons de BIDU que le père de Deovandski a faites pour le premier croquis du jeu en 2014, chacune en boucle après son début."
+ },
  "080f4ecabe7d": {
   "en": "Tap the right side of the screen to jump. Tap again in the air to double jump up to the next level.",
   "t": "Touchez le côté droit de l'écran pour sauter. Touchez encore en l'air pour un double saut jusqu'au niveau suivant."
@@ -7,25 +11,17 @@
   "en": "Skip to content",
   "t": "Aller au contenu"
  },
- "119390f29a12": {
-  "en": "<kbd data-astro-cid-lcdefpme=\"\">P</kbd> or <kbd data-astro-cid-lcdefpme=\"\">Esc</kbd> pause. A game controller works too.",
-  "t": "<kbd data-astro-cid-lcdefpme=\"\">P</kbd> ou <kbd data-astro-cid-lcdefpme=\"\">Esc</kbd> pour mettre en pause. Une manette marche aussi."
+ "1257ff76e6c6": {
+  "en": "Brought to you by Deovandski, author of the #HusbandOutWorld series and CEO/Founder of Wizard Deo Solutions. Have fun! If you want to support me, buy the eBooks on Amazon. <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" data-astro-cid-lcdefpme=\"\">The eBooks on Amazon</a> · <a href=\"https://husbandoutworld.com/\" data-astro-cid-lcdefpme=\"\">#HusbandOutWorld</a>",
+  "t": "Proposé par Deovandski, auteur de la série #HusbandOutWorld et PDG/fondateur de Wizard Deo Solutions. Amusez-vous bien ! Si vous voulez me soutenir, achetez les livres numériques sur Amazon. <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" data-astro-cid-lcdefpme=\"\">Les livres numériques sur Amazon</a> · <a href=\"https://husbandoutworld.com/\" data-astro-cid-lcdefpme=\"\">#HusbandOutWorld</a>"
  },
  "144b1ac7fafc": {
   "en": "Read the history, with the 2014 sketch and the 2016 notes",
   "t": "Lire l'histoire, avec le croquis de 2014 et les notes de 2016"
  },
- "29ae52b4b9ca": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Things in the way:</strong> rocks, snakes, honey hives, bears, cactus and cowboys with guns. Jump over them or headbutt them, if your headbutt is strong enough.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">Ce qui barre la route :</strong> rochers, serpents, ruches, ours, cactus et cow-boys armés. Sautez par-dessus ou donnez-leur un coup de tête, si votre coup de tête est assez fort."
- },
- "2fe91bcefb76": {
-  "en": "BIDU, the farting donkey, started as a sketch in 2014. In 2016 it became Gassy Donkey, a Unity 5.3.5 project that got as far as its main menu. In 2026 it was ported to Godot and finished. The original files are kept unchanged in the repository's <a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-lcdefpme=\"\">legacy folder</a>, and the 2016 version can still be played, ported as it was.",
-  "t": "BIDU, l'âne péteur, a commencé comme un croquis en 2014. En 2016, il est devenu Gassy Donkey, un projet Unity 5.3.5 qui est allé jusqu'à son menu principal. En 2026, il a été porté sur Godot et terminé. Les fichiers originaux sont conservés sans changement dans le <a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-lcdefpme=\"\">dossier legacy</a> du dépôt, et la version de 2016 se joue encore, portée telle qu'elle était."
- },
- "367d87ef3bd4": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Things behind you:</strong> mosquitoes catch up whenever you slow down. Tigers wait on the floor: jump over one and it chases you, and only a farting power of 2 or more scares it away. Or take the high road on the ledges.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">Ce qui vous suit :</strong> les moustiques vous rattrapent dès que vous ralentissez. Les tigres attendent au sol : sautez par-dessus l'un d'eux et il vous poursuit, et seule une puissance des pets de 2 ou plus le fait fuir. Ou prenez le chemin du haut, sur les corniches."
+ "3d838cd0e3a1": {
+  "en": "<kbd data-astro-cid-lcdefpme=\"\">S</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↓</kbd> drop down a level.",
+  "t": "<kbd data-astro-cid-lcdefpme=\"\">S</kbd> ou <kbd data-astro-cid-lcdefpme=\"\">↓</kbd> pour descendre d'un niveau."
  },
  "46c03227c103": {
   "en": "From 2014 to now",
@@ -35,10 +31,6 @@
   "en": "World 2, Earth – Desert: the donkey on a sandstone ledge above the cactus.",
   "t": "Monde 2, Terre – Désert : l'âne sur une corniche de grès au-dessus des cactus."
  },
- "496b7f0af277": {
-  "en": "This website and the game have no cookies, no analytics, no ads and no accounts. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\" data-astro-cid-lcdefpme=\"\">GitHub</a> sees your IP address when it sends you the page. Questions go to <a href=\"https://github.com/Deovandski/gassy-donkey/issues\" data-astro-cid-lcdefpme=\"\">GitHub issues</a>.",
-  "t": "Ce site et le jeu n'ont ni cookies, ni mesure d'audience, ni publicité, ni comptes. Le site est hébergé sur GitHub Pages, donc <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\" data-astro-cid-lcdefpme=\"\">GitHub</a> voit votre adresse IP quand il vous envoie la page. Les questions vont dans les <a href=\"https://github.com/Deovandski/gassy-donkey/issues\" data-astro-cid-lcdefpme=\"\">issues GitHub</a>."
- },
  "4da8d20c25cb": {
   "en": "Play the 2016 original",
   "t": "Jouer à l'original de 2016"
@@ -47,21 +39,13 @@
   "en": "How to play",
   "t": "Comment jouer"
  },
- "52a659382dd5": {
-  "en": "Brought to you by Deovandski, author of the #HusbandOutWorld series and CEO/Founder of Wizard Deo Solutions. Have fun! If you want to support me, buy the eBooks on Amazon. <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" data-astro-cid-lcdefpme=\"\">The eBooks on Amazon</a> · <a href=\"https://husbandoutworld.com/\" data-astro-cid-lcdefpme=\"\">#HusbandOutWorld</a>",
-  "t": "Proposé par Deovandski, auteur de la série #HusbandOutWorld et PDG/fondateur de Wizard Deo Solutions. Amusez-vous bien ! Si vous voulez me soutenir, achetez les livres numériques sur Amazon. <a href=\"https://www.amazon.com/dp/B0BT5XM4QC\" data-astro-cid-lcdefpme=\"\">Les livres numériques sur Amazon</a> · <a href=\"https://husbandoutworld.com/\" data-astro-cid-lcdefpme=\"\">#HusbandOutWorld</a>"
+ "51ae44d6b32c": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Things behind you:</strong> mosquitoes catch up whenever you slow down. Tigers wait on the floor: jump over one and it chases you, and only a farting power of 2 or more scares it away. Or take the high road on the ledges.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">Ce qui vous suit :</strong> les moustiques vous rattrapent dès que vous ralentissez. Les tigres attendent au sol : sautez par-dessus l'un d'eux et il vous poursuit, et seule une puissance des pets de 2 ou plus le fait fuir. Ou prenez le chemin du haut, sur les corniches."
  },
  "5b8bb36b1ade": {
   "en": "Running through World 1, Earth – Amazon: hearts, gas, distance and level at the top, the fart and headbutt buttons on the left.",
   "t": "En pleine course dans le Monde 1, Terre – Amazonie : cœurs, gaz, distance et niveau en haut, les boutons pet et coup de tête à gauche."
- },
- "5e71dd5f4a71": {
-  "en": "The game saves your progress (level, stats, stages, achievements, sound and language settings) in this browser's storage, so you can carry on next time. It never leaves your device; clearing the site's data wipes it, and so does Settings › Reset all progress in the game. To pick its language, the game reads this site's Language setting and your browser's languages; it sends nothing.",
-  "t": "Le jeu enregistre votre progression (niveau, caractéristiques, niveaux, succès, réglages du son et de la langue) dans le stockage de ce navigateur, pour que vous puissiez reprendre la prochaine fois. Elle ne quitte jamais votre appareil ; effacer les données du site l'efface, tout comme Paramètres › Effacer toute la progression dans le jeu. Pour choisir sa langue, le jeu lit le réglage Langue de ce site et les langues de votre navigateur ; il n'envoie rien."
- },
- "65a6672d9df9": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets show \"-----\": the project is wrapping up, so no more worlds are coming.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">Deux mondes, trois niveaux chacun :</strong> Terre – Amazonie et Terre – Désert, la première phase du plan de 2016. Les autres planètes affichent « ----- » : le projet touche à sa fin, aucun autre monde n’arrivera."
  },
  "660251a2f72c": {
   "en": "Gassy Donkey",
@@ -79,25 +63,17 @@
   "en": "What's in the game",
   "t": "Ce qu'il y a dans le jeu"
  },
- "6b6d85ffea8b": {
-  "en": "<kbd data-astro-cid-lcdefpme=\"\">S</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↓</kbd> drop down a level.",
-  "t": "<kbd data-astro-cid-lcdefpme=\"\">S</kbd> ou <kbd data-astro-cid-lcdefpme=\"\">↓</kbd> pour descendre d'un niveau."
+ "726b2fa3eec6": {
+  "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",
+  "t": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> ou <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> pour sauter (deux fois pour le double saut)."
  },
- "6bbc6327f335": {
-  "en": "The Stats for nerds page (Settings › DEBUG) shows what your browser tells the page about itself, such as your browser, screen, connection and page timings. It only shows this to you: nothing is saved and nothing is sent anywhere.",
-  "t": "La page Statistiques pour les geeks (Paramètres › DEBUG) affiche ce que ton navigateur dit de lui-même à la page, comme le navigateur, l’écran, la connexion et les temps de chargement. Elle te le montre seulement : rien n’est enregistré et rien n’est envoyé nulle part."
- },
- "78bd47823cb7": {
-  "en": "<kbd data-astro-cid-lcdefpme=\"\">A</kbd>, <kbd data-astro-cid-lcdefpme=\"\">←</kbd> or <kbd data-astro-cid-lcdefpme=\"\">Z</kbd> fart; <kbd data-astro-cid-lcdefpme=\"\">D</kbd>, <kbd data-astro-cid-lcdefpme=\"\">→</kbd> or <kbd data-astro-cid-lcdefpme=\"\">X</kbd> headbutt.",
-  "t": "<kbd data-astro-cid-lcdefpme=\"\">A</kbd>, <kbd data-astro-cid-lcdefpme=\"\">←</kbd> ou <kbd data-astro-cid-lcdefpme=\"\">Z</kbd> pour péter ; <kbd data-astro-cid-lcdefpme=\"\">D</kbd>, <kbd data-astro-cid-lcdefpme=\"\">→</kbd> ou <kbd data-astro-cid-lcdefpme=\"\">X</kbd> pour un coup de tête."
+ "738d9fd4f454": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Two worlds, three stages each:</strong> Earth – Amazon and Earth – Desert, the first phase of the 2016 plan. The other planets show \"-----\": the project is wrapping up, so no more worlds are coming.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">Deux mondes, trois niveaux chacun :</strong> Terre – Amazonie et Terre – Désert, la première phase du plan de 2016. Les autres planètes affichent « ----- » : le projet touche à sa fin, aucun autre monde n’arrivera."
  },
  "7cb18874958e": {
   "en": "Started in 2016 · finished in 2026",
   "t": "Commencé en 2016 · terminé en 2026"
- },
- "858751a3253a": {
-  "en": "Your Language and Text size choices on this website are saved in this browser only. To open without a connection, the site and the game save copies of their pages and files in your browser's storage. The copies stay on your device and are never sent anywhere; clearing the site's data removes them.",
-  "t": "Vos choix de Langue et de Taille du texte sur ce site sont enregistrés dans ce navigateur seulement. Pour s'ouvrir sans connexion, le site et le jeu enregistrent des copies de leurs pages et fichiers dans le stockage de votre navigateur. Les copies restent sur votre appareil et ne sont envoyées nulle part ; effacer les données du site les supprime."
  },
  "870a742c6a78": {
   "en": "Swipe down on the right side to drop down a level.",
@@ -107,13 +83,25 @@
   "en": "Each stage is a run to the finish flag. The donkey speeds up every 200 metres. Hearts go when you bump into things or get bitten. Run out, or fall in a pit, and the run ends, but the XP you earned is kept, so you come back stronger.",
   "t": "Chaque niveau est une course jusqu'au drapeau d'arrivée. L'âne accélère tous les 200 mètres. Vous perdez des cœurs quand vous heurtez quelque chose ou vous faites mordre. Quand il n'y en a plus, ou si vous tombez dans un trou, la course s'arrête, mais les XP gagnés restent, et vous revenez plus fort."
  },
+ "8e8060d92c07": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Levels instead of waiting:</strong> every level gives a point for health, farting power, jump power or headbutt power. Later stages pull harder, so jumps get lower. Each stage shows the level it recommends, but nothing is locked behind a level.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">Des niveaux plutôt que de l'attente :</strong> chaque niveau donne un point pour la santé, la puissance des pets, la force de saut ou la puissance du coup de tête. Les niveaux avancés tirent plus fort, donc les sauts sont plus bas. Chaque niveau indique le niveau qu'il recommande, mais rien n'est verrouillé derrière un niveau."
+ },
  "935edbe91f7d": {
   "en": "Pictures",
   "t": "Images"
  },
- "a4e513a8f990": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Gas:</strong> eat corn in the Amazon and beans in the desert to fill the gas tank. A fart pushes the donkey forward and scares off whatever is behind it; with a full tank you get a super fart. Collect every one in a stage for a little fanfare.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">Le gaz :</strong> mangez du maïs en Amazonie et des haricots dans le désert pour remplir le réservoir de gaz. Un pet pousse l'âne en avant et fait fuir ce qui est derrière lui ; avec le réservoir plein, c'est le super pet. Ramassez-les tous dans un niveau pour une petite fanfare."
+ "97ba33d190ef": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Things in the way:</strong> rocks, snakes, honey hives, bears, cactus and cowboys with guns. Jump over them or headbutt them, if your headbutt is strong enough.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">Ce qui barre la route :</strong> rochers, serpents, ruches, ours, cactus et cow-boys armés. Sautez par-dessus ou donnez-leur un coup de tête, si votre coup de tête est assez fort."
+ },
+ "9915d448f2b3": {
+  "en": "BIDU, the farting donkey, started as a sketch in 2014. In 2016 it became Gassy Donkey, a Unity 5.3.5 project that got as far as its main menu. In 2026 it was ported to Godot and finished. The original files are kept unchanged in the repository's <a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-lcdefpme=\"\">legacy folder</a>, and the 2016 version can still be played, ported as it was.",
+  "t": "BIDU, l'âne péteur, a commencé comme un croquis en 2014. En 2016, il est devenu Gassy Donkey, un projet Unity 5.3.5 qui est allé jusqu'à son menu principal. En 2026, il a été porté sur Godot et terminé. Les fichiers originaux sont conservés sans changement dans le <a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-lcdefpme=\"\">dossier legacy</a> du dépôt, et la version de 2016 se joue encore, portée telle qu'elle était."
+ },
+ "9e8be9076200": {
+  "en": "<kbd data-astro-cid-lcdefpme=\"\">P</kbd> or <kbd data-astro-cid-lcdefpme=\"\">Esc</kbd> pause. A game controller works too.",
+  "t": "<kbd data-astro-cid-lcdefpme=\"\">P</kbd> ou <kbd data-astro-cid-lcdefpme=\"\">Esc</kbd> pour mettre en pause. Une manette marche aussi."
  },
  "aa4776245257": {
   "en": "A farting donkey runs, jumps, headbutts and farts through the Amazon and the desert.",
@@ -123,25 +111,21 @@
   "en": "Picking a world and a stage, with \"Level 1 recommended\" under the planet.",
   "t": "Le choix d'un monde et d'un niveau, avec « Level 1 recommended » sous la planète."
  },
+ "aced19e808a5": {
+  "en": "<kbd data-astro-cid-lcdefpme=\"\">A</kbd>, <kbd data-astro-cid-lcdefpme=\"\">←</kbd> or <kbd data-astro-cid-lcdefpme=\"\">Z</kbd> fart; <kbd data-astro-cid-lcdefpme=\"\">D</kbd>, <kbd data-astro-cid-lcdefpme=\"\">→</kbd> or <kbd data-astro-cid-lcdefpme=\"\">X</kbd> headbutt.",
+  "t": "<kbd data-astro-cid-lcdefpme=\"\">A</kbd>, <kbd data-astro-cid-lcdefpme=\"\">←</kbd> ou <kbd data-astro-cid-lcdefpme=\"\">Z</kbd> pour péter ; <kbd data-astro-cid-lcdefpme=\"\">D</kbd>, <kbd data-astro-cid-lcdefpme=\"\">→</kbd> ou <kbd data-astro-cid-lcdefpme=\"\">X</kbd> pour un coup de tête."
+ },
  "b4eabb4d8952": {
   "en": "The Character menu: one point per level for health, farting power, jump power and headbutt power.",
   "t": "Le menu du personnage : un point par niveau pour la santé, la puissance des pets, la force de saut et la puissance du coup de tête."
  },
- "ba409f8fe9b0": {
-  "en": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> or <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> jump (twice to double jump).",
-  "t": "<kbd data-astro-cid-lcdefpme=\"\">Space</kbd>, <kbd data-astro-cid-lcdefpme=\"\">W</kbd> ou <kbd data-astro-cid-lcdefpme=\"\">↑</kbd> pour sauter (deux fois pour le double saut)."
- },
- "c7a2e44a3186": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Levels instead of waiting:</strong> every level gives a point for health, farting power, jump power or headbutt power. Later stages pull harder, so jumps get lower. Each stage shows the level it recommends, but nothing is locked behind a level.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">Des niveaux plutôt que de l'attente :</strong> chaque niveau donne un point pour la santé, la puissance des pets, la force de saut ou la puissance du coup de tête. Les niveaux avancés tirent plus fort, donc les sauts sont plus bas. Chaque niveau indique le niveau qu'il recommande, mais rien n'est verrouillé derrière un niveau."
+ "c793f8c3301b": {
+  "en": "<strong data-astro-cid-lcdefpme=\"\">Gas:</strong> eat corn in the Amazon and beans in the desert to fill the gas tank. A fart pushes the donkey forward and scares off whatever is behind it; with a full tank you get a super fart. Collect every one in a stage for a little fanfare.",
+  "t": "<strong data-astro-cid-lcdefpme=\"\">Le gaz :</strong> mangez du maïs en Amazonie et des haricots dans le désert pour remplir le réservoir de gaz. Un pet pousse l'âne en avant et fait fuir ce qui est derrière lui ; avec le réservoir plein, c'est le super pet. Ramassez-les tous dans un niveau pour une petite fanfare."
  },
  "cf8e121fb104": {
   "en": "A farting donkey runs, jumps, headbutts and farts through the Amazon and the desert. Started in Unity in 2016, finished in Godot: play it in the browser, or play the 2016 original.",
   "t": "Un âne péteur court, saute, donne des coups de tête et pète à travers l'Amazonie et le désert. Commencé sur Unity en 2016, terminé sur Godot : jouez-y dans le navigateur, ou jouez à l'original de 2016."
- },
- "da69659a07bb": {
-  "en": "<strong data-astro-cid-lcdefpme=\"\">Music:</strong> the five BIDU songs Deovandski's father made for the game's first sketch in 2014, each looping after its opening.",
-  "t": "<strong data-astro-cid-lcdefpme=\"\">Musique :</strong> les cinq chansons de BIDU que le père de Deovandski a faites pour le premier croquis du jeu en 2014, chacune en boucle après son début."
  },
  "dab43aac694b": {
   "en": "The 2016 Unity main menu, ported to Godot.",

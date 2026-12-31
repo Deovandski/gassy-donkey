@@ -1,5 +1,7 @@
 # Gassy Donkey
 
+[![Tests](https://raw.githubusercontent.com/Deovandski/gassy-donkey/badges/tests.svg)](https://github.com/Deovandski/gassy-donkey/actions/workflows/ci.yml) [![Coverage](https://raw.githubusercontent.com/Deovandski/gassy-donkey/badges/coverage.svg)](https://github.com/Deovandski/gassy-donkey/actions/workflows/ci.yml)
+
 > [!WARNING]
 > **Experimental stuff!** Deo is archiving his game dev learning in public: humble, failure-driven, and kept for good.
 

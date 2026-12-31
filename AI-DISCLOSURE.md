@@ -35,6 +35,7 @@ Modeled on the questions in IBM's [AI Attribution Toolkit](https://www.research.
 | [src/assets/screenshots/](src/assets/screenshots) | — | Screenshots of the game taken by the AI. |
 | [src/](src), [public/](public) | [Deovandski-repo-template](https://github.com/Deovandski/Deovandski-repo-template). | Pages and styles written by the AI. The site's own interface text is AI-written. |
 | [tools/](tools) | `i18n.ts`, `llms.ts`, `init.ts`, `prune-originals.ts` from the template; `web_postexport.py` and `check_fresh_deploy.py` from [Sinoi the Fisherman](https://github.com/Deovandski/Sinoi-the-fisherman). | Written or adapted by the AI. |
+| [public/link-preview.jpg](public/link-preview.jpg) | The 2016 logo and a screenshot of the game. | Laid out by the AI in HTML and CSS (`tools/link-preview.html`). |
 | [content/i18n](content/i18n) | The website's English. | **Translated by the AI**, segment by segment. |
 | [.github/](.github) | The template's and Sinoi the Fisherman's workflows. | Written or adapted by the AI. |
 | [README.md](README.md), [CLAUDE.md](CLAUDE.md), [docs/](docs), [PRIVACY.md](PRIVACY.md), [SECURITY.md](SECURITY.md), [CONTRIBUTING.md](CONTRIBUTING.md), this page | Patterns from Deovandski's other repositories. | Written by the AI. |

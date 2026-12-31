@@ -7,6 +7,10 @@
   "en": "Previous photo",
   "t": "前の写真"
  },
+ "0ad489992e9d": {
+  "en": "That is your settings and the pages saved for offline.",
+  "t": "つまり、あなたの設定と、オフライン用に保存されたページです。"
+ },
  "15c61d430df1": {
   "en": "You’re using the installed app.",
   "t": "インストール済みのアプリで見ています。"
@@ -19,9 +23,17 @@
   "en": "Text size",
   "t": "文字サイズ"
  },
+ "5109a4cb080f": {
+  "en": "This removes everything this website keeps in this browser. It then opens as if for the first time. It can’t be undone.",
+  "t": "このサイトがこのブラウザに保存しているものをすべて削除します。その後は、初めて訪れたときと同じ状態で開きます。元に戻すことはできません。"
+ },
  "5442e2b64fa0": {
   "en": "GitHub",
   "t": "GitHub"
+ },
+ "554ec65970f7": {
+  "en": "There is no connection, and the website can’t open again without one. Nothing was removed.",
+  "t": "接続がありません。接続がないと、サイトをもう一度開くことができません。何も削除されていません。"
  },
  "57f5f5efbc59": {
   "en": "Menu",
@@ -35,9 +47,17 @@
   "en": "Main",
   "t": "メイン"
  },
+ "660251a2f72c": {
+  "en": "Gassy Donkey",
+  "t": "Gassy Donkey"
+ },
  "89b86ab0e66f": {
   "en": "Language",
   "t": "言語"
+ },
+ "89cce8c8a597": {
+  "en": "Reset everything",
+  "t": "すべてリセット"
  },
  "90ccd6497400": {
   "en": "History",
@@ -55,10 +75,6 @@
   "en": "Enlarge",
   "t": "拡大"
  },
- "b7ba2fd50d49": {
-  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/gassy-donkey/#privacy\">Privacy</a>.",
-  "t": "作者のオリジナルをもとに AI の支援で作られています：<a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/AI-DISCLOSURE.md\">AI に関する開示</a>。<a href=\"/gassy-donkey/#privacy\">プライバシー</a>。"
- },
  "bbfa773e5a63": {
   "en": "Close",
   "t": "閉じる"
@@ -75,6 +91,14 @@
   "en": "Settings",
   "t": "設定"
  },
+ "c88a312fc445": {
+  "en": "Start as new",
+  "t": "はじめからやり直す"
+ },
+ "cbdae75a9fe3": {
+  "en": "Built with AI assistance from the author's originals: <a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/AI-DISCLOSURE.md\">AI disclosure</a>. <a href=\"/gassy-donkey/privacy/\">Privacy</a>.",
+  "t": "作者のオリジナルをもとに AI の支援で作られています：<a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/AI-DISCLOSURE.md\">AI に関する開示</a>。<a href=\"/gassy-donkey/privacy/\">プライバシー</a>。"
+ },
  "ccd62e5d37a0": {
   "en": "To install it, open this page in Chrome, Edge or Samsung Internet. On iPhone or iPad: Share, then Add to Home Screen.",
   "t": "インストールするには、このページを Chrome、Edge、Samsung Internet で開いてください。iPhone・iPad では：共有 → ホーム画面に追加。"
@@ -83,9 +107,17 @@
   "en": "Privacy",
   "t": "プライバシー"
  },
+ "cfcc82e728f4": {
+  "en": "Reset everything?",
+  "t": "すべてリセットしますか？"
+ },
  "d01d900383e4": {
   "en": "Photo",
   "t": "写真"
+ },
+ "d29f9d420fd0": {
+  "en": "Please wait a sec<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>",
+  "t": "ちょっと待ってね<span class=\"pixel-loader__dots\" aria-hidden=\"true\" data-astro-cid-hhoghhnw=\"\"><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i><i data-astro-cid-hhoghhnw=\"\">.</i></span>"
  },
  "d36880a182c5": {
   "en": "Want a language added?",
@@ -102,6 +134,18 @@
  "e5f79aa13bd5": {
   "en": "Install app",
   "t": "アプリをインストール"
+ },
+ "f6f551093606": {
+  "en": "Keep everything",
+  "t": "すべて残す"
+ },
+ "f87f7bf69fdc": {
+  "en": "The browser refused, so some things may still be there. Clearing the site’s data in the browser’s own settings removes them.",
+  "t": "ブラウザに拒否されたため、一部がまだ残っているかもしれません。ブラウザ自体の設定でこのサイトのデータを消去すると削除されます。"
+ },
+ "fbb688209bea": {
+  "en": "Master reset",
+  "t": "完全リセット"
  },
  "fc4a695f02a8": {
   "en": "App",

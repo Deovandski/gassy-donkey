@@ -23,14 +23,6 @@
   "en": "BIDU song 5",
   "t": "أغنية بيدو 5"
  },
- "260198b7e32e": {
-  "en": "BIDU, the farting donkey, started as a sketch in 2014. In 2016 it became Gassy Donkey, a Unity 5.3.5 project that got as far as its main menu. In 2026 it was ported to Godot and finished. Everything below is original work, shown as it was made: Deovandski's sketch, notes and Unity project, and his father's songs; the files are in the repository's <a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-siyyvcrl=\"\">legacy folder</a>.",
-  "t": "بدأ «بيدو، الحمار الذي يطلق الريح» رسمًا في عام 2014. وفي عام 2016 صار Gassy Donkey، مشروع Unity 5.3.5 وصل إلى قائمته الرئيسية. وفي عام 2026 نُقل إلى Godot واكتمل. كل ما يلي عمل أصلي، معروض كما صُنع: رسم Deovandski وملاحظاته ومشروعه في Unity، وأغاني والده؛ والملفات في <a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-siyyvcrl=\"\">مجلد legacy</a> في المستودع."
- },
- "2878a76a47c0": {
-  "en": "The finished game follows the 2016 notes: fart and headbutt on the left, jump on the right, double jumps to the higher level, swipe down a level, water for other paths, the tiger that needs farting power 2, gas items in every level, one point per level for the four stats, higher gravity later on, and the world phases (Earth – Amazon and Earth – Desert first, the other planets \"Coming soon!\"). It keeps the 2016 donkey, vessel, planets, platforms and logo, plays the 2014 BIDU songs, and adds what was missing. The repository's <a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/docs/DESIGN.md\" data-astro-cid-siyyvcrl=\"\">design notes</a> list which choices came from the originals and which were made while finishing it. <a href=\"/gassy-donkey/play/\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">Play Gassy Donkey</a>.",
-  "t": "تتبع اللعبة المكتملة ملاحظات 2016: إطلاق الريح والنطح على اليسار، والقفز على اليمين، والقفزة المزدوجة إلى المستوى الأعلى، والسحب للأسفل للنزول مستوى، والماء لطرق أخرى، والنمر الذي يحتاج قوة إطلاق ريح 2، وعناصر الغاز في كل مرحلة، ونقطة لكل مستوى للقدرات الأربع، وجاذبية أعلى لاحقًا، ومراحل العوالم (أولًا الأرض – الأمازون والأرض – الصحراء، والكواكب الأخرى «قريبًا!»). وهي تحتفظ بحمار 2016 ومركبتها وكواكبها ومنصاتها وشعارها، وتعزف أغاني بيدو من 2014، وتضيف ما كان ناقصًا. وتذكر <a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/docs/DESIGN.md\" data-astro-cid-siyyvcrl=\"\">ملاحظات التصميم</a> في المستودع أي الخيارات جاءت من الأصل وأيها اتُّخذ عند إكمالها. <a href=\"/gassy-donkey/play/\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">العب Gassy Donkey</a>."
- },
  "33449d831120": {
   "en": "Character Menu: Each level gives the player one point to spend in health, farting power, jump power (for later levels with higher gravity), and head attack power.",
   "t": "قائمة الشخصية: كل مستوى يمنح اللاعب نقطة يصرفها على الصحة وقوة إطلاق الريح وقوة القفز (للمراحل المتأخرة ذات الجاذبية الأعلى) وقوة النطح."
@@ -46,6 +38,10 @@
  "43d08e6bca23": {
   "en": "How Gassy Donkey grew from a 2014 sketch called BIDU, the farting donkey, into a 2016 Unity project and then a finished Godot game.",
   "t": "كيف تحوّلت Gassy Donkey من رسم عام 2014 اسمه «بيدو، الحمار الذي يطلق الريح» إلى مشروع Unity عام 2016، ثم إلى لعبة مكتملة على Godot."
+ },
+ "52ad288eb3a6": {
+  "en": "That menu has been ported to Godot as it was: the same positions, sizes, colours and texts, read out of the Unity scene file, and each of the five C# scripts rewritten line for line. Only Select World does something, as in 2016. <a href=\"/gassy-donkey/play/#original-2016\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">Play the 2016 original</a>.",
+  "t": "نُقلت تلك القائمة إلى Godot كما كانت: المواضع والأحجام والألوان والنصوص نفسها، مقروءة من ملف مشهد Unity، وكل واحد من سكربتات C# الخمسة أُعيدت كتابته سطرًا بسطر. لا يعمل إلا Select World، كما في 2016. <a href=\"/gassy-donkey/play/#original-2016\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">العب النسخة الأصلية لعام 2016</a>."
  },
  "62fc102ffebb": {
   "en": "Five short songs Deovandski's father, Deovandski Skibinski, made for BIDU in July 2014, in Audacity. They are the finished game's music: each one plays its opening once and then loops.",
@@ -70,6 +66,10 @@
  "9539d160234b": {
   "en": "2016: the Unity project",
   "t": "2016: مشروع Unity"
+ },
+ "9f7dd7cf465d": {
+  "en": "The finished game follows the 2016 notes: fart and headbutt on the left, jump on the right, double jumps to the higher level, swipe down a level, water for other paths, the tiger that needs farting power 2, gas items in every level, one point per level for the four stats, higher gravity later on, and the world phases (Earth – Amazon and Earth – Desert first, the other planets \"Coming soon!\"). It keeps the 2016 donkey, vessel, planets, platforms and logo, plays the 2014 BIDU songs, and adds what was missing. The repository's <a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/docs/DESIGN.md\" data-astro-cid-siyyvcrl=\"\">design notes</a> list which choices came from the originals and which were made while finishing it. <a href=\"/gassy-donkey/play/\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">Play Gassy Donkey</a>.",
+  "t": "تتبع اللعبة المكتملة ملاحظات 2016: إطلاق الريح والنطح على اليسار، والقفز على اليمين، والقفزة المزدوجة إلى المستوى الأعلى، والسحب للأسفل للنزول مستوى، والماء لطرق أخرى، والنمر الذي يحتاج قوة إطلاق ريح 2، وعناصر الغاز في كل مرحلة، ونقطة لكل مستوى للقدرات الأربع، وجاذبية أعلى لاحقًا، ومراحل العوالم (أولًا الأرض – الأمازون والأرض – الصحراء، والكواكب الأخرى «قريبًا!»). وهي تحتفظ بحمار 2016 ومركبتها وكواكبها ومنصاتها وشعارها، وتعزف أغاني بيدو من 2014، وتضيف ما كان ناقصًا. وتذكر <a href=\"https://github.com/Deovandski/gassy-donkey/blob/master/docs/DESIGN.md\" data-astro-cid-siyyvcrl=\"\">ملاحظات التصميم</a> في المستودع أي الخيارات جاءت من الأصل وأيها اتُّخذ عند إكمالها. <a href=\"/gassy-donkey/play/\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">العب Gassy Donkey</a>."
  },
  "ad7e36642e3f": {
   "en": "The 2014 concept sketch for BIDU, the farting donkey: the character, the enemies, Jungle and Desert, and corn power-ups.",
@@ -107,10 +107,6 @@
   "en": "The first sketch already has most of the game: a farting donkey that needs to keep running to score points; a mosquito that follows the donkey when it isn't running; cactus, honey hives and rocks; snakes, bears and cowboys with guns; a Jungle and a Desert; and corn as the power-up, with a noise when you get all the corn.",
   "t": "في الرسم الأول معظم اللعبة: حمار يطلق الريح وعليه أن يواصل الجري ليجمع النقاط؛ بعوضة تلاحق الحمار حين لا يجري؛ صبار وخلايا نحل وصخور؛ أفاعٍ ودببة ورعاة بقر بمسدسات؛ غابة وصحراء؛ والذرة كمعزّز، مع صوت حين تجمع كل الذرة."
  },
- "ce4b52988e1a": {
-  "en": "That menu has been ported to Godot as it was: the same positions, sizes, colours and texts, read out of the Unity scene file, and each of the five C# scripts rewritten line for line. Only Select World does something, as in 2016. <a href=\"/gassy-donkey/play/#original-2016\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">Play the 2016 original</a>.",
-  "t": "نُقلت تلك القائمة إلى Godot كما كانت: المواضع والأحجام والألوان والنصوص نفسها، مقروءة من ملف مشهد Unity، وكل واحد من سكربتات C# الخمسة أُعيدت كتابته سطرًا بسطر. لا يعمل إلا Select World، كما في 2016. <a href=\"/gassy-donkey/play/#original-2016\" data-lang-keep=\"\" data-astro-cid-siyyvcrl=\"\">العب النسخة الأصلية لعام 2016</a>."
- },
  "d0bc9e9099aa": {
   "en": "BIDU song 2",
   "t": "أغنية بيدو 2"
@@ -126,6 +122,10 @@
  "e35f8295fbb7": {
   "en": "BIDU song 4",
   "t": "أغنية بيدو 4"
+ },
+ "fa4cb0df124c": {
+  "en": "BIDU, the farting donkey, started as a sketch in 2014. In 2016 it became Gassy Donkey, a Unity 5.3.5 project that got as far as its main menu. In 2026 it was ported to Godot and finished. Everything below is original work, shown as it was made: Deovandski's sketch, notes and Unity project, and his father's songs; the files are in the repository's <a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-siyyvcrl=\"\">legacy folder</a>.",
+  "t": "بدأ «بيدو، الحمار الذي يطلق الريح» رسمًا في عام 2014. وفي عام 2016 صار Gassy Donkey، مشروع Unity 5.3.5 وصل إلى قائمته الرئيسية. وفي عام 2026 نُقل إلى Godot واكتمل. كل ما يلي عمل أصلي، معروض كما صُنع: رسم Deovandski وملاحظاته ومشروعه في Unity، وأغاني والده؛ والملفات في <a href=\"https://github.com/Deovandski/gassy-donkey/tree/master/legacy\" data-astro-cid-siyyvcrl=\"\">مجلد legacy</a> في المستودع."
  },
  "fff6f17aa3bc": {
   "en": "BIDU song 1",

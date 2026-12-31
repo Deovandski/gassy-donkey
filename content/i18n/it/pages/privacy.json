@@ -1,0 +1,38 @@
+{
+ "2ebc4bba757b": {
+  "en": "<strong>Stats for nerds.</strong> The debug page (Settings › DEBUG, <code>/debug/</code>) shows what your browser tells the page about itself: browser and device, screen, storage use, connection, page timings. It reads this only to show it to you on that page. Nothing is saved and nothing is sent anywhere; the page only asks this website for its build file (<code>stats.json</code>) and times three small requests to it.",
+  "t": "<strong>Statistiche per nerd.</strong> La pagina di debug (Impostazioni › DEBUG, <code>/debug/</code>) mostra ciò che il tuo browser dice di sé alla pagina: browser e dispositivo, schermo, uso della memoria, connessione, tempi della pagina. Lo legge solo per mostrartelo in quella pagina. Nulla viene salvato e nulla viene inviato da nessuna parte; la pagina chiede soltanto a questo sito il suo file di build (<code>stats.json</code>) e cronometra tre piccole richieste al sito stesso."
+ },
+ "5886ae7db5f4": {
+  "en": "Copyright (c) 2026, Deovandski Skibinski Junior.",
+  "t": "Copyright (c) 2026, Deovandski Skibinski Junior."
+ },
+ "5bb8d1089879": {
+  "en": "The website is also offered in other languages. Those versions were translated ahead of time by AI (Claude) from the English original and say so in a banner at the top.",
+  "t": "Il sito è disponibile anche in altre lingue. Quelle versioni sono state tradotte in anticipo da un’IA (Claude) a partire dall’originale inglese e lo dicono in un banner in alto."
+ },
+ "62f79bfbd126": {
+  "en": "What this website keeps in your browser, who sees what, and who to ask.",
+  "t": "Che cosa conserva questo sito nel tuo browser, chi vede cosa e a chi chiedere."
+ },
+ "66964266c55b": {
+  "en": "The website",
+  "t": "Il sito"
+ },
+ "74cbf362c933": {
+  "en": "The website at <a href=\"https://deovandski.github.io/gassy-donkey/\">https://deovandski.github.io/gassy-donkey/</a> has no cookies, no analytics and no ads. Everything on it runs in your browser; nothing you type is sent anywhere. The site is hosted on GitHub Pages, so <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> sees your IP address when it sends you the page.",
+  "t": "Il sito su <a href=\"https://deovandski.github.io/gassy-donkey/\">https://deovandski.github.io/gassy-donkey/</a> non ha cookie, statistiche né pubblicità. Tutto funziona nel tuo browser; niente di ciò che scrivi viene inviato da nessuna parte. Il sito è ospitato su GitHub Pages, quindi <a href=\"https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement\">GitHub</a> vede il tuo indirizzo IP quando ti invia la pagina."
+ },
+ "ac19a1422d41": {
+  "en": "Privacy · Gassy Donkey",
+  "t": "Privacy · Gassy Donkey"
+ },
+ "b081b9cec617": {
+  "en": "Questions: open an <a href=\"https://github.com/Deovandski/gassy-donkey/issues\">issue</a>.",
+  "t": "Domande: apri una <a href=\"https://github.com/Deovandski/gassy-donkey/issues\">issue</a>."
+ },
+ "c51816649edb": {
+  "en": "The Settings menu (the gear, top right) saves your Language and Text size choices in your browser’s local storage, under the key <code>gassy-donkey-site</code>, so they are remembered next time. They never leave your device; clearing the site’s data removes them.",
+  "t": "Il menu Impostazioni (l’ingranaggio, in alto a destra) salva le tue scelte di Lingua e Dimensione del testo nella memoria locale del browser, con la chiave <code>gassy-donkey-site</code>, così vengono ricordate la prossima volta. Non lasciano mai il tuo dispositivo; cancellando i dati del sito vengono rimosse."
+ }
+}
